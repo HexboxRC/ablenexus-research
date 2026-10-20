@@ -1,0 +1,221 @@
+===== LISTING 1:42 =====
+name: explorē 5 – Pocket-size video magnifier
+manufacturer: HumanWare
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Screen Size | 5˝ LCD
+spec | Magnification Range | 2X-22X
+spec | Battery Life | 3 hours of continuous use
+
+===== LISTING 1:43 =====
+name: HumanWare Explore 5 inch Handheld Electronic Video Magnifier
+manufacturer: HumanWare
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $859.00
+price_max: $603.04
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Magnification | Auto-focus 2x to 22x
+spec | Screen | 5 in. WVGA (800 x 480) LCD
+spec | Power Input | Micro USB connector, 5V. Max current 1.5A
+spec | Battery | Non-removable Li-Polymer 2800 mAh battery
+spec | Battery life | 3 hours
+spec | Charging time | 3.5 - 4.75 hours
+spec | Weight | 228g (0.5 lbs)
+spec | Dimensions | 139.4mm x 89mm x21.3mm (5.5 in. x 3.5 in. x 0.8 in.)
+
+===== LISTING 1:44 =====
+name: explorē 5 - 5 Inch Pocket Video Magnifier
+manufacturer: HumanWare
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $859.00
+price_max: $859.00
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Magnification | 2x–22x (autofocus)
+spec | Screen | 5-inch (127 mm) WVGA LCD (800 x 480)
+spec | Battery Type | Non-removable Li-Polymer 2800 mAh
+spec | Battery Life | Approximately 3–3.5 hours
+spec | Charge Time | 3.0–4.5 hours
+spec | Device Weight | 228 g (0.5 lb)
+spec | Dimensions | 5.5 x 3.5 x 0.8 in (139.4 x 89 x 21.3 mm)
+
+===== LISTING 1:46 =====
+name: Pebble HD
+manufacturer: Enhanced Vision
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | 7 levels of magnification | 4.5x, 5.5x, 7.8x, 9.4x, 13.4x, 16.2x, 20x
+spec | LCD Display Type | 4.3" diagonal TFT display, 16-bit
+spec | LCD Brightness | 500cd/m2 (at full brightness)
+spec | Physical Dimensions (handle closed) | ~5.5"L x 3.1"W x 1.25" H
+spec | Weight | ~7.1 oz.
+spec | Battery Type | 1x 3.7V Li-Ion rechargeable battery, 3100mAh
+spec | Battery Life (fully charged) | ~2.5 to 3 hour (depending on LCD brightness)
+
+===== LISTING 1:47 =====
+name: Brailliant BI 40x - 40-Cell Display
+manufacturer: Humanware
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $3,759.00
+price_max: $3174.03
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille cells | 40-cell display with cursor routing keys
+spec | Battery life | 20-hour battery life with USB-C charging
+spec | Internal storage | 32GB
+spec | RAM | 256MB
+spec | Device weight | 690 g (1.5 lbs)
+spec | Device dimensions | 304 x 89 x 20 mm / 12'' x 3.5'' x 0.8''
+
+===== LISTING 1:48 =====
+name: Brailliant BI40X
+manufacturer: HumanWare
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: £3,149.00
+price_max: £3,778.80
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille cells | 40-cell
+spec | Internal storage | 32 GB
+spec | RAM memory | 256 MB
+spec | Battery type | Rechargeable, non-removable Li-Ion battery (2500 mAh)
+spec | Battery life | 20 hours
+spec | Dimensions | 304 × 89 × 20mm
+spec | Weight | 690g
+spec | Speaker output | 1W stereo
+
+===== LISTING 1:49 =====
+name: Brailliant BI 40X
+manufacturer: HumanWare
+seller_type: distributor
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille cells | 40
+spec | Battery life | 20 hours
+spec | Device weight | 690 g (1.5 lbs)
+spec | Device dimensions (w x d x h) | 304 x 89 x 20 mm / 12'' x 3.5'' x 0.8''
+spec | RAM memory | 256 MB
+spec | Internal storage capacity | 32 GB
+spec | Battery capacity | 2500 mAh Li-Ion
+spec | Speaker output | 1W stereo
+
+===== LISTING 1:50 =====
+name: Focus 40 Blue 5th Gen
+manufacturer: Freedom Scientific
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille cells | 40
+spec | Dimensions | 368 x 78 x 19 mm (14.5 x 3 x 0.75 in.)
+spec | Weight | Approximately 565 grams (1.24 lbs.)
+spec | Micro SD Card capacity | up to 32 GB
+
+===== LISTING 1:51 =====
+name: Focus 40 Blue - 5th Generation
+manufacturer: Freedom Scientific
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $3,748.50
+price_max: $3,748.50
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille cells | 40
+spec | Dimensions | 14.5 x 3 x 0.75 in / 368 x 78 x 19 mm
+spec | Weight | 1.24 lbs / 565 grams
+
+===== LISTING 1:52 =====
+name: Focus 40 Blue 5th Generation Braille Display
+manufacturer: Freedom Scientific
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $3,748.50
+price_max: $3,748.50
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille Cells | 40
+
+===== LISTING 1:53 =====
+name: Eschenbach Visolux Digital HD - 7" Portable Video Magnifier
+manufacturer: Eschenbach
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $1,255.00
+price_max: $1,255.00
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Magnification | 2x to 22x in steps or continuous zoom
+spec | Screen/Display Size | 7'' LCD display (1024x600) with anti-glare coating
+spec | Power Source | Lithium-ion battery - 3.5 hrs. of operation, recharge 2-3.5 hrs.
+spec | Field of view | 71mm x 40mm
+spec | Weight | 16 oz.
+
+===== LISTING 1:54 =====
+name: Eschenbach visolux DIGITAL HD
+manufacturer: Eschenbach
+seller_type: distributor
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | magnification | 2x to 22x in steps or continuous zoom
+spec | screen/display size | 7'' LCD display (1024x600) with anti-glare coating
+spec | power source | Lithium-ion battery - 3.5 hrs. of operation, recharge 2-3.5 hrs.
+spec | field of view | 71mm x 40mm
+spec | weight | 16 oz.
+

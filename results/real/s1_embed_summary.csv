@@ -1,0 +1,9 @@
+split,scorer,threshold,correct,n_schema,unmapped,wrong,false_mapped,n_other
+dev,alias score (current S1),0.62,112,154,42,0,5,243
+dev,cosine,0.65,64,154,90,0,15,243
+dev,raw dot,1500.0,27,154,103,24,2,243
+dev,alias + cosine,0.65,113,154,41,0,19,243
+test,alias score (current S1),0.62,184,243,57,2,8,349
+test,cosine,0.65,126,243,111,6,24,349
+test,raw dot,1500.0,60,243,141,42,1,349
+test,alias + cosine,0.65,193,243,43,7,29,349

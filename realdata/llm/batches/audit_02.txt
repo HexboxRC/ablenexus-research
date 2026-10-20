@@ -1,0 +1,239 @@
+===== LISTING 38 =====
+name: TOPRO Olympos ATR Rollator
+manufacturer: TOPRO
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: £329.99
+price_max: £329.99
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Maximum user weight | 150 kg
+spec | Recommended user height (Medium) | 150–195 cm
+spec | Handle height (Medium) | 785–945 mm
+spec | Width between center points of handles | 490 mm
+spec | Seating width | 470 mm
+spec | Seat height (Medium) | 610 mm
+spec | Seat height (Small) | 545 mm
+spec | Diameter turning circle | 970 mm
+spec | Maximum width | 680 mm
+spec | Maximum length | 770 mm
+spec | Diameter front wheels | 280 mm
+spec | Diameter rear wheels | 230 mm
+spec | Product weight (Medium) | 8.9 kg
+spec | Product weight (Small) | 8.7 kg
+spec | Shopping bag capacity | 15 kg / 12 l (Medium); 15 kg / 10 l (Small)
+spec | Folded width | 27cm / 10.5"
+
+===== LISTING 41 =====
+name: Aluminum Crutches – Adult
+manufacturer: 
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $34.95
+price_max: $34.95
+category: mobility
+declared_subcategory: axillary_crutches
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Weight | 6 lbs
+spec | Dimensions | 4 × 10 × 45 in
+spec | Weight Capacity | 300 lbs
+spec | Height Adjustment Range (Adult) | 45" – 53″
+spec | Patient Height (Adult) | 5'2" – 5'10"
+spec | Weight Limit | 300 lbs
+
+===== LISTING 42 =====
+name: explorē 5 – Pocket-size video magnifier
+manufacturer: HumanWare
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Screen Size | 5˝ LCD
+spec | Magnification Range | 2X-22X
+spec | Battery Life | 3 hours of continuous use
+
+===== LISTING 43 =====
+name: HumanWare Explore 5 inch Handheld Electronic Video Magnifier
+manufacturer: HumanWare
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $859.00
+price_max: $859.00
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Magnification | Auto-focus 2x to 22x
+spec | Screen | 5 in. WVGA (800 x 480) LCD
+spec | Power Input | Micro USB connector, 5V. Max current 1.5A
+spec | Battery | Non-removable Li-Polymer 2800 mAh battery
+spec | Battery life | 3 hours
+spec | Charging time | 3.5 - 4.75 hours
+spec | Weight | 228g (0.5 lbs)
+spec | Dimensions | 139.4mm x 89mm x21.3mm (5.5 in. x 3.5 in. x 0.8 in.)
+
+===== LISTING 44 =====
+name: explorē 5 - 5 Inch Pocket Video Magnifier
+manufacturer: HumanWare
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $859.00
+price_max: $859.00
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Magnification | 2x–22x (autofocus)
+spec | Screen | 5-inch (127 mm) WVGA LCD (800 x 480)
+spec | Battery Type | Non-removable Li-Polymer 2800 mAh
+spec | Battery Life | Approximately 3–3.5 hours
+spec | Charge Time | 3.0–4.5 hours
+spec | Device Weight | 228 g (0.5 lb)
+spec | Dimensions | 5.5 x 3.5 x 0.8 in (139.4 x 89 x 21.3 mm)
+
+===== LISTING 45 =====
+name: Enhanced Vision Pebble HD Lightweight Portable Video Magnifier - 4.3" Viewing Screen
+manufacturer: Enhanced Vision
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $702.00
+price_max: $845.00
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Display | 4.3″ diagonal TFT display, 16-bit LCD
+spec | Brightness | 500cd/m2 (at full brightness)
+spec | Magnification | 1.25x to 13.5x
+spec | Weight | 7.1 oz.
+spec | Resolution | 480 x 272 (RGB)
+spec | Dimensions (handle closed) | 5.5″L x 3.1″W x 1.25″ H
+spec | Battery Life | up to 3 hours of continuous use
+
+===== LISTING 46 =====
+name: Pebble HD
+manufacturer: Enhanced Vision
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | 7 levels of magnification | 4.5x, 5.5x, 7.8x, 9.4x, 13.4x, 16.2x, 20x
+spec | LCD Display Type | 4.3" diagonal TFT display, 16-bit
+spec | LCD Brightness | 500cd/m2 (at full brightness)
+spec | Physical Dimensions (handle closed) | ~5.5"L x 3.1"W x 1.25" H
+spec | Weight | ~7.1 oz.
+spec | Battery Type | 1x 3.7V Li-Ion rechargeable battery, 3100mAh
+spec | Battery Life (fully charged) | ~2.5 to 3 hour (depending on LCD brightness)
+
+===== LISTING 47 =====
+name: Brailliant BI 40x - 40-Cell Display
+manufacturer: Humanware
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $3,759.00
+price_max: $3,759.00
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille cells | 40-cell display with cursor routing keys
+spec | Battery life | 20-hour battery life with USB-C charging
+spec | Internal storage | 32GB
+spec | RAM | 256MB
+spec | Device weight | 690 g (1.5 lbs)
+spec | Device dimensions | 304 x 89 x 20 mm / 12'' x 3.5'' x 0.8''
+
+===== LISTING 48 =====
+name: Brailliant BI40X
+manufacturer: HumanWare
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: £3,149.00
+price_max: £3,778.80
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille cells | 40-cell
+spec | Internal storage | 32 GB
+spec | RAM memory | 256 MB
+spec | Battery type | Rechargeable, non-removable Li-Ion battery (2500 mAh)
+spec | Battery life | 20 hours
+spec | Dimensions | 304 × 89 × 20mm
+spec | Weight | 690g
+spec | Speaker output | 1W stereo
+
+===== LISTING 49 =====
+name: Brailliant BI 40X
+manufacturer: HumanWare
+seller_type: distributor
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille cells | 40
+spec | Battery life | 20 hours
+spec | Device weight | 690 g (1.5 lbs)
+spec | Device dimensions (w x d x h) | 304 x 89 x 20 mm / 12'' x 3.5'' x 0.8''
+spec | RAM memory | 256 MB
+spec | Internal storage capacity | 32 GB
+spec | Battery capacity | 2500 mAh Li-Ion
+spec | Speaker output | 1W stereo
+
+===== LISTING 50 =====
+name: Focus 40 Blue 5th Gen
+manufacturer: Freedom Scientific
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille cells | 40
+spec | Dimensions | 368 x 78 x 19 mm (14.5 x 3 x 0.75 in.)
+spec | Weight | Approximately 565 grams (1.24 lbs.)
+spec | Micro SD Card capacity | up to 32 GB
+
+===== LISTING 51 =====
+name: Focus 40 Blue - 5th Generation
+manufacturer: Freedom Scientific
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $3,748.50
+price_max: $3,748.50
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille cells | 40
+spec | Dimensions | 14.5 x 3 x 0.75 in / 368 x 78 x 19 mm
+spec | Weight | 1.24 lbs / 565 grams
+

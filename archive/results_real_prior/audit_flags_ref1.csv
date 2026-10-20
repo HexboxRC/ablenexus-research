@@ -1,0 +1,137 @@
+listing_id,name,seller,declared_subcategory,audit,flag,score,reason,hard_checks,z_uni,z_cond,er_dev
+0,Cruiser III,SpinLife,manual_wheelchair,CLEAN,False,0.7884993431041118,cond,,2.4104400806227284,2.7597477008643914,0.0
+1,"Cruiser III, 16"", Ht. Adj. FB DDA, ELR",Drive Medical US Site,manual_wheelchair,CLEAN,True,10.0,hard,out_of_bounds,4.3903438985180525,5.3755213901999666,0.0
+2,Cruiser III Lightweight Wheelchair by Drive,American Discount Home Medical,manual_wheelchair,CLEAN,False,0.7527476401910286,cond,,2.264732043328791,2.6346167406686,0.0
+3,Invacare Tracer EX2 Deluxe Manual Wheelchair,SpinLife,manual_wheelchair,CLEAN,False,0.608564978422594,cond,,1.8865131543593734,2.1299774244790792,0.0
+4,Invacare Tracer EX2 36 lbs. Wheelchair,1800wheelchair.com,manual_wheelchair,CLEAN,False,0.5229373101187208,cond,,1.6279693740183934,1.8302805854155229,0.0
+5,LT-980 – 13 lbs*,Karman Wheelchairs,manual_wheelchair,DEFECT_OOS,True,1.1330170515086029,cond,,1.9117252046219997,3.96555968028011,0.0
+6,Karman LT-980 Ultra Lightweight Wheelchair 18″x 16″,MediDepot,manual_wheelchair,CLEAN,True,1.0038296374011713,cond,,1.6161268021955042,3.5134037309040993,0.07184806484479567
+7,Jazzy Select® 6 2.0,Pride Mobility (spec sheet),power_wheelchair,CLEAN,False,0.0,hard,,0.0,0.0,0.0
+8,Pride Jazzy Select 6,Go Mobility,power_wheelchair,CLEAN,False,0.6021902835416927,cond,,1.1964100715024286,2.1076659923959244,0.0
+9,Pride Jazzy Select 6,Better Mobility Ltd,power_wheelchair,CLEAN,False,0.6902712683702499,cond,,2.295850885124294,2.4159494392958747,0.0
+10,Pride Mobility Jazzy® Select® 6 2.0 Power Wheelchair,A to Z Medical Equipment & Supplies,power_wheelchair,CLEAN,False,0.3366664679590903,cond,,1.1578992264142705,1.178332637856816,0.0
+11,Jazzy Select® 6,Mobility Products Australia Pty. Ltd.,power_wheelchair,CLEAN,False,0.0,hard,,0.0,0.0,0.0
+12,Jazzy Air® 2,Pride Mobility (spec sheet),power_wheelchair,CLEAN,False,0.0,hard,,0.0,0.0,0.0
+13,Pride Jazzy Air 2,Scooter Direct,power_wheelchair,CLEAN,False,0.34021549311900046,cond,,0.847522300947544,1.1907542259165016,0.0
+14,Jazzy Air 2 Power Wheelchair,Marc's Mobility,power_wheelchair,DEFECT,False,0.7189127582798057,cond,,2.3164787280161616,2.51619465397932,0.0
+15,Compass™ Sport GP605,Golden Technologies,power_wheelchair,CLEAN,True,1.2377812479759474,cond,,3.846540663582593,4.332234367915816,0.17415334713410813
+16,Golden Compass Sport Power Chair,1800wheelchair.com,power_wheelchair,DEFECT,True,10.0,hard,dim_mismatch,1.2917570732232968,1.3363080827276654,0.0
+17,Compass Sport Power Wheelchair GP605 by Golden Technologies,My Mobility Store,power_wheelchair,CLEAN,True,1.2187255742200025,cond,,3.846540663582593,4.265539509770009,0.0
+18,Golden Compass Sport GP605 Electric Power Chair w/ Captain's Seat,American Discount Home Medical,power_wheelchair,CLEAN,True,1.2187255742200025,cond,,3.846540663582593,4.265539509770009,0.0
+19,Esteem Eclipse Ultra Lightweight Folding Self Propelled Wheelchair,Mobility Shop,manual_wheelchair,DEFECT_OOS,True,1.0026187388633405,cond,,2.5785755106565773,3.509165586021692,0.0
+20,Medicare Enigma Lightweight Self Propelled Wheelchair,Mobility Shop,manual_wheelchair,CLEAN,True,1.015014118346565,cond,,2.190136597665398,3.5525494142129777,0.0
+21,Days Swift Lightweight Self Propelled Wheelchair,Mobility Shop,manual_wheelchair,CLEAN,False,0.648955243395701,cond,,1.951341766918553,2.2713433518849535,0.0
+22,Karma Sparrow 2 Ultra Lightweight Self Propelled Wheelchair,Mobility Shop,manual_wheelchair,CONFLICT,False,0.8881353119642981,cond,,1.951341766918553,3.1084735918750432,0.0
+23,Drive Ultra Lightweight Aluminium Self Propelled Wheelchair,Mobility Shop,manual_wheelchair,DEFECT_OOS,False,0.6247775893970751,cond,,1.8783398717554425,2.1867215628897627,0.0
+24,Ugo Esteem Lightweight Folding Self Propelled Wheelchair,Mobility Shop,manual_wheelchair,DEFECT_OOS,True,1.440651625435328,cond,,2.4757697409174524,5.042280689023649,0.0
+25,Drive Enigma Self Propelled Wheelchair,uk-wheelchairs,manual_wheelchair,CLEAN,False,0.7340234049300512,cond,,2.190136597665398,2.5690819172551795,0.0
+26,Karma Sparrow 2 Self Propel Wheelchair,Active Mobility Ltd,manual_wheelchair,CONFLICT,True,1.2128457873848075,cond,,2.01011632642825,4.244960255846826,0.0
+27,Nitro HD Euro Style Rollator,SpinLife,rollator,CLEAN,True,1.2549709656622983,cond,,4.269057806290302,4.392398379818044,0.0
+28,Drive Nitro Aluminum Rollator Walker RTL10266,American Discount Home Medical,rollator,CLEAN,False,0.35034627296745563,cond,,1.1403347924220086,1.2262119553860946,0.0
+29,Drive Medical Nitro Aluminum Rollator – Euro-Style 4-Wheel Rollator Walker with Seat,Medical Department Store,rollator,CLEAN,False,0.44491660463961863,cond,,1.446324075830478,1.5572081162386653,0.0
+30,Hugo eXplore Side-Fold Rolling walker with a Seat,Drive Medical US,rollator,CLEAN,False,0.38558023378763945,cond,,1.2800646044428157,1.349530818256738,0.0
+31,Hugo eXplore Side-Fold Rolling walker with a Seat,Med Mart,rollator,CLEAN,False,0.38977750495284846,cond,,1.2800646044428157,1.3642212673349696,0.0
+32,Hugo eXplore Side-Fold Rolling walker with a Seat,Ability Concepts,rollator,CLEAN,False,0.5352342231491029,cond,,1.706859578865866,1.8733197810218598,0.0
+33,Topro Olympos Rollator,UK Wheelchairs,rollator,CLEAN,False,0.2984064664282082,cond,,0.957923513023444,1.0444226324987287,0.0
+34,Rollator Topro Olympos,Rehabshop,rollator,CLEAN,False,0.505131014632361,cond,,1.7376126021994034,1.7679585512132634,0.0
+35,"Medline Empower Rollator with Microban-Treated Touch Points and Seat, Black",Betty Mills,rollator,CLEAN,True,10.0,hard,out_of_bounds,16.391592039955942,17.096484505202532,0.0
+36,Medline Empower Rollator with 8in Wheels and Microban 300lbs White 1Ct,Medline at Home,rollator,CLEAN,False,0.8607407407407413,cat,,1.9759925446935842,2.3079269235158426,0.0
+37,Medline Empower Rollator Walker,A to Z Medical Equipment & Supplies,rollator,DEFECT,False,0.5799724802201582,cat,,0.7380607349415697,0.8078330502579982,0.0
+38,TOPRO Olympos ATR Rollator,Mobility Shop,rollator,CLEAN,False,0.4997249056826759,cond,,1.6610286174126032,1.7490371698893656,0.0
+39,Standard Aluminum Crutches (Adult Size),AvaCare Medical,axillary_crutches,DEFECT_OOS,True,1.0062714673306885,cond,,3.2021424555849576,3.5219501356574097,0.0
+40,"Underarm adjustable aluminum crutch, tall adult (5' 10"" - 6' 6"")",LIBERTY Health Supply,axillary_crutches,CLEAN,True,10.0,hard,missing,0.6622783603871805,0.6950111941615904,0.0
+41,Aluminum Crutches – Adult,Bellevue Healthcare,axillary_crutches,CLEAN,True,10.0,hard,missing,4.687298175402851,5.013307081980726,0.0
+42,explorē 5 – Pocket-size video magnifier,HumanWare,electronic_magnifier,CLEAN,False,0.27777777777777757,cat,,0.0,0.0,0.0
+43,HumanWare Explore 5 inch Handheld Electronic Video Magnifier,MaxiAids.com,electronic_magnifier,CLEAN,False,0.48076209430738803,cond,,1.2024393755297584,1.6826673300758581,0.0
+44,explorē 5 - 5 Inch Pocket Video Magnifier,Low Vision Supply,electronic_magnifier,CLEAN,False,0.47717047052618816,cond,,1.2024393755297584,1.6700966468416585,0.0
+45,"Enhanced Vision Pebble HD Lightweight Portable Video Magnifier - 4.3"" Viewing Screen",Senior.com,electronic_magnifier,DEFECT,False,0.8670176285681779,cond,,1.3208967035975525,3.0345616999886227,0.0
+46,Pebble HD,Enhanced Vision (user manual),electronic_magnifier,CLEAN,False,0.866009920067004,cond,,1.3208967035975525,3.031034720234514,0.0
+47,Brailliant BI 40x - 40-Cell Display,Low Vision Supply,braille_display,CLEAN,False,0.2930550940467854,cond,,0.15769254621299386,1.025692829163749,0.0
+48,Brailliant BI40X,RNIB Shop,braille_display,CLEAN,False,0.6831395001844605,cond,,0.3982185136471495,2.3909882506456115,0.0
+49,Brailliant BI 40X,"NanoPac, Inc.",braille_display,CLEAN,False,0.5285617305613718,cat,,0.3982185136471495,0.5063344854293883,0.0
+50,Focus 40 Blue 5th Gen,Freedom Scientific,braille_display,CLEAN,False,0.0,hard,,0.0,0.0,0.0
+51,Focus 40 Blue - 5th Generation,Vispero Store,braille_display,CLEAN,False,0.6068008563873962,cond,,0.16240073580916312,2.1238029973558867,0.0
+52,Focus 40 Blue 5th Generation Braille Display,New England Low Vision and Blindness,braille_display,CLEAN,False,0.6068008563873962,cond,,0.16240073580916312,2.1238029973558867,0.0
+53,"Eschenbach Visolux Digital HD - 7"" Portable Video Magnifier",LIBERTY Health Supply,electronic_magnifier,CLEAN,True,2.1968031084933917,cond,,2.7498912597780034,7.68881087972687,0.0
+54,Eschenbach visolux DIGITAL HD,magnifier.shop,electronic_magnifier,CLEAN,True,2.199110716188913,cond,,2.7498912597780034,7.696887506661196,0.0
+55,Visolux Digital HD,Center for Vision Health,electronic_magnifier,CLEAN,True,2.1972560770226894,cond,,2.7498912597780034,7.690396269579413,0.0
+56,"Orbit Reader 20 Braille Display, Book Reader and Note-taker",Orbit Research,braille_display,CLEAN,True,2.9547470526774218,cond,,2.764171250621624,10.341614684370976,0.0
+57,Orbit Reader 20,Independent Living Aids,braille_display,CLEAN,True,2.961077662273823,cond,,4.996473228247474,10.36377181795838,0.0
+58,Orbit Reader 20 Braille Display,Living Made Easy (RNIB listing),braille_display,CLEAN,True,3.5402081078107672,cond,,3.337487696019292,12.390728377337686,0.0
+59,Mantis Q40,American Printing House for the Blind,braille_display,CLEAN,False,0.8736991090600748,cond,,0.7259164651824711,3.0579468817102615,0.0
+60,Mantis Q40 Braille Display,RNIB,braille_display,CLEAN,False,0.29882603987375556,cond,,0.6344932463268512,1.0458911395581445,0.0
+61,Mantis Q40,Vision Australia,braille_display,DEFECT_OOS,False,0.9783007482806965,cat,,0.6344932463268512,3.2642257144788696,0.0
+62,Mantis Q40,Bridges Canada,braille_display,CLEAN,False,0.7980542973054885,cond,,0.6344932463268512,2.79319004056921,0.0
+63,AmbuTech Folding Graphite Cane,The Carroll Center for the Blind,white_cane,CLEAN,False,0.23023802253856873,cond,,0.753410504119571,0.8058330788849906,0.0
+64,Folding Graphite White Cane with Ceramic Tip,Low Vision Supply,white_cane,CLEAN,False,0.0789809116527491,cond,,0.2574749901404747,0.27643319078462186,0.0
+65,Ambutech Graphite Folding Cane,Adaptations Store,white_cane,CLEAN,False,0.3375109287229285,cond,,1.1051324400537537,1.1812882505302498,0.0
+66,TD I-13 (I-series),Sensory Guru,speech_generating_device,CONFLICT,False,0.5361242154943124,cond,,1.1091722335837448,1.8764347542300934,0.0
+67,TD I-13 Touch,Link Assistive,speech_generating_device,CONFLICT,False,0.42456451527279027,cat,,1.438225784060512,1.3141313208669079,0.0
+68,TD I-16 Touch,Link Assistive,speech_generating_device,CONFLICT,False,0.42456451527279027,cat,,1.438225784060512,1.3141313208669079,0.0
+69,SUITCASE® Singlefold AS Ramp 2-FT,EZ-ACCESS,portable_ramp,CLEAN,True,1.2229437229437234,cat,,1.954289644555856,4.211551367874567,0.0
+70,SUITCASE® Singlefold AS Ramp 3-FT,EZ-ACCESS,portable_ramp,CLEAN,True,1.2229437229437234,cat,,1.954289644555856,4.200814047368383,0.0
+71,SUITCASE® Singlefold AS Ramp 4-FT,EZ-ACCESS,portable_ramp,CLEAN,True,1.2229437229437234,cat,,1.954289644555856,4.200814047368383,0.0
+72,SUITCASE® Singlefold AS Ramp 6-FT,EZ-ACCESS,portable_ramp,CLEAN,True,1.2229437229437234,cat,,1.954289644555856,4.200814047368383,0.0
+73,8' EZ-ACCESS® SUITCASE® Aluminum Singlefold Wheelchair Ramp - 800 lb. Capacity,Discount Ramps,portable_ramp,CLEAN,True,1.9672563498515585,cond,,2.097554685712299,6.885397224480455,0.0
+74,SUITCASE® Singlefold Ramp,SpinLife,portable_ramp,DEFECT,True,1.9984790718434753,cond,,2.097554685712299,6.994676751452164,0.0
+75,EZ-ACCESS® SUITCASE® Singlefold Ramp 2 ft,Handi-Ramp,portable_ramp,CLEAN,True,2.3421101346512327,cond,,2.2930694103303044,8.197385471279315,0.0
+76,EZ-ACCESS® SUITCASE® Singlefold Ramp 3 ft,Handi-Ramp,portable_ramp,CLEAN,True,1.8528358918292775,cond,,1.5415455178649766,6.484925621402471,0.0
+77,EZ-ACCESS® SUITCASE® Singlefold Ramp 5 ft,Handi-Ramp,portable_ramp,CLEAN,True,1.6861514269130222,cond,,1.2132770896235066,5.9015299941955774,0.0
+78,EZ-ACCESS® SUITCASE® Singlefold Ramp 8 ft,Handi-Ramp,portable_ramp,CLEAN,True,1.750673681776151,cond,,2.097554685712299,6.1273578862165285,0.0
+79,Premium Series Shower Chair w/ Back & Arms,SpinLife,shower_chair,CONFLICT,True,1.3122222222222228,cat,,1.0907120891109547,1.2859180466351727,0.0
+80,Drive Medical Premium Series Shower Chair with Back and Arms,SafeWell Medical Supply,shower_chair,CONFLICT,False,0.44346373821636165,cat,,0.7151636881686741,0.8649762491063758,0.0
+81,Deluxe Shower Bath Chair with Back RTL12202KDR,American Discount Home Medical,shower_chair,CLEAN,True,1.2442901880563226,cond,,3.9203890108188117,4.3550156581971295,0.0
+82,Multifold Reach Ramp,SpinLife,portable_ramp,CLEAN,True,1.519588245175985,cond,,2.1989837145824858,5.3185588581159475,0.0
+83,"PVI Aluminum Multi-Fold Portable Wheelchair Ramp 5 Feet Standard 30""",Life Changing Mobility,portable_ramp,CLEAN,True,10.0,hard,constraint_violation,1.986120510719148,8.54430338822684,0.0
+84,"PVI Aluminum Multi-Fold Portable Wheelchair Ramp 6 Feet Standard 30""",Life Changing Mobility,portable_ramp,CLEAN,True,10.0,hard,constraint_violation,1.986120510719148,7.426324900528123,0.0
+85,"PVI Aluminum Multi-Fold Portable Wheelchair Ramp 8 Feet Standard 30""",Life Changing Mobility,portable_ramp,CLEAN,True,1.8806287184003267,cond,,2.2874755033817924,6.582200514401143,0.0
+86,Phonak Audéo L-312 (S Receiver),Phonak (datasheet),hearing_aid,CLEAN,True,10.0,hard,"out_of_bounds,constraint_violation",10.773959289722638,15.183711369800186,0.0
+87,Phonak Audéo L-312 (M Receiver),Phonak (datasheet),hearing_aid,CLEAN,True,10.0,hard,"out_of_bounds,constraint_violation",12.661440633741204,17.670072633389964,0.0
+88,Phonak Audéo L-312 (P Receiver),Phonak (datasheet),hearing_aid,CLEAN,True,10.0,hard,"out_of_bounds,constraint_violation",8.41163794924443,12.14291345034089,0.0
+89,Phonak Audéo L-312 (UP Receiver),Phonak (datasheet),hearing_aid,CLEAN,True,10.0,hard,"out_of_bounds,constraint_violation",8.76228610505229,12.808249832395942,0.0
+90,Phonak Audéo Lumity,HearingTracker / Zip Hearing,hearing_aid,CLEAN,True,10.0,hard,out_of_bounds,10.19030243247562,10.877307205572096,0.0
+91,MedSmart,e-pill Medication Reminders,medication_dispenser,CLEAN,True,1.1222225297802404,cond,,3.9223662889633557,3.9277788542308416,0.0
+92,Mobi Smart Pill/Medication Dispenser,The Senior List,medication_dispenser,CLEAN,False,0.1374763193428527,uni,,0.4811671176999845,0.3118137682374412,0.0
+93,LiveFine Automatic Pill Dispenser,The Senior List,medication_dispenser,CLEAN,False,0.49785696124368894,cat,,0.7798078774881075,1.0093684895524515,0.0
+94,MedaCube,The Senior List,medication_dispenser,CLEAN,True,2.0328006332970756,cond,,6.97413829959644,7.114802216539764,0.0
+95,Accent 1000,PRC-Saltillo,speech_generating_device,CLEAN,False,0.1604395604395603,cat,,0.2551766920551544,0.18735258956345333,0.0
+96,Drive Medical Cruiser III Lightweight Manual Wheelchair,A to Z Medical Equipment & Supplies,manual_wheelchair,CLEAN,False,0.7667332658488133,cond,,2.3069601758894662,2.6835664304708464,0.0
+97,"drive™ Cruiser III Lightweight Wheelchair, 20-Inch Seat Width #K320DFA-ELR",G&L Medical Equipment and Medical Supplies,manual_wheelchair,CLEAN,False,0.7920058485983994,cond,,2.305883256202529,2.772020470094398,0.0
+98,Invacare Tracer EX2 Wheelchair,"Express Medical Supply, Inc.",manual_wheelchair,CLEAN,False,0.5606471473897819,cond,,1.7660548924592814,1.962265015864237,0.0
+99,Invacare Tracer EX2 Fixed Arm Wheelchair,American Discount Home Medical,manual_wheelchair,CLEAN,False,0.5978406188417712,cond,,1.803595859117655,2.092442165946199,0.0
+100,LiveFine Automatic Pill Dispenser with Clear Lid | Up to 9 Doses Per Day | AA Battery Power,LiveFine,medication_dispenser,CLEAN,False,0.20950963391478086,cond,,0.5163044959203283,0.733283718701733,0.0
+101,LiveFine - 28-Day Automatic Pill Dispenser with Upgraded LCD Display and Key Lock - Frosted Lid,Best Buy,medication_dispenser,CLEAN,False,0.8446684894053316,cat,,0.7798078774881075,1.0093684895524515,0.0
+102,LiveFine Automatic Pill Dispenser with Frosted Lid | Up to 6 Doses Per Day | AA Battery Power,LiveFine,medication_dispenser,CLEAN,False,0.548850199207969,cond,,1.9135151656933909,1.9209756972278915,0.0
+103,Oticon Real miniRITE R 60,Oticon (datasheet),hearing_aid,CLEAN,False,0.46915662394955426,cond,,1.5955014876463254,1.64204818382344,0.0
+104,Oticon Real miniRITE R 85,Oticon (datasheet),hearing_aid,CLEAN,False,0.30573193322957243,cond,,0.8178160051122518,1.0700617663035035,0.0
+105,Oticon Real miniRITE R 100,Oticon (datasheet),hearing_aid,CLEAN,False,0.29529112240786276,cond,,0.8178160051122518,1.0335189284275197,0.0
+106,Oticon Real miniRITE R 105,Oticon (datasheet),hearing_aid,CLEAN,False,0.48203514543460063,cond,,1.3994733891226505,1.6871230090211022,0.0
+107,Jabra Enhance Select 300,HearingTracker,hearing_aid,CLEAN,False,0.2637053317053317,cat,,0.6976884058145314,0.6802955110021831,0.0
+108,Enhance Select 300,Hearing Buddy,hearing_aid,CLEAN,False,0.3263157894736842,cat,,0.6976884058145314,0.6678419479941996,0.0
+109,Outdoor-Rollator Olympos ATR,rehashop.de,rollator,DEFECT_OOS,True,1.0406529319673503,cond,,3.529209102778632,3.6422852618857258,0.0
+110,TOPRO Olympos ATR Rollator Offroad,medstore.at,rollator,CLEAN,False,0.5427806872221023,cond,,1.7384094097559721,1.8997324052773579,0.0
+111,Invacare Action 2 NG Manueller Rollstuhl,Invacare GmbH,manual_wheelchair,CLEAN,False,0.09459688202390368,cat,,0.06014502912767599,0.07077503487170429,0.0
+112,"Invacare Action2 NG Leichtgewichts-Rollstuhl, sicher und zuverlässig, bis 125 kg",Burbach + Goetz,manual_wheelchair,CLEAN,False,0.5157196515007271,cond,,1.549050845224304,1.8050187802525446,0.0
+113,Karma S Ergo 305 Ultra Light Wheelchair,Wheelchair India,manual_wheelchair,CLEAN,False,0.569461384545376,cond,,1.0389162068641602,1.993114845908816,0.0
+114,"Crutch, Adult, 8pr/cs",Drive Medical US,axillary_crutches,CLEAN,False,0.20795019484142863,cond,,0.6622783603871805,0.7278256819450002,0.0
+115,DRIVE ALUMINUM CRUTCHES,Just Walkers,axillary_crutches,CLEAN,False,0.21116108064243308,cond,,0.6622783603871805,0.7390637822485158,0.0
+116,Universal Aluminum Crutches RTL10433 by Drive,American Discount Home Medical,axillary_crutches,CLEAN,False,0.19606898276287196,cond,,0.585912709449964,0.6862414396700519,0.0
+117,"Medline Shower Chair with Backrest and Padded Armrests, 350 lb. Capacity",Betty Mills,shower_chair,CLEAN,False,0.7810317460317455,cat,,0.012212399089414766,0.07613274190304438,0.0
+118,Medline Shower Chair with Backrest and Padded Armrests,DMEsuperstore,shower_chair,CLEAN,True,1.6391071428571429,cat,,1.0786418250262058,1.2085622140282615,0.0
+119,Guardian Bariatric Shower Chair with Backrest and Reinforced Frame Aluminum 550lbs Gray 1Ct,Medline At Home,shower_chair,CLEAN,False,0.9357170704539127,cat,,1.9224841496680518,2.528898817978298,0.0
+120,Medline Bath/Shower Chair With Back,Home Health Care Shop,shower_chair,CLEAN,False,0.6915315315315315,cat,,1.011207137916189,1.293879065789524,0.0
+121,S-ERGO 305 – 29 lbs,Karman Healthcare,manual_wheelchair,CLEAN,False,0.36348867201794993,cond,,0.7380527578264795,1.2722103520628247,0.0
+122,Karman S-305 Ergonomic Wheelchair,1800wheelchair.com,manual_wheelchair,CLEAN,False,0.36348867201794993,cond,,0.7380527578264795,1.2722103520628247,0.0
+123,Karma S Ergo 305 Ultra Light Wheelchair,Mobility Kart,manual_wheelchair,CLEAN,False,0.5094261863809321,cond,,0.800089443494824,1.782991652333262,0.0
+124,S-305 Ergonomic Wheelchair,Med Mart,manual_wheelchair,CLEAN,False,0.36348867201794993,cond,,0.7380527578264795,1.2722103520628247,0.0
+125,explorē 5 – Pocket-size video magnifier,Humanware Australia,electronic_magnifier,CLEAN,False,0.3818855339930069,cond,,0.9424047585598551,1.3365993689755242,0.0
+126,Jazzy Air® 2 Power Wheelchair,MobilityWorks,power_wheelchair,DEFECT_OOS,False,0.39886431694016056,uni,,1.396025109290562,1.1205772157544027,0.0
+127,Golden Compass Sport GP605,Mobility Scooters Direct,power_wheelchair,CLEAN,True,2.335206849076381,er,,1.396025109290562,3.7064704742223156,0.6126748273373721
+128,120Cm (48 Inches) Ambutech Slimline Graphite Folding Long Cane - Marshmallow Tip,RNIB Shop,white_cane,CLEAN,False,0.6198634984360011,cond,,2.132747474517884,2.1695222445260036,0.0
+129,Ambutech graphite folding long cane - rolling ball tip,RNIB Shop,white_cane,DEFECT,False,0.5141464124121765,cond,,1.7260255039199073,1.799512443442618,0.0
+130,Ambutech No Jab graphite folding cane - 5 section - standard grip,RNIB Shop,white_cane,CLEAN,False,0.7994053884590105,cond,,2.6122939994885224,2.7979188596065367,0.0
+131,Accent 1000,Liberator Ltd,speech_generating_device,DEFECT,False,0.35714285714285665,cat,,0.25017327062342376,0.4094862027064803,0.0
+132,Accent 1000 Bundle,Liberator Australia,speech_generating_device,DEFECT,False,0.7945745521069847,cond,,1.015787896177547,2.7810109323744463,0.0
+133,TD I-16 (I-series),Sensory Guru,speech_generating_device,CONFLICT,False,0.6560068558172141,cond,,1.8061116362309089,2.2960239953602493,0.0
+134,Pride Jazzy Air 2 Powerchair,Lifestyle & Mobility,power_wheelchair,DEFECT_OOS,False,0.3829448497573601,cond,,1.1136177732417674,1.3403069741507603,0.0
+135,Pride Jazzy Air 2,Better Mobility Ltd,power_wheelchair,CONFLICT,False,0.39822735268897025,cond,,1.096049728951256,1.3937957344113958,0.0

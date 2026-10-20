@@ -1,0 +1,13 @@
+key,flag,reason
+0:58,false,specs and price appear plausible
+0:63,false,price and specs plausible
+0:64,true,"manufacturer field blank"
+0:65,true,"manufacturer field blank"
+0:69,true,"weight capacity ""1860 lbs"" implausibly high"
+0:73,false,consistent with weight and capacity
+0:75,false,length weight capacity consistent
+0:76,false,length weight capacity consistent
+0:77,false,length weight capacity consistent
+0:78,false,matches 8ft ramp elsewhere
+0:81,false,dimensions and capacity plausible
+0:82,false,weight and capacity plausible

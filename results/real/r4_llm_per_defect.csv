@@ -1,0 +1,11 @@
+defect,recall,n
+category_mismatch,1.0,4
+cross_listing_conflict,0.5,2
+decimal_shift,1.0,4
+exaggerated_claim,1.0,2
+implausible_value,1.0,2
+internal_inconsistency,1.0,2
+missing_required,1.0,5
+price_inversion,1.0,3
+price_misrepresentation,0.6666666666666666,3
+unit_mislabel,0.6666666666666666,3

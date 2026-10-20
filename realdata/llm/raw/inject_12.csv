@@ -1,0 +1,7 @@
+key,flag,reason
+1:123,false,specs internally consistent and plausible
+1:124,false,specs plausible for ultralight wheelchair
+1:125,false,unit conversions and specs consistent
+1:126,true,"Turning Radius given as both 23.25"" and 24.25"""
+1:128,true,"Weight 1400g implausible, ~10x too heavy"
+1:134,false,all unit conversions check out correctly

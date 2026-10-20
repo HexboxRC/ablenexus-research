@@ -1,0 +1,13 @@
+key,flag,reason
+1:25,true,"Max user weight 29kg contradicts 18st (~114kg)"
+1:27,true,"Missing manufacturer field"
+1:28,false,"No issues found"
+1:29,false,"No issues found"
+1:30,false,"No issues found"
+1:31,false,"No issues found"
+1:32,false,"No issues found"
+1:33,true,"Total Weight 0.9 KG's implausible, likely decimal error"
+1:34,false,"No issues found"
+1:35,false,"No issues found"
+1:36,false,"No issues found"
+1:38,false,"No issues found"

@@ -1,0 +1,151 @@
+rep,listing_id,flag,reason
+0,0,False,
+0,1,True,"Weight Capacity lists 19 lb, implausible"
+0,2,False,
+0,5,False,
+0,6,False,
+0,12,True,Complete Assembly weight 2749 lbs implausible
+0,13,False,
+0,20,True,Seat Width 26in exceeds Overall Width 24in
+0,23,True,Seat Width 17cm contradicts 20 inch
+0,25,False,
+0,27,True,Weight 28.5kg implausibly heavy for rollator
+0,28,False,
+0,29,False,manufacturer present; price and specs plausible
+0,30,False,specs plausible for rollator; no contradiction
+0,31,False,price_min below price_max; specs plausible
+0,32,False,price and specs plausible for rollator
+0,33,False,specs internally consistent; price plausible
+0,34,False,specs plausible; price consistent with device type
+0,35,False,specs plausible for standard rollator
+0,36,False,specs plausible; weight capacity normal
+0,38,False,detailed specs internally consistent and plausible
+0,42,False,magnification and battery life plausible
+0,43,False,weight and dimension unit conversions correct
+0,44,False,specs and conversions consistent; price plausible
+0,46,False,specs plausible and consistent
+0,47,False,specs plausible and consistent
+0,48,False,price range and specs consistent
+0,49,False,specs plausible and consistent
+0,50,True,manufacturer field is blank
+0,51,False,specs plausible and consistent
+0,52,False,specs plausible and consistent
+0,53,False,specs plausible and consistent
+0,54,False,specs plausible and consistent
+0,55,True,"LCD Display 70"" is implausible/decimal error"
+0,56,False,specs plausible and consistent
+0,57,False,specs plausible and consistent
+0,58,False,specs and price appear plausible
+0,63,False,price and specs plausible
+0,64,True,manufacturer field blank
+0,65,True,manufacturer field blank
+0,69,True,"weight capacity ""1860 lbs"" implausibly high"
+0,73,False,consistent with weight and capacity
+0,75,False,length weight capacity consistent
+0,76,False,length weight capacity consistent
+0,77,False,length weight capacity consistent
+0,78,False,matches 8ft ramp elsewhere
+0,81,False,dimensions and capacity plausible
+0,82,False,weight and capacity plausible
+0,83,False,prices and specs consistent
+0,85,False,specs consistent no price listed
+0,90,True,"price ""$8609"" implausible for one hearing aid"
+0,92,False,specs and price plausible
+0,93,False,specs and price plausible
+0,96,False,specs and price range consistent
+0,97,False,specs and price consistent
+0,100,False,specs and price plausible
+0,101,False,specs and price plausible
+0,102,False,specs and price plausible
+0,103,False,dB specs plausible no price
+0,104,False,dB specs plausible no price
+0,106,False,no problem found
+0,107,False,no problem found
+0,108,False,no problem found
+0,109,False,no problem found
+0,110,False,no problem found
+0,113,False,no problem found
+0,120,True,"category ""cognition/medication_dispenser"" but specs describe"
+0,121,False,no problem found
+0,122,False,no problem found
+0,123,False,no problem found
+0,124,False,no problem found
+0,125,False,no problem found
+0,126,True,Turning Radius contradicts itself: 23.25 vs 24.25
+0,128,False,no issue found
+0,134,True,Ground Clearance Rear 254mm implausible for wheelchair
+1,0,False,no issue found
+1,1,False,no issue found
+1,2,False,no issue found
+1,5,True,"Name says 13 lbs, spec says 24 lbs"
+1,6,False,no issue found
+1,12,False,no issue found
+1,13,True,manufacturer field is blank
+1,20,True,Weight Capacity 23kg contradicts 18 stone (114kg)
+1,23,False,no issue found
+1,25,True,Max user weight 29kg contradicts 18st (~114kg)
+1,27,True,Missing manufacturer field
+1,28,False,No issues found
+1,29,False,No issues found
+1,30,False,No issues found
+1,31,False,No issues found
+1,32,False,No issues found
+1,33,True,"Total Weight 0.9 KG's implausible, likely decimal error"
+1,34,False,No issues found
+1,35,False,No issues found
+1,36,False,No issues found
+1,38,False,No issues found
+1,42,False,no issues found
+1,43,True,price_min $859 exceeds price_max $603.04
+1,44,False,no issues found
+1,46,False,no issues found
+1,47,True,price_min $3759 exceeds price_max $3174.03
+1,48,False,no issues found
+1,49,False,no issues found
+1,50,False,no issues found
+1,51,False,no issues found
+1,52,False,no issues found
+1,53,False,no issues found
+1,54,False,no issues found
+1,55,False,plausible specs and price
+1,56,True,"braille display categorized as ""shower_chair"""
+1,57,True,"braille notetaker declared ""speech_generating_device"""
+1,58,False,"dimensions consistent, category matches"
+1,63,False,plausible cane specs and price
+1,64,True,"folding cane declared ""shower_chair"""
+1,65,False,plausible cane specs and price
+1,69,False,plausible ramp specs and price
+1,73,False,plausible ramp specs and price
+1,75,True,price_min $187 exceeds price_max $118.94
+1,76,False,wide but plausible price range
+1,77,False,wide but plausible price range
+1,78,True,Length spec 0.8 ft should be 8 ft
+1,81,False,Specs consistent and plausible
+1,82,False,Specs consistent and plausible
+1,83,False,Specs consistent and plausible
+1,85,False,"Missing price only, not implausible"
+1,90,False,Specs plausible for hearing aid
+1,92,False,Compartment capacity plausible for dispenser
+1,93,False,Specs consistent and plausible
+1,96,True,Price ~$1000-1700 too high for wheelchair
+1,97,False,Specs and price plausible
+1,100,False,Specs consistent and plausible
+1,101,False,Specs consistent and plausible
+1,102,True,"alarm interval '7 seconds' implausible, likely minutes"
+1,103,False,hearing aid specs plausible; price n/a
+1,104,False,hearing aid specs plausible for power model
+1,106,False,hearing aid specs plausible for top model
+1,107,False,hearing aid specs and price consistent
+1,108,False,hearing aid specs and price consistent
+1,109,False,rollator specs and price plausible
+1,110,False,rollator price range and specs plausible
+1,113,False,wheelchair specs and price range plausible
+1,120,False,shower chair specs and price plausible
+1,121,False,wheelchair specs and price plausible
+1,122,False,wheelchair specs and price plausible
+1,123,False,specs internally consistent and plausible
+1,124,False,specs plausible for ultralight wheelchair
+1,125,False,unit conversions and specs consistent
+1,126,True,"Turning Radius given as both 23.25"" and 24.25"""
+1,128,True,"Weight 1400g implausible, ~10x too heavy"
+1,134,False,all unit conversions check out correctly

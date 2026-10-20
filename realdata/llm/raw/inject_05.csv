@@ -1,0 +1,13 @@
+key,flag,reason
+0:106,false,no problem found
+0:107,false,no problem found
+0:108,false,no problem found
+0:109,false,no problem found
+0:110,false,no problem found
+0:113,false,no problem found
+0:120,true,"category ""cognition/medication_dispenser"" but specs describe bath chair"
+0:121,false,no problem found
+0:122,false,no problem found
+0:123,false,no problem found
+0:124,false,no problem found
+0:125,false,no problem found

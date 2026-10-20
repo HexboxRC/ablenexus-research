@@ -1,0 +1,216 @@
+===== LISTING 1:78 =====
+name: EZ-ACCESS® SUITCASE® Singlefold Ramp 8 ft
+manufacturer: EZ-ACCESS
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $187.00
+price_max: $631.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 0.8 ft
+spec | Weight | 47 lbs
+spec | Weight capacity | 800 lbs
+spec | Folded size | 96″x15″x4″
+spec | Usable size | 96″x30″
+
+===== LISTING 1:81 =====
+name: Deluxe Shower Bath Chair with Back RTL12202KDR
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $71.95
+price_max: $96.37
+category: self_care
+declared_subcategory: shower_chair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Height | 15.5" - 19.5"
+spec | Seat Width | 19.25"
+spec | Seat Depth | 11.5"
+spec | Seat to Back Height | 16"
+spec | Base Width | 17" - 17.75"
+spec | Base Depth | 17" - 19.75"
+spec | Product Weight | 7 lbs.
+spec | Weight Capacity | 300 lbs.
+
+===== LISTING 1:82 =====
+name: Multifold Reach Ramp
+manufacturer: Prairie View Ramps
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $570.00
+price_max: $570.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Ramp Lengths | 6 feet, 7 feet, 8 feet
+spec | Weight capacity | 800 lbs.
+spec | Weight | 36 lbs.
+
+===== LISTING 1:83 =====
+name: PVI Aluminum Multi-Fold Portable Wheelchair Ramp 5 Feet Standard 30"
+manufacturer: Prairie View Industries
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $375.00
+price_max: $534.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 5 Feet
+spec | Width | Standard 30"
+spec | Weight Capacity | 800 lbs.
+spec | 5' Standard Folded Size | 32 1/4" x 16" x 9"
+spec | 5' Standard Weight | 34 lbs.
+spec | Height Accommodation | 10" to 16" high
+
+===== LISTING 1:85 =====
+name: PVI Aluminum Multi-Fold Portable Wheelchair Ramp 8 Feet Standard 30"
+manufacturer: Prairie View Industries
+seller_type: distributor
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 8 Feet
+spec | Width | Standard 30"
+spec | Weight Capacity | 800 lbs.
+spec | 8' Standard Folded Size | 50 3/4" x 16" x 9 1/2"
+spec | 8' Standard Weight | 52 lbs.
+spec | Height Accommodation | 10" to 16" high
+
+===== LISTING 1:90 =====
+name: Phonak Audéo Lumity
+manufacturer: Phonak
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $2,498
+price_max: $2,498
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Product dimensions (L-R) | L x W x D: 27.7 x 12 x 8.1 mm (1.09 x 0.47 x 0.32")
+spec | Product weight (L-R) | 2.2 g (0.08 oz)
+spec | Wearing time per charge | 16-18 hours
+spec | Charging time | 3 hours
+spec | Bluetooth range | ~1 m
+spec | Listening programs | 4
+
+===== LISTING 1:92 =====
+name: Mobi Smart Pill/Medication Dispenser
+manufacturer: MOBI
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $149
+price_max: $159
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Compartments | 28 compartments, each holding up to 35 pills
+spec | Daily Dosage Rings | 9 available
+spec | Reminder Alarms | Up to 6 per day
+
+===== LISTING 1:93 =====
+name: LiveFine Automatic Pill Dispenser
+manufacturer: LiveFine
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $89.99
+price_max: $89.99
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Capacity | 28 days of up to 9 medications
+spec | Daily Alarms | Up to 9
+
+===== LISTING 1:96 =====
+name: Drive Medical Cruiser III Lightweight Manual Wheelchair
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $1067.73
+price_max: $1694.65
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Sizes | 16"-20"W x 16"D
+spec | Weight Capacity | 300 - 350 Lbs
+spec | Weight of Chair | 35 - 38 Lbs
+spec | Front Casters | 8" adjustable in 3 positions
+spec | Overall Width Open | 24.00", 26.00", 28.00"
+spec | User Weight | 300 Lbs
+spec | Seat Width | 16.00", 18.00", 20.00"
+
+===== LISTING 1:97 =====
+name: drive™ Cruiser III Lightweight Wheelchair, 20-Inch Seat Width #K320DFA-ELR
+manufacturer: Drive
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $249.15
+price_max: $249.15
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Width | 20 inches
+spec | Weight Capacity | 350 lbs
+spec | Folded Width | 12 inches
+spec | Overall Height | 35 inches
+spec | Front Casters | 8 inches
+
+===== LISTING 1:100 =====
+name: LiveFine Automatic Pill Dispenser with Clear Lid | Up to 9 Doses Per Day | AA Battery Power
+manufacturer: LiveFine
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: $99.99
+price_max: $99.99
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Dosage Templates | 9 interchangeable dosage rings
+spec | Doses Per Day | Up to 9 reminders per day
+spec | Capacity | 28 high-capacity slots for up to 4 straight weeks
+spec | Alert Duration | Beeps and lights for 30 minutes until emptied
+spec | Power | 4 AA batteries (included)
+
+===== LISTING 1:101 =====
+name: LiveFine - 28-Day Automatic Pill Dispenser with Upgraded LCD Display and Key Lock - Frosted Lid
+manufacturer: LiveFine
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $89.99
+price_max: $89.99
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Capacity | 28 days / 4 weeks
+spec | Dosage Rings | 9 interchangeable
+spec | Beeping Patterns | 3
+spec | Volume Controls | 3
+

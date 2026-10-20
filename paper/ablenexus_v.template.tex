@@ -1,0 +1,152 @@
+\documentclass[conference,compsoc]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\sysname}{AbleNexus-V}
+\setlength{\textfloatsep}{6pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{2pt}
+
+\begin{document}
+
+\title{\sysname: Evidence-Graded Verification of Heterogeneous Assistive Technology Product Listings, from Simulation to Real Marketplaces}
+
+\author{\IEEEauthorblockN{Aarav Bansal}
+\IEEEauthorblockA{Plano West Senior High School\\
+Plano, Texas, USA\\
+aaravbansal.x@gmail.com}
+\and
+\IEEEauthorblockN{Madhava Bhadriraju}
+\IEEEauthorblockA{Blue Valley West High School\\
+Overland Park, Kansas, USA\\
+madhbhad@gmail.com}}
+
+\maketitle
+
+\begin{abstract}
+An estimated 2.5 billion people need at least one assistive product, yet buyers must compare listings that describe the same device in different units, currencies, formats and vocabularies, and that sometimes misstate specifications. We present \sysname, the verification layer of AbleNexus, an assistive technology (AT) marketplace that grades each listing on a four-level evidence ladder. \sysname{} combines unit-aware normalisation, physical constraints, robust corpus statistics and cross-listing entity resolution into an explainable risk score. We evaluate it in two ways. On a simulator with ten ground-truth defect classes (five corpora of 100{,}000 listings), it reaches F1 %%SF1%% versus %%SF1B0%% for the platform's current rule-based interpreter. We then collect 136 real listings of 72 products from 86 sellers in 10 countries, annotate the attribute and value of 397 specification rows, and audit every listing, finding problems in 21\% of them. On held-out real listings, normalisation recovers 86\% of annotated values (20\% for the current parser), and with injected defects the pipeline cuts the share of defective listings that would pass automated review from 17.8\% to 6.2\%, at the cost of flagging 23\% of clean listings, mostly because distinct product variants are hard to tell apart by name. A zero-shot LLM detector, run on the same listings, beats the pipeline on defects visible inside a single listing yet flags none of the audited cross-seller conflicts, which the pipeline is built to find. The simulator, corpus and annotations are available from the authors, and we report where simulated results do not transfer.
+\end{abstract}
+
+\begin{IEEEkeywords}
+data quality, error detection, entity resolution, data integration, assistive technology, sim-to-real
+\end{IEEEkeywords}
+
+\section{Introduction}
+Assistive technology (AT), such as wheelchairs, hearing aids and braille displays, enables independent living for people with functional limitations. The WHO--UNICEF \emph{Global Report on Assistive Technology} estimates that 2.5 billion people need assistive products, rising to 3.5 billion by 2050, and that access ranges from 3\% to 90\% across countries~\cite{who2022great}. Part of that gap is informational. Specifications sit on thousands of manufacturer and distributor pages, in different languages, units and currencies, and nobody normalises them.
+
+These discrepancies have concrete consequences for buyers. A rollator in our corpus is sold by its manufacturer at 23\,lb and by a distributor at 17\,lb; the same power chair is advertised at 4\,mph on one page and 4.5\,mph on another. A caregiver who has to lift the device into a car cannot tell which page to believe. Unit errors of this kind have been expensive before~\cite{nasa1999mco}.
+
+AbleNexus is a marketplace we are building to organise AT product data. Every listing carries a \emph{verification level}: 0 (unverified), 1 (checked by an automated interpreter), 2 (documents reviewed by staff) or 3 (reviewed by an independent third party). Only Level~1 has to scale to every submission, and the interpreter we first shipped does very little: it checks that required fields are present and that the minimum price is below the maximum. That is no defence against listings that write ``15.4 kg'', ``34 lbs'' or ``15,4 kg'' for the same number, that call one field ``Weight'', ``Net Weight'' or ``Weight Without Rigging's'', or that simply state the wrong value.
+
+In this paper, we explore how automated verification can leverage existing marketplace evidence: a physical model of each product type, the distribution of the catalogue, and other listings of the same product. We contribute (i)~\sysname, a seven-stage pipeline turning knowledge, statistical and cross-listing evidence into an explainable Level~0/1 recommendation; (ii)~a simulator with ten ground-truth defect classes; (iii)~a real corpus of 136 listings with gold labels, an audit and an entity-level split; and (iv)~an evaluation that pairs simulation with held-out real data and reports the gap between them.
+
+\section{Related Work}
+Declarative data validation at scale is provided by Deequ~\cite{schelter2018deequ} and TensorFlow Data Validation~\cite{breck2019tfdv}, but both assume a fixed schema with typed columns. Our input is the opposite: free-text key/value rows whose attribute, unit and locale must be recovered before any constraint can be written. Abedjan et al.~\cite{abedjan2016detecting} showed that combining error detectors beats any single one, a principle behind Raha~\cite{mahdavi2019raha} and HoloClean~\cite{rekatsinas2017holoclean}; we follow it, choosing channels that stay explainable to a seller. The statistical channels use median/MAD scores~\cite{leys2013mad}, and Isolation Forest~\cite{liu2008iforest} is a baseline. Schema matching~\cite{rahm2001schema}, blocking~\cite{papadakis2020blocking}, product matching~\cite{primpeli2019wdc} and truth discovery~\cite{li2016truth} are long-standing problems in big-data integration~\cite{dong2013bdi}. We use lightweight versions of them as \emph{evidence for verification} rather than as ends in themselves. We are not aware of prior work on AT product data or on graded trust ladders for listings.
+
+\section{Data}\label{sec:data}
+\textbf{Listing model.} A listing mirrors the AbleNexus submission form: name, manufacturer, category, intended use and users, country, currency, free-text minimum and maximum price, seller type (manufacturer or distributor) and specification rows (free-text key, value, optional unit). The verifier outputs $\hat y\in\{0,1\}$ (defective) and a score, and a listing passes as Level~1 only if $\hat y=0$. This is all Level~1 sees. Documents a seller uploads, such as spec sheets or test reports, are evidence for Levels~2 and~3; extracting values from them, and checking a claim against its own document, sit upstream and downstream of this work and are not studied here. Each of 12 product types (manual and power wheelchairs, rollators, crutches, electronic magnifiers, braille displays, white canes, hearing aids, speech-generating devices, shower chairs, portable ramps and medication dispensers) has 3--5 \emph{schema attributes}, such as weight, user-weight capacity, range, battery life and magnification.
+
+\textbf{Simulator.} Product values are drawn from correlated, physically grounded distributions (e.g., power-chair range $=$ battery energy$/$18--40\,Wh/km). Each product is listed 1--4 times, by its manufacturer (70\% of products) and by distributors in five regions. Listings vary in currency, units, decimal commas, Indian grouping, 35\% unseen key aliases, typos, phrasings (``Up to'', dual units) and 1--5 \emph{non-schema rows} such as seat depth. A fraction $\pi{=}0.2$ of listings receives one of ten defects: missing field, price inversion, unit mislabel, decimal shift, implausible value, internal inconsistency, category mismatch, price misrepresentation, exaggerated claim, or cross-listing conflict.
+
+\textbf{Real corpus.} We collected 136 public listings (September 2026) of 72 products across all 12 types, from 86 sites in 10 countries and 7 currencies, including German and Swedish pages. Specification tables were copied verbatim with their source URLs; non-numeric and administrative rows were dropped by a fixed rule, leaving 989. Three annotation passes followed: which rows state a schema attribute (397 of them) and with what value, which listings are the same product, and an audit of each listing. Table~\ref{tab:norm} shows what the first pass faces.
+
+Audit labels are \textsc{Defect} (a schema value that is internally inconsistent, missing a required field, or ${>}10\%$ off the manufacturer's own figure), \textsc{Defect-oos} (such an error only outside the schema attributes), \textsc{Conflict} (${>}10\%$ disagreement between sellers with no manufacturer source) and \textsc{Clean}, with counts 10, 9, 9 and 108: 21\% of listings carry a data problem. Examples include ``105\,cm (54 inches)'', the rollator weight above and the 4.5\,mph power chair. Products, not listings, were split at random into \emph{development} (32 products, 52 listings) and held-out \emph{test} (40 products, 84 listings) sets, so no product appears on both sides.
+
+\begin{table}[t]
+\caption{Real specification rows and what S1--S2 must produce. The last row is a component measurement that must \emph{not} become the product weight.}\label{tab:norm}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{1.55cm}p{2.1cm}p{1.45cm}p{1.5cm}@{}}
+\toprule
+Raw key & Raw value & Attribute & Canonical \\ \midrule
+Weight Without Rigging's & 24 lbs. & weight & 10.9\,kg \\
+Gewichts\-kapazit\"at & bis 125 kg & max user weight & 125\,kg \\
+Seat Height Range & 16 inches to 21 inches & min/max seat height & 40.6 / 53.3\,cm \\
+Maximum Speed & Up to 4 mph (6.4 km/h) & max speed & 6.44\,km/h \\
+Weight of Base & 97 lbs & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{The \sysname{} Pipeline}\label{sec:method}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize, >=Stealth,
+  box/.style={draw, rounded corners=1pt, align=center, minimum height=5mm, minimum width=12mm, inner sep=1.2pt, fill=#1},
+  box/.default=gray!8]
+\node[box] (in) at (0,0) {Listings\\(free text)};
+\node[box=blue!8] (s1) at (1.5,0) {S1 key\\canonicalise};
+\node[box=blue!8] (s2) at (3.0,0) {S2 parse,\\units, FX};
+\node[box=green!10, minimum width=21mm] (s3) at (5.0,1.05) {S3 hard checks};
+\node[box=green!10, minimum width=21mm] (s45) at (5.0,0.35) {S4/S5 robust stats};
+\node[box=orange!12, minimum width=21mm] (s6) at (5.0,-0.35) {S6 entity resolution};
+\node[box=orange!12, minimum width=21mm] (s7) at (5.0,-1.05) {S7 category fit};
+\node[box=red!8] (sc) at (7.05,0) {Risk score $r$\\Level 0/1\\+ reasons};
+\draw[->] (in) -- (s1); \draw[->] (s1) -- (s2);
+\foreach \n in {s3,s45,s6,s7} {\draw[->] (s2.east) -- (\n.west); \draw[->] (\n.east) -- (sc.west);}
+\end{tikzpicture}
+\caption{\sysname{} stages: normalisation (blue) feeds four evidence channels.}\label{fig:pipe}
+\end{figure}
+
+Two normalisation stages turn a listing into numbers, and four channels then look for trouble from different directions: physics (S3), the catalogue (S4/S5), other sellers of the same product (S6) and the declared category (S7). They stay separate on purpose, because the flag a seller receives has to name what is wrong.
+
+\textbf{S1 Key canonicalisation.} Normalised keys are scored against a small seed alias list per attribute with $0.4J+0.3C+0.3R$ (token Jaccard, alias coverage, character ratio). The score drops by 0.3 when the key names a component the alias does not (``\emph{Battery} Weight''), and a key is accepted above 0.62. Collisions are resolved by score, near-ties by closeness to the corpus median. A row that matches nothing can still be assigned by physical dimension, but only if it is the sole candidate for the only free attribute of that dimension. A min/max key whose value is a range (``Seat Height Range 16 to 21 in'') fills both attributes.
+
+\textbf{S2 Normalisation.} A locale-aware parser handles thousands and decimal separators, Indian grouping and feet-inches, then reads the unit that follows the number, ignoring trailing text, or the one that closes a range. Values go to canonical units through a dimension-typed lexicon and prices to USD at fixed rates. When a fuzzy key match implies the wrong dimension, the row is dropped as a mapping error, not reported as a data error.
+
+\textbf{S3 Hard checks.} Required fields, price order, per-type physical and price bounds, and declarative cross-field constraints (8 of 12 types, e.g., $\text{range}\le\text{battery}/12$\,Wh/km, min${<}$max). Any violation sets $r\geq10$.
+
+\textbf{S4/S5 Statistics.} S4 scores each value on the log scale as $z^u=|x-\operatorname{med}|/(1.4826\,\mathrm{MAD})$ within its product type~\cite{leys2013mad}. S5 fits a trimmed log-linear model of each attribute on the others and reports the robust $z^c$ of the residual, which catches values that are individually plausible but wrong in combination.
+
+\textbf{S6 Entity resolution.} Listings are blocked on brand and model code; names without a code are matched pairwise on significant tokens (overlap ${\ge}0.67$, model and variant tokens must agree). The deviation $d=\max_a|\log v_a-\log v^{\text{ref}}_a|$ is measured against the block median, price down-weighted $4\times$. With only two listings there is no majority, so the flag goes to the member further from the product-type median~\cite{li2016truth}, or to one matching two incompatible variants.
+
+\textbf{S7 Category fit.} The margin of the best other-category schema over the declared one, computed over informative keys only.
+
+\textbf{Decision.} The risk score is
+\begin{equation*}
+r=\max\!\left(10\,\mathbb{1}[\text{S3}],\ \tfrac{z^u}{\tau_u},\ \tfrac{z^c}{\tau_c},\ \tfrac{d}{\log(1+\delta)},\ \tfrac{m}{\kappa}\right).
+\end{equation*}
+A listing is flagged if $r\ge1$ and recommended for Level~1 otherwise, and the largest term is reported as the reason. Cost per listing is linear in its rows; S6 is the only stage that compares listings, and blocking keeps it near-linear. The output matches AbleNexus' \texttt{ProductInterpreter} interface, so the pipeline can replace the current interpreter without UI changes.
+
+\section{Protocol}\label{sec:setup}
+\textbf{Simulation.} Thresholds for every method and ablation are tuned by grid search on a validation corpus (50k listings), maximising listing-level F1. The tuned values are $\tau_u{=}4$, $\tau_c{=}4$, $\delta{=}0.15$ and $\kappa{=}0.35$. We report mean$\pm$sd over five test corpora of 100k listings. Besides precision, recall and F1 we report \emph{leak}, the share of listings passed as Level~1 that are in fact defective, since that is what a buyer eventually sees.
+
+\textbf{Real data.} The simulation-tuned thresholds are frozen. The simulator was made more realistic, and S1, S2 and S6 were revised, using errors observed \emph{only} on the development split; the test split was then run once. R1 measures normalisation against the gold values. R2 compares flags on the unmodified listings with the audit. R3 injects the ten defect classes at the string level into the 75 test listings whose schema values the audit found error-free: each of 200 replicates corrupts 20\% of them, and the rest serve as negatives. Statistics (S4/S5) come from the real corpus itself, because statistics borrowed from a simulated reference catalogue proved miscalibrated on the development split (Sec.~\ref{sec:disc}).
+
+\textbf{Baselines.} \emph{B0} is a faithful port of the current interpreter, JavaScript \texttt{Number()} price parsing included. \emph{B1} adds static Deequ-style rules~\cite{schelter2018deequ}: locale parsing, exact aliases, units and bounds. \emph{B2} adds \sysname's normalisation and a per-type Isolation Forest~\cite{liu2008iforest} with a tuned quantile. \emph{B3}, introduced in Sec.~\ref{sec:results}, is a zero-shot large language model given one listing at a time.
+
+\section{Results}\label{sec:results}
+%%SIMRESULTS%%
+
+\subsection{Real-world evaluation (held-out test split)}
+%%REALRESULTS%%
+
+\section{Discussion and Limitations}\label{sec:disc}
+%%DISCUSSION%%
+
+\textbf{False-positive error analysis.} We read every clean test listing the pipeline flags. Most are entity merges of sized variants, as above. Two come from the hard checks: on a rollator page the row ``Wheel Size 8-inch'' was assigned to seat height and then failed the seat-height bound, and on a wheelchair page a fuzzy match implied the wrong dimension. Two come from category fit, on pages that list box dimensions and app features but no schema attribute at all; on one, ``Cell display capacity'' should have been read as braille cells. None is a wrong specification. Each is a gap we can close: an alias to add, an assignment that should have been refused, or a bound taken from the simulator rather than the market.
+
+\textbf{Where an LLM belongs.} Our Level~1 verifier is deterministic, and R4 shows the price: for defects inside one listing a zero-shot LLM is simply better, reading every row rather than the 3--5 the schema knows. It is worse on the evidence that motivated this work, since a conflict between sellers is visible in neither listing alone. The two are complementary: send the text to an LLM, the normalised values to S3--S5 and the product block to S6, then merge the flags. Cost and auditability decide where each runs. One call per submission is affordable; rescoring a catalogue after a currency update is not, while the pipeline rescores 300k listings in four minutes and names the rule each flag violates. We ran the LLM once, so we cannot say how stable its verdicts are.
+
+\textbf{Threats to validity.} The audit treats manufacturer pages as ground truth, and those are occasionally wrong themselves. Labels were pre-annotated with AI help, then checked by both authors against the saved page text; we did not measure inter-annotator agreement. The corpus is a snapshot of public seller pages, standing in for submissions the marketplace has not yet received, so real sellers may write shorter or messier tables than these; pages also change, and a listing accurate today can drift tomorrow. The LLM comparison is thinner than the rest: two injection replicates rather than 200, one run with no variance estimate, and a model from the same family as the assistant that pre-annotated the corpus, so we cannot rule out shared blind spots. Finally, our bounds encode one view of what each product type can be, so a genuine but unusual device, a bariatric rollator say, is likely to be flagged; the ladder absorbs that by holding it at Level~0 for a person rather than rejecting it.
+
+\textbf{Deployment path.} S1--S7 map onto the interpreter seam the app already has, so the port is one TypeScript module. Statistics (S4/S5) and entity blocks (S6) must be precomputed from the catalogue and refreshed on a schedule, since one submission cannot supply them. A flagged listing stays at Level~0 with its reason shown to the seller, and staff decisions on S6 flags are the labels a learned variant matcher needs.
+
+\section{Conclusion}
+%%CONCLUSION%%
+
+\section*{Reproducibility and Acknowledgment}
+Every number in Sections~\ref{sec:results} and~\ref{sec:disc} is written into the paper by a script reading the result files, so none is transcribed by hand. Randomness is seeded (validation 100, test 1--5, sweeps 1001--1003); a full run takes about an hour on two cores. The simulator, pipeline, baselines, the corpus with its source URLs, the annotations, the LLM prompts and the audit evidence are archived with this submission and available from the authors. AI assistants gave coding, drafting and pre-annotation support and provide the B3 baseline; all labels were checked by the authors.
+
+{\footnotesize
+\bibliographystyle{IEEEtran}
+\bibliography{refs}}
+\end{document}

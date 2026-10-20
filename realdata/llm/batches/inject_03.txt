@@ -1,0 +1,211 @@
+===== LISTING 0:58 =====
+name: Orbit Reader 20 Braille Display
+manufacturer: Orbit Research
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: £449.00
+price_max: £449.00
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Height | 3.2cm
+spec | Length | 11cm
+spec | Width | 17cm
+spec | Cell display capacity | 20
+
+===== LISTING 0:63 =====
+name: AmbuTech Folding Graphite Cane
+manufacturer: AmbuTech
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $52.50
+price_max: $63.00
+category: vision
+declared_subcategory: white_cane
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Lengths Available | 42", 44", 46", 48", 50", 52", 56", 58", 60"
+spec | Weight Reduction | 20% lighter than aluminum
+
+===== LISTING 0:64 =====
+name: Folding Graphite White Cane with Ceramic Tip
+manufacturer: 
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $43.49
+price_max: $43.49
+category: vision
+declared_subcategory: white_cane
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Sections | 4 or 5
+spec | Length Options | 34" to 60"
+
+===== LISTING 0:65 =====
+name: Ambutech Graphite Folding Cane
+manufacturer: 
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $60.00
+price_max: $60.00
+category: vision
+declared_subcategory: white_cane
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Available Lengths | 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64 inches
+spec | Number of Sections | 4 sections (40-56 inches); 5 sections (58-64 inches)
+
+===== LISTING 0:69 =====
+name: SUITCASE® Singlefold AS Ramp 2-FT
+manufacturer: EZ-ACCESS
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: $190.00
+price_max: $190.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 2-FT
+spec | Usable Size | 2' x 29.5"
+spec | Folded Size | 24" x 15" x 4.5"
+spec | Weight | 6 lbs. each (2 sections)
+spec | Weight Capacity | 1860 lbs.
+spec | Usable Width | 29.5"
+
+===== LISTING 0:73 =====
+name: 8' EZ-ACCESS® SUITCASE® Aluminum Singlefold Wheelchair Ramp - 800 lb. Capacity
+manufacturer: EZ-ACCESS
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $457.00
+price_max: $457.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 8'
+spec | Width | 30"
+spec | Maximum Rise | 16"
+spec | Folded Length | 96"
+spec | Folded Width | 15"
+spec | Folded Height | 4"
+spec | Weight | 47 lbs.
+spec | Maximum Capacity | 800 lbs.
+
+===== LISTING 0:75 =====
+name: EZ-ACCESS® SUITCASE® Singlefold Ramp 2 ft
+manufacturer: EZ-ACCESS
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $187.00
+price_max: $631.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 2 ft
+spec | Weight | 11 lbs
+spec | Weight capacity | 800 lbs
+spec | Folded size | 24″x15″x4″
+spec | Usable size | 24″x30″
+
+===== LISTING 0:76 =====
+name: EZ-ACCESS® SUITCASE® Singlefold Ramp 3 ft
+manufacturer: EZ-ACCESS
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $187.00
+price_max: $631.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 3 ft
+spec | Weight | 17 lbs
+spec | Weight capacity | 800 lbs
+spec | Folded size | 36″x15″x4″
+spec | Usable size | 36″x30″
+
+===== LISTING 0:77 =====
+name: EZ-ACCESS® SUITCASE® Singlefold Ramp 5 ft
+manufacturer: EZ-ACCESS
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $187.00
+price_max: $631.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 5 ft
+spec | Weight | 29 lbs
+spec | Weight capacity | 800 lbs
+spec | Folded size | 60″x15″x4″
+spec | Usable size | 60″x30″
+
+===== LISTING 0:78 =====
+name: EZ-ACCESS® SUITCASE® Singlefold Ramp 8 ft
+manufacturer: EZ-ACCESS
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $187.00
+price_max: $631.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 8 ft
+spec | Weight | 47 lbs
+spec | Weight capacity | 800 lbs
+spec | Folded size | 96″x15″x4″
+spec | Usable size | 96″x30″
+
+===== LISTING 0:81 =====
+name: Deluxe Shower Bath Chair with Back RTL12202KDR
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $71.95
+price_max: $96.37
+category: self_care
+declared_subcategory: shower_chair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Height | 15.5" - 19.5"
+spec | Seat Width | 19.25"
+spec | Seat Depth | 11.5"
+spec | Seat to Back Height | 16"
+spec | Base Width | 17" - 17.75"
+spec | Base Depth | 17" - 19.75"
+spec | Product Weight | 7 lbs.
+spec | Weight Capacity | 300 lbs.
+
+===== LISTING 0:82 =====
+name: Multifold Reach Ramp
+manufacturer: Prairie View Ramps
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $157.19
+price_max: $157.19
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Ramp Lengths | 6 feet, 7 feet, 8 feet
+spec | Weight capacity | 800 lbs.
+spec | Weight | 36 lbs.
+

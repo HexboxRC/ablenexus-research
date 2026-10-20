@@ -1,0 +1,85 @@
+listing_id,flag,reason
+0,False,specs and price consistent
+1,False,"specs consistent, price not collected"
+2,False,specs and price consistent
+5,True,overall length 28in shorter than width
+6,True,overall length 28in shorter than width
+12,False,unit conversions and specs consistent
+13,False,specs and price consistent
+14,False,weight components sum correctly
+20,False,specs and price consistent
+22,False,specs and price consistent
+23,False,specs and price consistent
+25,False,weights ordered consistently
+26,False,specs plausible for lightweight wheelchair
+27,False,HD rollator specs internally consistent
+28,False,"specs plausible, no contradiction found"
+29,False,duplicate weight capacity but consistent
+30,False,specs plausible for rollator
+31,False,"specs plausible, price range reasonable"
+32,False,specs consistent with product line
+33,False,dual-size specs internally consistent
+34,True,handle height exceeds overall height
+35,False,specs plausible for rollator
+36,False,"specs plausible, consistent with capacity"
+37,False,specs plausible for rollator
+38,False,specs internally consistent
+41,True,manufacturer field is blank
+42,False,"specs consistent, price optional"
+43,False,specs and conversions consistent
+44,False,specs and conversions consistent
+45,False,specs plausible for device
+46,False,specs internally consistent
+47,False,specs and conversions consistent
+48,False,price range and specs fine
+49,False,specs match known device
+50,False,dimension conversions consistent
+51,False,price and specs consistent
+52,False,specs and price plausible
+53,False,specs and price plausible
+54,False,missing price not enumerated issue
+55,False,specs and price plausible
+56,False,specs and price plausible
+57,False,specs and price plausible
+58,False,dimensions consistent unit conversion
+63,False,price and specs plausible
+64,False,price and specs plausible
+65,False,price and specs plausible
+69,False,specs consistent for ramp type
+73,False,specs consistent for ramp type
+75,False,specs and price consistent with product
+76,False,specs and price consistent with product
+77,False,specs and price consistent with product
+78,False,specs and price consistent with product
+79,False,specs plausible for shower chair
+80,False,specs plausible for shower chair
+81,True,seat depth 11.5in implausibly shallow vs width
+82,False,weight and price plausible for adjustable ramp
+83,False,specs internally consistent for ramp length
+85,False,"specs internally consistent, price not collected"
+90,True,bluetooth range ~1m implausibly short
+92,True,35 pills per compartment implausibly high
+93,False,"specs consistent, no issues"
+96,False,price range and specs consistent
+97,False,specs and price consistent
+100,False,specs internally consistent
+101,False,specs internally consistent
+102,False,doses and alarms match title
+103,False,OSPL90 and gain plausible
+104,False,OSPL90 and gain plausible
+106,False,OSPL90 and gain plausible
+107,False,battery and charge specs consistent
+108,False,battery life plausible
+109,True,price too low for outdoor rollator
+110,False,no issues found
+113,False,specs and price consistent
+120,False,plausible shower chair specs
+121,False,specs consistent with device type
+122,False,specs consistent with device type
+123,False,specs and price consistent
+124,False,wide but plausible price range
+125,False,plausible pocket magnifier specs
+126,True,turning radius contradicts itself twice
+128,False,plausible folding cane specs
+134,True,ground clearance implausibly high wheelchair
+135,False,specs internally consistent

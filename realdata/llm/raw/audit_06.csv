@@ -1,0 +1,13 @@
+key,flag,reason
+110,false,"no issues found"
+113,false,"specs and price consistent"
+120,false,"plausible shower chair specs"
+121,false,"specs consistent with device type"
+122,false,"specs consistent with device type"
+123,false,"specs and price consistent"
+124,false,"wide but plausible price range"
+125,false,"plausible pocket magnifier specs"
+126,true,"turning radius contradicts itself twice"
+128,false,"plausible folding cane specs"
+134,true,"ground clearance implausibly high wheelchair"
+135,false,"specs internally consistent"

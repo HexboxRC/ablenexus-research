@@ -1,0 +1,218 @@
+===== LISTING 75 =====
+name: EZ-ACCESS® SUITCASE® Singlefold Ramp 2 ft
+manufacturer: EZ-ACCESS
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $187.00
+price_max: $631.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 2 ft
+spec | Weight | 11 lbs
+spec | Weight capacity | 800 lbs
+spec | Folded size | 24″x15″x4″
+spec | Usable size | 24″x30″
+
+===== LISTING 76 =====
+name: EZ-ACCESS® SUITCASE® Singlefold Ramp 3 ft
+manufacturer: EZ-ACCESS
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $187.00
+price_max: $631.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 3 ft
+spec | Weight | 17 lbs
+spec | Weight capacity | 800 lbs
+spec | Folded size | 36″x15″x4″
+spec | Usable size | 36″x30″
+
+===== LISTING 77 =====
+name: EZ-ACCESS® SUITCASE® Singlefold Ramp 5 ft
+manufacturer: EZ-ACCESS
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $187.00
+price_max: $631.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 5 ft
+spec | Weight | 29 lbs
+spec | Weight capacity | 800 lbs
+spec | Folded size | 60″x15″x4″
+spec | Usable size | 60″x30″
+
+===== LISTING 78 =====
+name: EZ-ACCESS® SUITCASE® Singlefold Ramp 8 ft
+manufacturer: EZ-ACCESS
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $187.00
+price_max: $631.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 8 ft
+spec | Weight | 47 lbs
+spec | Weight capacity | 800 lbs
+spec | Folded size | 96″x15″x4″
+spec | Usable size | 96″x30″
+
+===== LISTING 79 =====
+name: Premium Series Shower Chair w/ Back & Arms
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $87.00
+price_max: $87.00
+category: self_care
+declared_subcategory: shower_chair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Weight Capacity | 350 lbs.
+spec | Product Weight | 11.5 lbs.
+spec | Seat Width | 21.75"
+spec | Seat Depth | 16.5"
+
+===== LISTING 80 =====
+name: Drive Medical Premium Series Shower Chair with Back and Arms
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $69.99
+price_max: $69.99
+category: self_care
+declared_subcategory: shower_chair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Weight Capacity | 350 lbs
+spec | Product Weight | 10 lbs
+spec | Seat Height | 16" (L) x 20.5" (H)
+spec | Seat Dimensions | 21.75" (W) x 16.5" (D)
+spec | Outside Legs | 17" (W) x 15.5" (D)
+spec | Carton Shipping Weight | 48 lbs
+
+===== LISTING 81 =====
+name: Deluxe Shower Bath Chair with Back RTL12202KDR
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $71.95
+price_max: $96.37
+category: self_care
+declared_subcategory: shower_chair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Height | 15.5" - 19.5"
+spec | Seat Width | 19.25"
+spec | Seat Depth | 11.5"
+spec | Seat to Back Height | 16"
+spec | Base Width | 17" - 17.75"
+spec | Base Depth | 17" - 19.75"
+spec | Product Weight | 7 lbs.
+spec | Weight Capacity | 300 lbs.
+
+===== LISTING 82 =====
+name: Multifold Reach Ramp
+manufacturer: Prairie View Ramps
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $570.00
+price_max: $570.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Ramp Lengths | 6 feet, 7 feet, 8 feet
+spec | Weight capacity | 800 lbs.
+spec | Weight | 36 lbs.
+
+===== LISTING 83 =====
+name: PVI Aluminum Multi-Fold Portable Wheelchair Ramp 5 Feet Standard 30"
+manufacturer: Prairie View Industries
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $375.00
+price_max: $534.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 5 Feet
+spec | Width | Standard 30"
+spec | Weight Capacity | 800 lbs.
+spec | 5' Standard Folded Size | 32 1/4" x 16" x 9"
+spec | 5' Standard Weight | 34 lbs.
+spec | Height Accommodation | 10" to 16" high
+
+===== LISTING 85 =====
+name: PVI Aluminum Multi-Fold Portable Wheelchair Ramp 8 Feet Standard 30"
+manufacturer: Prairie View Industries
+seller_type: distributor
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 8 Feet
+spec | Width | Standard 30"
+spec | Weight Capacity | 800 lbs.
+spec | 8' Standard Folded Size | 50 3/4" x 16" x 9 1/2"
+spec | 8' Standard Weight | 52 lbs.
+spec | Height Accommodation | 10" to 16" high
+
+===== LISTING 90 =====
+name: Phonak Audéo Lumity
+manufacturer: Phonak
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $2,498
+price_max: $2,498
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Product dimensions (L-R) | L x W x D: 27.7 x 12 x 8.1 mm (1.09 x 0.47 x 0.32")
+spec | Product weight (L-R) | 2.2 g (0.08 oz)
+spec | Wearing time per charge | 16-18 hours
+spec | Charging time | 3 hours
+spec | Bluetooth range | ~1 m
+spec | Listening programs | 4
+
+===== LISTING 92 =====
+name: Mobi Smart Pill/Medication Dispenser
+manufacturer: MOBI
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $149
+price_max: $159
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Compartments | 28 compartments, each holding up to 35 pills
+spec | Daily Dosage Rings | 9 available
+spec | Reminder Alarms | Up to 6 per day
+

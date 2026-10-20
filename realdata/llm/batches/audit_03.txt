@@ -1,0 +1,202 @@
+===== LISTING 52 =====
+name: Focus 40 Blue 5th Generation Braille Display
+manufacturer: Freedom Scientific
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $3,748.50
+price_max: $3,748.50
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille Cells | 40
+
+===== LISTING 53 =====
+name: Eschenbach Visolux Digital HD - 7" Portable Video Magnifier
+manufacturer: Eschenbach
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $1,255.00
+price_max: $1,255.00
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Magnification | 2x to 22x in steps or continuous zoom
+spec | Screen/Display Size | 7'' LCD display (1024x600) with anti-glare coating
+spec | Power Source | Lithium-ion battery - 3.5 hrs. of operation, recharge 2-3.5 hrs.
+spec | Field of view | 71mm x 40mm
+spec | Weight | 16 oz.
+
+===== LISTING 54 =====
+name: Eschenbach visolux DIGITAL HD
+manufacturer: Eschenbach
+seller_type: distributor
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | magnification | 2x to 22x in steps or continuous zoom
+spec | screen/display size | 7'' LCD display (1024x600) with anti-glare coating
+spec | power source | Lithium-ion battery - 3.5 hrs. of operation, recharge 2-3.5 hrs.
+spec | field of view | 71mm x 40mm
+spec | weight | 16 oz.
+
+===== LISTING 55 =====
+name: Visolux Digital HD
+manufacturer: Eschenbach
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $1,025.00
+price_max: $1,025.00
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Magnification | 2x – 22x
+spec | LCD Display | 7" (1024 x 600 pixels) with anti-glare coating
+spec | Battery | Rechargable li-ion battery with 3.5 hours of continuous use
+spec | Weight | 16 oz
+
+===== LISTING 56 =====
+name: Orbit Reader 20 Braille Display, Book Reader and Note-taker
+manufacturer: Orbit Research
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: $799.00
+price_max: $799.00
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Refreshable Braille cells | 20 eight-dot
+spec | Dimensions | about 6 inches by 4 inches
+
+===== LISTING 57 =====
+name: Orbit Reader 20
+manufacturer: Orbit Research
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $799.00
+price_max: $799.00
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Braille cells | 20 eight-dot refreshable
+spec | Input keys | 8 braille keys
+spec | Battery life | Approximately 3 days
+spec | Weight | Less than 1 pound
+spec | Dimensions | 6.6" x 4.3" x 1.25"
+
+===== LISTING 58 =====
+name: Orbit Reader 20 Braille Display
+manufacturer: Orbit Research
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: £449.00
+price_max: £449.00
+category: vision
+declared_subcategory: braille_display
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Height | 3.2cm
+spec | Length | 11cm
+spec | Width | 17cm
+spec | Cell display capacity | 20
+
+===== LISTING 63 =====
+name: AmbuTech Folding Graphite Cane
+manufacturer: AmbuTech
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $52.50
+price_max: $63.00
+category: vision
+declared_subcategory: white_cane
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Lengths Available | 42", 44", 46", 48", 50", 52", 56", 58", 60"
+spec | Weight Reduction | 20% lighter than aluminum
+
+===== LISTING 64 =====
+name: Folding Graphite White Cane with Ceramic Tip
+manufacturer: Ambutech
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $43.49
+price_max: $43.49
+category: vision
+declared_subcategory: white_cane
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Sections | 4 or 5
+spec | Length Options | 34" to 60"
+
+===== LISTING 65 =====
+name: Ambutech Graphite Folding Cane
+manufacturer: Ambutech
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $60.00
+price_max: $60.00
+category: vision
+declared_subcategory: white_cane
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Available Lengths | 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64 inches
+spec | Number of Sections | 4 sections (40-56 inches); 5 sections (58-64 inches)
+
+===== LISTING 69 =====
+name: SUITCASE® Singlefold AS Ramp 2-FT
+manufacturer: EZ-ACCESS
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: $190.00
+price_max: $190.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 2-FT
+spec | Usable Size | 2' x 29.5"
+spec | Folded Size | 24" x 15" x 4.5"
+spec | Weight | 6 lbs. each (2 sections)
+spec | Weight Capacity | 800 lbs.
+spec | Usable Width | 29.5"
+
+===== LISTING 73 =====
+name: 8' EZ-ACCESS® SUITCASE® Aluminum Singlefold Wheelchair Ramp - 800 lb. Capacity
+manufacturer: EZ-ACCESS
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $457.00
+price_max: $457.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 8'
+spec | Width | 30"
+spec | Maximum Rise | 16"
+spec | Folded Length | 96"
+spec | Folded Width | 15"
+spec | Folded Height | 4"
+spec | Weight | 47 lbs.
+spec | Maximum Capacity | 800 lbs.
+

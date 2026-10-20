@@ -1,0 +1,13 @@
+key,flag,reason
+75,false,"specs and price consistent with product"
+76,false,"specs and price consistent with product"
+77,false,"specs and price consistent with product"
+78,false,"specs and price consistent with product"
+79,false,"specs plausible for shower chair"
+80,false,"specs plausible for shower chair"
+81,true,"seat depth 11.5in implausibly shallow vs width"
+82,false,"weight and price plausible for adjustable ramp"
+83,false,"specs internally consistent for ramp length"
+85,false,"specs internally consistent, price not collected"
+90,true,"bluetooth range ~1m implausibly short"
+92,true,"35 pills per compartment implausibly high"

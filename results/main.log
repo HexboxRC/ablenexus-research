@@ -1,0 +1,6 @@
+validation corpus ...
+thresholds {'abl': {'full': {'tau_u': 4, 'tau_c': 4, 'delta': 0.15, 'cat': 0.35}, '-constraints': {'tau_u': 4, 'tau_c': 4, 'delta': 0.15, 'cat': 0.35}, '-univariate': {'tau_u': 2.5, 'tau_c': 4, 'delta': 0.15, 'cat': 0.35}, '-conditional': {'tau_u': 4, 'tau_c': 2.5, 'delta': 0.15, 'cat': 0.35}, '-entity': {'tau_u': 4, 'tau_c': 3.5, 'delta': 0.1, 'cat': 0.35}, '-category': {'tau_u': 4, 'tau_c': 4, 'delta': 0.15, 'cat': 0.1}, '-statistics(S4+S5)': {'tau_u': 2.5, 'tau_c': 2.5, 'delta': 0.15, 'cat': 0.25}, '-fuzzy/dim-guided keys': {'tau_u': 3.5, 'tau_c': 10, 'delta': 0.1, 'cat': 0.35}, '-locale/unit normalisation': {'tau_u': 4, 'tau_c': 3, 'delta': 0.7, 'cat': 0.25}}, 'if_q': 0.8800000000000001}
+test seed 1
+test seed 2
+test seed 3
+test seed 4

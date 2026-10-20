@@ -1,0 +1,256 @@
+===== LISTING 0:106 =====
+name: Oticon Real miniRITE R 105
+manufacturer: Oticon
+seller_type: manufacturer
+country: Denmark
+currency: USD
+price_min: 
+price_max: 
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | OSPL90 Peak (2CC Coupler) | 127 dB SPL
+spec | OSPL90 Peak (Ear Simulator) | 135 dB SPL
+spec | Full-on Gain Peak | 72 dB
+spec | Expected Operating Time | 24 hours
+
+===== LISTING 0:107 =====
+name: Jabra Enhance Select 300
+manufacturer: Jabra
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $1,695
+price_max: $1,695
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Battery Life | 24 hours per charge
+spec | Quick Charge Time | 10 minutes for 1.5 hours use
+spec | Full Charge Time | 3 hours
+spec | Programmable Settings | 4
+spec | Adjustment Bands | 14
+
+===== LISTING 0:108 =====
+name: Enhance Select 300
+manufacturer: Jabra
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $1,695
+price_max: $1,695
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Released | 2023
+spec | Battery life | Up to 24 hours
+
+===== LISTING 0:109 =====
+name: Outdoor-Rollator Olympos ATR
+manufacturer: TOPRO
+seller_type: distributor
+country: Germany
+currency: EUR
+price_min: 299,- €
+price_max: 299,- €
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Eigengewicht | M: 8,9 kg
+spec | Belastbarkeit | 150 kg
+spec | Empfohlene Körpergröße | M: 150 - 195 cm
+spec | Gesamthöhe | M: 78,5 - 94,5 cm
+spec | Gesamtbreite | 68 cm
+spec | Gesamtlänge | 77 cm
+spec | Sitzhöhe | M: 61 cm
+spec | Sitzbreite | 47 cm
+spec | Abstand der Griffe | M: 49 cm
+spec | Durchmesser der Vorderräder | 28 cm
+spec | Durchmesser der Hinterräder | 23 cm
+spec | Breite Vorder-/Hinterräder | 4,2 cm
+spec | Maximale Belastbarkeit Korb/Tasche | 15 kg
+spec | Maße zusammengefaltet | M: 77 cm x 27 cm x 87,5 cm
+
+===== LISTING 0:110 =====
+name: TOPRO Olympos ATR Rollator Offroad
+manufacturer: TOPRO
+seller_type: distributor
+country: Austria
+currency: EUR
+price_min: 398,00 €
+price_max: 477,60 €
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Empfohlene Körpergröße | 150 bis 195 cm
+spec | Griffhöhe | 76 bis 95,5 cm
+spec | Sitzhöhe | 60 cm
+spec | Transportmaße (L x B x H) | 77 x 27 x 87,5 cm
+spec | Produktgewicht | 8,9 kg
+
+===== LISTING 0:113 =====
+name: Karma S Ergo 305 Ultra Light Wheelchair
+manufacturer: Karma
+seller_type: distributor
+country: India
+currency: INR
+price_min: ₹41,999.00
+price_max: ₹60,000.00
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Out to Out Width In open Position | 25 Inches
+spec | Seat Width | 18 Inches
+spec | Total Width in Closing Position | 13 Inches
+spec | Rear Wheel Size | 24 Inches
+spec | Front Wheel Size | 8 Inches
+spec | Seat to Floor Height In | 19 Inches
+spec | Seat Depth | 16.5 Inches
+spec | Back height | 17 Inches
+spec | Total Height | 39 Inches
+spec | Max user Weight Capacity | 115 KG
+spec | Net Weight | 13 KG
+
+===== LISTING 0:120 =====
+name: Medline Bath/Shower Chair With Back
+manufacturer: Medline Inc
+seller_type: distributor
+country: Canada
+currency: CAD
+price_min: CAD $82.24
+price_max: CAD $82.24
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Weight Capacity | 400 lb
+spec | Adjustable Seat Height | 13.75"-20.5"
+spec | Seat Depth | 12"
+
+===== LISTING 0:121 =====
+name: S-ERGO 305 – 29 lbs
+manufacturer: Karman Healthcare
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: $760.00
+price_max: $760.00
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Weight Without Riggings | 29 lbs.
+spec | Weight Capacity | 250 lbs.
+spec | Seat Width | 16 inch., 18 inch.
+spec | Seat Depth | 17 inch.
+spec | Armrest Height | 9-11 inch.
+spec | Seat Height | 18, 19, 20 inch.
+spec | Back Height | 17 inch.
+spec | Overall Height | 38 inch.
+spec | Overall Open Width | 26 inch.
+spec | Folded Width | 12 inch.
+spec | Overall Length | 43 inch.
+spec | Shipping Dimensions | 34″ L x 31″ H x 12.5″ W
+
+===== LISTING 0:122 =====
+name: Karman S-305 Ergonomic Wheelchair
+manufacturer: Karman
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $760
+price_max: $760
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Weight Capacity | 250 lbs.
+spec | Product Weight | 29 lbs.
+spec | Weight Without Wheels | 22 lbs.
+spec | Seat Width | 16", 18"
+spec | Seat Depth | 17"
+spec | Seat-to-Floor Height | 18" - 20"
+spec | Overall Width | 24", 26"
+spec | Overall Length | 43"
+spec | Overall Height | 38"
+spec | Folded Width | 12"
+spec | Front Wheel Size | 7"
+spec | Rear Wheel Size | 24"
+spec | Back Height | 17"
+spec | Shipping Weight | 37 lbs.
+spec | Armrest Height | 9″ - 11″
+
+===== LISTING 0:123 =====
+name: Karma S Ergo 305 Ultra Light Wheelchair
+manufacturer: Karma
+seller_type: distributor
+country: India
+currency: INR
+price_min: ₹48,000.00
+price_max: ₹60,000.00
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Out to Out Width In open Position | 25 Inches
+spec | Seat Width | 18 Inches
+spec | Total Width in Closing Position | 13 Inches
+spec | Rear Wheel Size | 24 Inches
+spec | Front Wheel Size | 8 Inches
+spec | Seat to Floor Height | 19 Inches
+spec | Seat Depth | 16.5 Inches
+spec | Back height | 17 Inches
+spec | Total Height | 39 Inches
+spec | Max user Weight Capacity | 115 KG
+spec | Net Weight | 13 KG
+
+===== LISTING 0:124 =====
+name: S-305 Ergonomic Wheelchair
+manufacturer: Karman
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $760
+price_max: $1,102
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Weight Capacity | 250 lbs
+spec | Seat Width | 16", 18"
+spec | Seat Depth | 17"
+spec | Armrest | 9-11" Adjustable
+spec | Seat Height | 18, 19, 20"
+spec | Back Height | 17"
+spec | Overall Height | 38"
+spec | Overall Width | 24", 26"
+spec | Folded Width | 12"
+spec | Weight Without Riggings | 29 lbs
+
+===== LISTING 0:125 =====
+name: explorē 5 – Pocket-size video magnifier
+manufacturer: Humanware
+seller_type: manufacturer
+country: Australia
+currency: AUD
+price_min: A$1,119.00
+price_max: A$1,119.00
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Magnification | 2x - 22x
+spec | Screen size | 127mm (5 inch)
+spec | Screen resolution | WVGA (800 x 480) LCD
+spec | Device weight | 228g (0.5 lbs)
+spec | Device dimensions | 5.5 x 3.5 x 0.8 inch / 139.4 x 89 x 21.3mm
+spec | Battery | Non-Removable Li-Polymer 2800 mAh
+spec | Battery life | 3 hours
+spec | Charge time | 3.0-4.5 hours
+

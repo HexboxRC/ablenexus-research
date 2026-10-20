@@ -1,0 +1,13 @@
+key,flag,reason
+93,false,"specs consistent, no issues"
+96,false,"price range and specs consistent"
+97,false,"specs and price consistent"
+100,false,"specs internally consistent"
+101,false,"specs internally consistent"
+102,false,"doses and alarms match title"
+103,false,"OSPL90 and gain plausible"
+104,false,"OSPL90 and gain plausible"
+106,false,"OSPL90 and gain plausible"
+107,false,"battery and charge specs consistent"
+108,false,"battery life plausible"
+109,true,"price too low for outdoor rollator"

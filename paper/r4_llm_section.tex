@@ -1,0 +1,24 @@
+% ---------------------------------------------------------------------------
+% R4: zero-shot LLM baseline (table + paragraph).
+% Paste into the Results section of ablenexus_v.tex, after the R2 paragraph.
+% Requires: \usepackage{booktabs} and \newcommand{\sysname}{AbleNexus-V}
+% Generated from results/real/r4_llm_*.csv by fill_paper.py -- if the numbers
+% change, regenerate rather than editing them here.
+% ---------------------------------------------------------------------------
+\begin{table}[t]
+\caption{R4: a zero-shot LLM detector against the pipeline on the same 2 injection replicates of the test split, and on the unmodified listings.}\label{tab:llm}
+\centering\scriptsize\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lccccc|c@{}}
+\toprule
+Method & P & R & F1 & FPR\% & Leak\% & Audit \textsc{Conf} \\ \midrule
+B0 Placeholder & 1.00 & 0.17 & 0.28 & 0.0 & 17.2 & 0/5 \\
+B1 Static rules & 0.83 & 0.53 & 0.65 & 2.5 & 10.6 & 0/5 \\
+B2 Isolation Forest & 0.80 & 0.70 & 0.75 & 4.2 & 7.2 & 0/5 \\
+\sysname{} w/o S6 & 0.75 & 0.80 & 0.77 & 6.7 & 5.0 & 0/5 \\
+\sysname & 0.52 & 0.90 & 0.66 & 20.8 & 3.1 & 2/5 \\
+\textbf{B3 LLM zero-shot} & 0.88 & 0.90 & 0.89 & 3.3 & 2.5 & 0/5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{R4: An LLM detector.} We also asked a general-purpose LLM (Claude Sonnet class, September 2026) to judge each listing zero-shot, given what a single-listing method sees, the ten defect classes described in words, and no examples, labels or catalogue. Table~\ref{tab:llm} scores it on the same 2 replicates as the other methods. It is the strongest single-listing detector we tested, at F1 0.89 against 0.66 for \sysname{}, with 3.3\% false positives, and it reads rows our schema ignores: on the unmodified listings it catches 4/5 of the errors outside the schema attributes, where \sysname{} catches 2/5. It does not compare sellers, flagging 0/5 audited conflicts and recovering 0.50 of injected ones, and its free-text reasons name no rule that can be checked.

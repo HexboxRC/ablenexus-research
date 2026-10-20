@@ -1,0 +1,13 @@
+key,flag,reason
+1:55,false,plausible specs and price
+1:56,true,braille display categorized as "shower_chair"
+1:57,true,braille notetaker declared "speech_generating_device"
+1:58,false,dimensions consistent, category matches
+1:63,false,plausible cane specs and price
+1:64,true,folding cane declared "shower_chair"
+1:65,false,plausible cane specs and price
+1:69,false,plausible ramp specs and price
+1:73,false,plausible ramp specs and price
+1:75,true,price_min $187 exceeds price_max $118.94
+1:76,false,wide but plausible price range
+1:77,false,wide but plausible price range

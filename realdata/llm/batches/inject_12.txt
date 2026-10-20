@@ -1,0 +1,134 @@
+===== LISTING 1:123 =====
+name: Karma S Ergo 305 Ultra Light Wheelchair
+manufacturer: Karma
+seller_type: distributor
+country: India
+currency: INR
+price_min: ₹48,000.00
+price_max: ₹60,000.00
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Out to Out Width In open Position | 25 Inches
+spec | Seat Width | 18 Inches
+spec | Total Width in Closing Position | 13 Inches
+spec | Rear Wheel Size | 24 Inches
+spec | Front Wheel Size | 8 Inches
+spec | Seat to Floor Height | 19 Inches
+spec | Seat Depth | 16.5 Inches
+spec | Back height | 17 Inches
+spec | Total Height | 39 Inches
+spec | Max user Weight Capacity | 115 KG
+spec | Net Weight | 13 KG
+
+===== LISTING 1:124 =====
+name: S-305 Ergonomic Wheelchair
+manufacturer: Karman
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $760
+price_max: $1,102
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Weight Capacity | 250 lbs
+spec | Seat Width | 16", 18"
+spec | Seat Depth | 17"
+spec | Armrest | 9-11" Adjustable
+spec | Seat Height | 18, 19, 20"
+spec | Back Height | 17"
+spec | Overall Height | 38"
+spec | Overall Width | 24", 26"
+spec | Folded Width | 12"
+spec | Weight Without Riggings | 29 lbs
+
+===== LISTING 1:125 =====
+name: explorē 5 – Pocket-size video magnifier
+manufacturer: Humanware
+seller_type: manufacturer
+country: Australia
+currency: AUD
+price_min: A$1,119.00
+price_max: A$1,119.00
+category: vision
+declared_subcategory: electronic_magnifier
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Magnification | 2x - 22x
+spec | Screen size | 127mm (5 inch)
+spec | Screen resolution | WVGA (800 x 480) LCD
+spec | Device weight | 228g (0.5 lbs)
+spec | Device dimensions | 5.5 x 3.5 x 0.8 inch / 139.4 x 89 x 21.3mm
+spec | Battery | Non-Removable Li-Polymer 2800 mAh
+spec | Battery life | 3 hours
+spec | Charge time | 3.0-4.5 hours
+
+===== LISTING 1:126 =====
+name: Jazzy Air® 2 Power Wheelchair
+manufacturer: Pride Mobility
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $4,387
+price_max: $4,387
+category: mobility
+declared_subcategory: power_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Max Weight Capacity | 300 lbs
+spec | Ground Clearance | 1"
+spec | Turning Radius | 23.25"
+spec | Seat Dimensions | 18"x18"-20"
+spec | Drive Range | Up to 16.6 miles
+spec | Max Speed | 4 Mph
+spec | Length / Width | 33.21" / 23.25"
+spec | Weight Capacity | 300 lb
+spec | Driving Range | 16.6 Mile
+spec | Max Speed | 4 mph
+spec | Turning Radius | 24.25"
+spec | Seat Rise Height | 12 inches in 11 seconds
+
+===== LISTING 1:128 =====
+name: 120Cm (48 Inches) Ambutech Slimline Graphite Folding Long Cane - Marshmallow Tip
+manufacturer: Ambutech
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: 
+price_max: 
+category: vision
+declared_subcategory: white_cane
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 120cm (48 inches)
+spec | Weight | 1400g
+spec | Diameter | 9.5mm (0.37 inches)
+
+===== LISTING 1:134 =====
+name: Pride Jazzy Air 2 Powerchair
+manufacturer: Pride Mobility
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: £3,045.00
+price_max: £3,359.00
+category: mobility
+declared_subcategory: power_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Maximum Speed | 4mph (6kmh)
+spec | Weight Capacity | 21 st 6 lbs (136 kg)
+spec | Turning Radius | 616 mm (24.25")
+spec | Length | 1067 mm (42")
+spec | Width | 590 mm (23.2")
+spec | Ground Clearance Front | 152mm (6")
+spec | Ground Clearance Rear | 254mm (10")
+spec | Total Base Weight | 91.5 lbs
+spec | Battery | 2 x 50 Ah Deep Cycle
+spec | Battery Weight | 14.5 kg
+spec | Lift Seat Rise | 12 inches in 11 seconds
+spec | Battery Range | 27 kilometres on a single charge
+

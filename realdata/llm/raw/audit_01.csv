@@ -1,0 +1,13 @@
+key,flag,reason
+26,false,"specs plausible for lightweight wheelchair"
+27,false,"HD rollator specs internally consistent"
+28,false,"specs plausible, no contradiction found"
+29,false,"duplicate weight capacity but consistent"
+30,false,"specs plausible for rollator"
+31,false,"specs plausible, price range reasonable"
+32,false,"specs consistent with product line"
+33,false,"dual-size specs internally consistent"
+34,true,"handle height exceeds overall height"
+35,false,"specs plausible for rollator"
+36,false,"specs plausible, consistent with capacity"
+37,false,"specs plausible for rollator"

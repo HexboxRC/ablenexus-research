@@ -1,0 +1,220 @@
+===== LISTING 93 =====
+name: LiveFine Automatic Pill Dispenser
+manufacturer: LiveFine
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $89.99
+price_max: $89.99
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Capacity | 28 days of up to 9 medications
+spec | Daily Alarms | Up to 9
+
+===== LISTING 96 =====
+name: Drive Medical Cruiser III Lightweight Manual Wheelchair
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $249.00
+price_max: $395.20
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Sizes | 16"-20"W x 16"D
+spec | Weight Capacity | 300 - 350 Lbs
+spec | Weight of Chair | 35 - 38 Lbs
+spec | Front Casters | 8" adjustable in 3 positions
+spec | Overall Width Open | 24.00", 26.00", 28.00"
+spec | User Weight | 300 Lbs
+spec | Seat Width | 16.00", 18.00", 20.00"
+
+===== LISTING 97 =====
+name: drive™ Cruiser III Lightweight Wheelchair, 20-Inch Seat Width #K320DFA-ELR
+manufacturer: Drive
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $249.15
+price_max: $249.15
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Width | 20 inches
+spec | Weight Capacity | 350 lbs
+spec | Folded Width | 12 inches
+spec | Overall Height | 35 inches
+spec | Front Casters | 8 inches
+
+===== LISTING 100 =====
+name: LiveFine Automatic Pill Dispenser with Clear Lid | Up to 9 Doses Per Day | AA Battery Power
+manufacturer: LiveFine
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: $99.99
+price_max: $99.99
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Dosage Templates | 9 interchangeable dosage rings
+spec | Doses Per Day | Up to 9 reminders per day
+spec | Capacity | 28 high-capacity slots for up to 4 straight weeks
+spec | Alert Duration | Beeps and lights for 30 minutes until emptied
+spec | Power | 4 AA batteries (included)
+
+===== LISTING 101 =====
+name: LiveFine - 28-Day Automatic Pill Dispenser with Upgraded LCD Display and Key Lock - Frosted Lid
+manufacturer: LiveFine
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $89.99
+price_max: $89.99
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Capacity | 28 days / 4 weeks
+spec | Dosage Rings | 9 interchangeable
+spec | Beeping Patterns | 3
+spec | Volume Controls | 3
+
+===== LISTING 102 =====
+name: LiveFine Automatic Pill Dispenser with Frosted Lid | Up to 6 Doses Per Day | AA Battery Power
+manufacturer: LiveFine
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: $89.99
+price_max: $89.99
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Compartments | 28
+spec | Dosage Options | 6 (1-6 times daily)
+spec | Capacity Duration | 28 days
+spec | Alarms | 6 programmable
+spec | Volume Levels | 3
+spec | Alarm Interval | Every 7 seconds
+spec | Alarm Duration | Up to 30 minutes
+spec | Battery Type | 4 AA alkaline batteries
+
+===== LISTING 103 =====
+name: Oticon Real miniRITE R 60
+manufacturer: Oticon
+seller_type: manufacturer
+country: Denmark
+currency: USD
+price_min: 
+price_max: 
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | OSPL90 Peak (2CC Coupler) | 106 dB SPL
+spec | OSPL90 Peak (Ear Simulator) | 116 dB SPL
+spec | Full-on Gain Peak | 46 dB
+spec | Expected Operating Time | 24 hours
+
+===== LISTING 104 =====
+name: Oticon Real miniRITE R 85
+manufacturer: Oticon
+seller_type: manufacturer
+country: Denmark
+currency: USD
+price_min: 
+price_max: 
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | OSPL90 Peak (2CC Coupler) | 117 dB SPL
+spec | OSPL90 Peak (Ear Simulator) | 127 dB SPL
+spec | Full-on Gain Peak | 66 dB
+spec | Expected Operating Time | 24 hours
+
+===== LISTING 106 =====
+name: Oticon Real miniRITE R 105
+manufacturer: Oticon
+seller_type: manufacturer
+country: Denmark
+currency: USD
+price_min: 
+price_max: 
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | OSPL90 Peak (2CC Coupler) | 127 dB SPL
+spec | OSPL90 Peak (Ear Simulator) | 135 dB SPL
+spec | Full-on Gain Peak | 72 dB
+spec | Expected Operating Time | 24 hours
+
+===== LISTING 107 =====
+name: Jabra Enhance Select 300
+manufacturer: Jabra
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $1,695
+price_max: $1,695
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Battery Life | 24 hours per charge
+spec | Quick Charge Time | 10 minutes for 1.5 hours use
+spec | Full Charge Time | 3 hours
+spec | Programmable Settings | 4
+spec | Adjustment Bands | 14
+
+===== LISTING 108 =====
+name: Enhance Select 300
+manufacturer: Jabra
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $1,695
+price_max: $1,695
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Released | 2023
+spec | Battery life | Up to 24 hours
+
+===== LISTING 109 =====
+name: Outdoor-Rollator Olympos ATR
+manufacturer: TOPRO
+seller_type: distributor
+country: Germany
+currency: EUR
+price_min: 299,- €
+price_max: 299,- €
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Eigengewicht | M: 8,9 kg
+spec | Belastbarkeit | 150 kg
+spec | Empfohlene Körpergröße | M: 150 - 195 cm
+spec | Gesamthöhe | M: 78,5 - 94,5 cm
+spec | Gesamtbreite | 68 cm
+spec | Gesamtlänge | 77 cm
+spec | Sitzhöhe | M: 61 cm
+spec | Sitzbreite | 47 cm
+spec | Abstand der Griffe | M: 49 cm
+spec | Durchmesser der Vorderräder | 28 cm
+spec | Durchmesser der Hinterräder | 23 cm
+spec | Breite Vorder-/Hinterräder | 4,2 cm
+spec | Maximale Belastbarkeit Korb/Tasche | 15 kg
+spec | Maße zusammengefaltet | M: 77 cm x 27 cm x 87,5 cm
+

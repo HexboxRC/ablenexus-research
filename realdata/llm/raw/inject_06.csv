@@ -1,0 +1,13 @@
+key,flag,reason
+0:126,true,"Turning Radius contradicts itself: 23.25 vs 24.25"
+0:128,false,"no issue found"
+0:134,true,"Ground Clearance Rear 254mm implausible for wheelchair"
+1:0,false,"no issue found"
+1:1,false,"no issue found"
+1:2,false,"no issue found"
+1:5,true,"Name says 13 lbs, spec says 24 lbs"
+1:6,false,"no issue found"
+1:12,false,"no issue found"
+1:13,true,"manufacturer field is blank"
+1:20,true,"Weight Capacity 23kg contradicts 18 stone (114kg)"
+1:23,false,"no issue found"

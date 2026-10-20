@@ -1,0 +1,21 @@
+method,reference,split,flagged,n,DEFECT,DEFECT_OOS,CONFLICT,CLEAN
+AbleNexus-V,False,dev,9,52,3/6,0/4,0/4,6/38
+AbleNexus-V,False,test,21,84,2/4,2/5,2/5,15/70
+AbleNexus-V w/o S6,False,dev,1,52,1/6,0/4,0/4,0/38
+AbleNexus-V w/o S6,False,test,6,84,1/4,1/5,0/5,4/70
+B0 Placeholder (current),False,dev,1,52,1/6,0/4,0/4,0/38
+B0 Placeholder (current),False,test,1,84,1/4,0/5,0/5,0/70
+B1 Static validation,False,dev,1,52,1/6,0/4,0/4,0/38
+B1 Static validation,False,test,3,84,1/4,1/5,0/5,1/70
+B2 Isolation Forest,False,dev,1,52,1/6,0/4,0/4,0/38
+B2 Isolation Forest,False,test,4,84,1/4,1/5,0/5,2/70
+AbleNexus-V,True,dev,15,52,3/6,0/4,1/4,11/38
+AbleNexus-V,True,test,34,84,2/4,2/5,1/5,29/70
+AbleNexus-V w/o S6,True,dev,12,52,2/6,1/4,1/4,8/38
+AbleNexus-V w/o S6,True,test,26,84,1/4,2/5,1/5,22/70
+B0 Placeholder (current),True,dev,1,52,1/6,0/4,0/4,0/38
+B0 Placeholder (current),True,test,1,84,1/4,0/5,0/5,0/70
+B1 Static validation,True,dev,1,52,1/6,0/4,0/4,0/38
+B1 Static validation,True,test,3,84,1/4,1/5,0/5,1/70
+B2 Isolation Forest,True,dev,3,52,2/6,1/4,0/4,0/38
+B2 Isolation Forest,True,test,10,84,1/4,1/5,0/5,8/70

@@ -1,0 +1,13 @@
+key,flag,reason
+1:78,true,"Length spec 0.8 ft should be 8 ft"
+1:81,false,"Specs consistent and plausible"
+1:82,false,"Specs consistent and plausible"
+1:83,false,"Specs consistent and plausible"
+1:85,false,"Missing price only, not implausible"
+1:90,false,"Specs plausible for hearing aid"
+1:92,false,"Compartment capacity plausible for dispenser"
+1:93,false,"Specs consistent and plausible"
+1:96,true,"Price ~$1000-1700 too high for wheelchair"
+1:97,false,"Specs and price plausible"
+1:100,false,"Specs consistent and plausible"
+1:101,false,"Specs consistent and plausible"

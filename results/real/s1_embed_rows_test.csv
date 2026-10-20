@@ -1,0 +1,593 @@
+key,gold,schema,alias_attr,alias_score,cos_attr,cos_score,dot_attr,dot_score,split
+Weight capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.8912250706122847,weight,1680.0715847239571,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Product Weight,weight,True,weight,1.0,weight,0.679078489293406,weight,1257.2440389560243,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Height,other,False,weight,0.25,weight,0.5345120962031213,weight,1299.703607446579,test
+Seat To Floor Height,other,False,seat_width,0.3461290322580645,max_user_weight,0.25309134374316533,weight,589.8225042488908,test
+Carton Shipping Weight,other,False,weight,0.2619047619047619,weight,0.5485165754553364,weight,847.2104185778899,test
+Back Height,other,False,weight,0.17647058823529413,weight,0.29048955722914827,weight,541.0019865109355,test
+Overall Width,other,False,seat_width,0.4920289855072464,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Overall Height,other,False,weight,0.17500000000000002,max_user_weight,0.5442675641974419,weight,936.5270157666058,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Seat Depth,other,False,seat_width,0.5233333333333333,seat_width,0.5070259559306863,seat_width,827.4628407006662,test
+Seat to Floor,other,False,seat_width,0.375,max_user_weight,0.37893574982718886,weight,892.5964577175085,test
+Back Height,other,False,weight,0.17647058823529413,weight,0.29048955722914827,weight,541.0019865109355,test
+Front Rigging,other,False,weight,0.13333333333333333,seat_width,0.24907724636675702,weight,409.1987283048758,test
+Product Weight,weight,True,weight,1.0,weight,0.679078489293406,weight,1257.2440389560243,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Seat Depth,other,False,seat_width,0.5233333333333333,seat_width,0.5070259559306863,seat_width,827.4628407006662,test
+Seat Height,other,False,seat_width,0.4547619047619047,seat_width,0.5016769860962076,seat_width,907.3782253261511,test
+Back Height,other,False,weight,0.17647058823529413,weight,0.29048955722914827,weight,541.0019865109355,test
+Overall Height,other,False,weight,0.17500000000000002,max_user_weight,0.5442675641974419,weight,936.5270157666058,test
+Overall Open Width,other,False,seat_width,0.4214285714285714,max_user_weight,0.3096431524482652,weight,470.7831596203556,test
+Weight Without Rigging's,weight,True,weight,0.5969696969696969,weight,0.4146076339894332,weight,753.6947280712241,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Folded Height,other,False,weight,0.0,seat_width,0.5494190020150375,weight,919.6715419585604,test
+Overall Length,other,False,weight,0.125,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Folded Overall Width,other,False,seat_width,0.11000000000000004,weight,0.5032958188415593,weight,677.4467415294382,test
+Shipping Dimensions,other,False,weight,0.0,weight,0.6510552904127419,weight,1027.596467959507,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Seat Depth,other,False,seat_width,0.5233333333333333,seat_width,0.5070259559306863,seat_width,827.4628407006662,test
+Seat Height,other,False,seat_width,0.4547619047619047,seat_width,0.5016769860962076,seat_width,907.3782253261511,test
+Back Height,other,False,weight,0.17647058823529413,weight,0.29048955722914827,weight,541.0019865109355,test
+Overall Height,other,False,weight,0.17500000000000002,max_user_weight,0.5442675641974419,weight,936.5270157666058,test
+Overall Open Width,other,False,seat_width,0.4214285714285714,max_user_weight,0.3096431524482652,weight,470.7831596203556,test
+Weight Without Rigging's,weight,True,weight,0.5969696969696969,weight,0.4146076339894332,weight,753.6947280712241,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Folded Height,other,False,weight,0.0,seat_width,0.5494190020150375,weight,919.6715419585604,test
+Overall Length,other,False,weight,0.125,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Folded Overall Width,other,False,seat_width,0.11000000000000004,weight,0.5032958188415593,weight,677.4467415294382,test
+Shipping Dimensions,other,False,weight,0.0,weight,0.6510552904127419,weight,1027.596467959507,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Maximum Speed,max_speed,True,max_speed,1.0,max_speed,0.6202829162122543,max_speed,961.436445287501,test
+Ground Clearance,other,False,range,0.12413793103448276,max_user_weight,0.556767350974156,range,1039.876367752692,test
+Turning Radius,other,False,range,0.16153846153846152,range,0.5812091213773934,range,933.1194311481443,test
+Overall Size,other,False,max_speed,0.11428571428571427,weight,0.3947603641948966,range,752.7491434806595,test
+Drive Wheels,other,False,weight,0.0,range,0.3109830531705609,range,492.8207996280148,test
+Caster Wheels,other,False,weight,0.0,range,0.38141334379561054,range,565.343215912919,test
+Suspension,other,False,max_user_weight,0.096,max_user_weight,0.5311398673450927,weight,972.685045444519,test
+Range,range,True,range,1.0,range,0.5470259298025305,range,1755.3546229411907,test
+Component Weights,weight,True,weight,0.6636363636363636,weight,0.6521317105244309,weight,1560.750596304876,test
+Drivetrain,other,False,range,0.1826086956521739,range,0.3981013145763193,range,810.8267267024739,test
+Batteries,other,False,weight,0.0,battery_capacity,0.7014096394638089,battery_capacity,1288.2693871352033,test
+Battery Charger,other,False,battery_capacity,0.39090909090909093,battery_capacity,0.6321670188741568,battery_capacity,1011.1871404476235,test
+Maximum Rated Slope,other,False,max_speed,0.4,range,0.5159016230416502,range,986.3046291678145,test
+Maximum Obstacle Climbing Ability (Ascending and Descending),other,False,max_speed,0.2761904761904762,range,0.425647273704164,range,781.7865580949225,test
+Measured Sound Level (A-weighted),other,False,max_user_weight,0.13636363636363635,range,0.24269131566053959,range,671.931659038968,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Turning Radius1,other,False,range,0.15,range,0.4710407118307124,range,373.41883728491825,test
+Width1,other,False,weight,0.15,weight,0.0,weight,0.0,test
+"Length1,2",other,False,weight,0.12,weight,0.0,weight,0.0,test
+Maximum Speed3,max_speed,True,max_speed,0.5675438596491228,max_user_weight,0.5068964568735828,range,402.02268311147066,test
+Ground Clearance1,other,False,range,0.12,max_user_weight,0.3551786675594617,range,486.69086153548903,test
+Front Wheels,other,False,weight,0.0,range,0.23128879195007107,range,515.5388034469387,test
+Drive Wheels,other,False,weight,0.0,range,0.3109830531705609,range,492.8207996280148,test
+Weight of Heaviest Piece,other,False,weight,0.26666666666666666,weight,0.45813607677450907,weight,1032.0649958249742,test
+High-Back Seat (max. size),other,False,max_speed,0.029166666666666674,range,0.30066887003050147,range,676.5197707840686,test
+High-Back Seat-to-Floor Range,other,False,range,0.15238095238095234,range,0.3956064086508211,range,925.4652374785397,test
+Battery Size (2 required),other,False,battery_capacity,0.54,range,0.2190510403412682,range,724.0255290522578,test
+Battery Weight5,other,False,battery_capacity,0.6909090909090909,battery_capacity,0.7014096394638089,battery_capacity,644.1346935676017,test
+Standard Battery Charger,other,False,battery_capacity,0.2688172043010753,battery_capacity,0.5609588967137564,battery_capacity,817.6507251037634,test
+"Per-Charge Range3,6",range,True,range,0.1714285714285714,battery_capacity,0.29341811634386145,range,475.0311754377051,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Turning Radius,other,False,range,0.16153846153846152,range,0.5812091213773934,range,933.1194311481443,test
+Ground Clearance,other,False,range,0.12413793103448276,max_user_weight,0.556767350974156,range,1039.876367752692,test
+Top Speed,max_speed,True,max_speed,1.0,max_speed,0.5105935635987935,max_speed,1626.495958024233,test
+Heaviest Piece,other,False,weight,0.0,max_speed,0.31257991730097107,max_speed,497.9181992301405,test
+Maximum Incline Rating,other,False,max_speed,0.3611111111111111,range,0.6013667402451227,range,1323.5297974550313,test
+Battery Charge Distance,range,True,battery_capacity,0.5733333333333334,battery_capacity,0.5564741294264124,range,891.954922553206,test
+Seat Widths,other,False,weight,0.0,max_user_weight,0.3479650481417594,range,715.4123320785612,test
+Seat Height,other,False,weight,0.0,max_user_weight,0.3935599380503476,weight,860.493941640001,test
+Overall Width,other,False,weight,0.13043478260869565,max_user_weight,0.49846553415934397,range,801.6947848841096,test
+Overall Length,other,False,range,0.1263157894736842,max_user_weight,0.49846553415934397,range,801.6947848841096,test
+Batteries,other,False,weight,0.0,battery_capacity,0.7014096394638089,battery_capacity,1288.2693871352033,test
+Drive Wheel Size,other,False,weight,0.0,range,0.2776224604293652,range,574.3501458190299,test
+Caster Size,other,False,weight,0.0,weight,0.40104390803087464,range,746.9446714674573,test
+Base Weight,other,False,weight,0.411764705882353,weight,0.46970559707912984,weight,1137.558616835923,test
+Standard Seat Weight,other,False,weight,0.2717948717948718,weight,0.50632665860717,weight,1000.0207379401655,test
+Battery Pack Weight,other,False,battery_capacity,0.5948717948717949,weight,0.4766692366959419,weight,944.2682261053044,test
+Weight Without Batteries,weight,True,weight,0.3714285714285714,weight,0.5882386479028132,weight,1026.566004620762,test
+Assembled Weight,weight,True,weight,0.6636363636363636,weight,0.6819660935329264,weight,1271.6210422703432,test
+Carry Weight,other,False,weight,0.39999999999999997,weight,0.5834489673012581,weight,1111.240793018844,test
+Overall Height,other,False,weight,0.17500000000000002,max_user_weight,0.5442675641974419,weight,936.5270157666058,test
+Overall Length,other,False,weight,0.125,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Overall Width,other,False,seat_width,0.4920289855072464,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Seat Depth,other,False,seat_width,0.5233333333333333,seat_width,0.5070259559306863,seat_width,827.4628407006662,test
+Seat Height,other,False,seat_width,0.4547619047619047,seat_width,0.5016769860962076,seat_width,907.3782253261511,test
+User Weight Capacity,max_user_weight,True,max_user_weight,0.8238095238095238,max_user_weight,0.6215791739117859,weight,1069.9889117740793,test
+Rear Wheels,other,False,weight,0.0,seat_width,0.25548830712925746,seat_width,448.40200748987263,test
+Seat width,seat_width,True,seat_width,1.0,seat_width,0.7622808175606437,seat_width,1330.770483005086,test
+Caster x Rear wheel size,other,False,weight,0.0,seat_width,0.5500500454876219,seat_width,1064.9197677523468,test
+Maximum user weight,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.9815909933375848,max_user_weight,1711.8870378482466,test
+Overall length with legrest,other,False,seat_width,0.12972972972972974,max_user_weight,0.5818393200783738,weight,776.5275097429169,test
+Overall width,other,False,seat_width,0.4920289855072464,seat_width,0.6176348074238613,weight,999.0967964267372,test
+Overall height,other,False,weight,0.17500000000000002,max_user_weight,0.7058930416759789,weight,1278.072187540928,test
+Folded length,other,False,weight,0.0,seat_width,0.5986367383721375,weight,1005.8242583972137,test
+Folded width,other,False,seat_width,0.17424242424242425,seat_width,0.7082819598352781,seat_width,1183.2834549076497,test
+Folded height,other,False,weight,0.0,seat_width,0.6520176170632247,weight,1261.2167143774661,test
+Total weight,weight,True,weight,0.7,weight,0.8468259725135232,weight,1926.5447342485104,test
+Handrim diameter,other,False,weight,0.09230769230769231,max_user_weight,0.5571464714173336,weight,600.8615750218819,test
+Seat depth,other,False,seat_width,0.5233333333333333,seat_width,0.5070259559306863,seat_width,827.4628407006662,test
+Seat height,other,False,seat_width,0.4547619047619047,seat_width,0.6838252938416887,seat_width,1211.0723491078143,test
+Backrest height,other,False,weight,0.192,seat_width,0.6838252938416887,seat_width,1211.0723491078143,test
+Footrest to seat distance,other,False,seat_width,0.3466666666666667,seat_width,0.606350656220582,seat_width,1318.8590297271444,test
+Armrest to seat distance,other,False,seat_width,0.35,seat_width,0.606350656220582,seat_width,1318.8590297271444,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Overall Width,other,False,seat_width,0.4920289855072464,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Overall Height,other,False,weight,0.17500000000000002,max_user_weight,0.5442675641974419,weight,936.5270157666058,test
+Overall Length,other,False,weight,0.125,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Seat Height,other,False,seat_width,0.4547619047619047,seat_width,0.5016769860962076,seat_width,907.3782253261511,test
+Total Weight,weight,True,weight,0.7,weight,0.5687031370880218,weight,1257.5831769259964,test
+Carry Weight,other,False,weight,0.39999999999999997,weight,0.5834489673012581,weight,1111.240793018844,test
+Width When Folded,other,False,seat_width,0.061111111111111116,seat_width,0.3869915429265341,weight,556.9829496210642,test
+User Weight Capacity,max_user_weight,True,max_user_weight,0.8238095238095238,max_user_weight,0.6215791739117856,weight,1069.988911774079,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Seat Depth,other,False,seat_width,0.5233333333333333,seat_width,0.5070259559306863,seat_width,827.4628407006662,test
+Seat Height,other,False,seat_width,0.4547619047619047,seat_width,0.5016769860962076,seat_width,907.3782253261511,test
+Overall Height,other,False,weight,0.17500000000000002,max_user_weight,0.5442675641974419,weight,936.5270157666058,test
+Overall Length,other,False,weight,0.125,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Overall Width,other,False,seat_width,0.4920289855072464,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Carry Weight,other,False,weight,0.39999999999999997,weight,0.5834489673012581,weight,1111.240793018844,test
+Assembled Weight,weight,True,weight,0.6636363636363636,weight,0.6819660935329264,weight,1271.6210422703432,test
+Weight Without Foot Rests,weight,True,weight,0.5969696969696969,max_user_weight,0.5147090046800278,weight,843.8877707321814,test
+Max User Weight,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.49409911303156645,max_user_weight,725.7080242839752,test
+Rear Wheel Size,other,False,weight,0.0,seat_width,0.2999531090654053,seat_width,532.098710008468,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Seat Depth,other,False,seat_width,0.5233333333333333,seat_width,0.5070259559306863,seat_width,827.4628407006662,test
+Seat Height,other,False,seat_width,0.4547619047619047,seat_width,0.5016769860962076,seat_width,907.3782253261511,test
+Backrest Height,other,False,weight,0.192,seat_width,0.5016769860962076,seat_width,907.3782253261511,test
+Rear Wheels,other,False,weight,0.0,seat_width,0.25548830712925746,seat_width,448.40200748987263,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Max User Weight,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.4940991130315665,max_user_weight,725.7080242839752,test
+Recommended User Heights,other,False,seat_height,0.4088235294117647,max_user_weight,0.47489076720009343,max_user_weight,647.4932874636286,test
+Folded Depth,other,False,weight,0.0,max_user_weight,0.47211115281780275,weight,833.6798843088843,test
+Weight capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.8912250706122847,weight,1680.0715847239571,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Folded dimensions,other,False,weight,0.0,weight,0.5486608416400128,weight,907.2218608501728,test
+Front casters,other,False,weight,0.0,seat_height,0.3131763065404257,seat_height,522.4745301781765,test
+Handle Height,other,False,seat_height,0.1833333333333333,weight,0.43469898028302995,weight,845.5465975525942,test
+Width Between Handles,other,False,weight,0.0,max_user_weight,0.35507066226660655,weight,481.03585922517675,test
+Seat Height,seat_height,True,seat_height,1.0,seat_height,0.5657206407090004,seat_height,1046.0137371302012,test
+Seat Dimensions,other,False,seat_height,0.42733333333333334,seat_height,0.5689924614645953,seat_height,937.4908893580141,test
+Overall Dimensions,other,False,seat_height,0.0857142857142857,weight,0.6429494043387065,weight,924.0773302286359,test
+Front Wheels,other,False,weight,0.0,seat_height,0.27552835482638527,seat_height,504.82485566824107,test
+Rear Wheels,other,False,weight,0.0,seat_height,0.24751960453214605,seat_height,444.0964597977173,test
+Product Weight,weight,True,weight,1.0,weight,0.679078489293406,weight,1257.2440389560243,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Product Weight,weight,True,weight,1.0,weight,0.679078489293406,weight,1257.2440389560243,test
+Handle Height Range,other,False,seat_height,0.11000000000000004,seat_height,0.39823673319591707,weight,719.2423191941679,test
+Seat Height,seat_height,True,seat_height,1.0,seat_height,0.5657206407090004,seat_height,1046.0137371302012,test
+Seat Width,other,False,seat_height,0.4833333333333333,seat_height,0.47785221123965543,seat_height,826.9777322939324,test
+Seat Depth,other,False,seat_height,0.4833333333333333,seat_height,0.5181655817268995,seat_height,864.4861875677938,test
+Overall Width,other,False,weight,0.13043478260869565,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Overall Depth,other,False,seat_height,0.125,max_user_weight,0.5081508112467581,weight,850.535344405101,test
+Front Casters,other,False,weight,0.0,seat_height,0.3131763065404257,seat_height,522.4745301781765,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Product Weight,weight,True,weight,1.0,weight,0.679078489293406,weight,1257.2440389560243,test
+Seat Dimensions,other,False,seat_height,0.42733333333333334,seat_height,0.5689924614645953,seat_height,937.4908893580141,test
+Handle Height,other,False,seat_height,0.1833333333333333,weight,0.43469898028302995,weight,845.5465975525942,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Seat To Floor Height,seat_height,True,seat_height,0.70625,max_user_weight,0.25309134374316533,weight,589.8225042488908,test
+Wheel Size,other,False,weight,0.0,weight,0.26521449317129947,weight,572.3936685435241,test
+Wheel Quantity,other,False,weight,0.0,weight,0.5453669887980059,weight,749.9682544165528,test
+Product Weight,weight,True,weight,1.0,weight,0.679078489293406,weight,1257.2440389560243,test
+Seat Dimensions,other,False,seat_height,0.42733333333333334,seat_height,0.5689924614645953,seat_height,937.4908893580141,test
+Handle Height,other,False,seat_height,0.1833333333333333,weight,0.43469898028302995,weight,845.5465975525942,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Seat To Floor Height,seat_height,True,seat_height,0.70625,max_user_weight,0.25309134374316533,weight,589.8225042488908,test
+Wheel Size,other,False,weight,0.0,weight,0.26521449317129947,weight,572.3936685435241,test
+Actual Product Weight,weight,True,weight,0.8066666666666666,weight,0.7668949344984191,weight,1138.534010976912,test
+Overall Product Height,other,False,weight,0.4666666666666667,weight,0.6152253078163247,weight,830.9058338902153,test
+Overall Product Length,other,False,weight,0.43333333333333335,weight,0.586911514630817,weight,766.2795481673531,test
+Overall Product Width,other,False,weight,0.43857142857142856,weight,0.586911514630817,weight,766.2795481673531,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Folded Width,other,False,weight,0.0,seat_height,0.4721513998850577,weight,729.4949088293333,test
+Handle Height Adjustment,other,False,seat_height,0.08714285714285713,weight,0.5878976033704391,weight,980.1390731938461,test
+Overall Length,other,False,seat_height,0.144,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Overall Width,other,False,weight,0.13043478260869565,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Seat Height,seat_height,True,seat_height,1.0,seat_height,0.5657206407090004,seat_height,1046.0137371302014,test
+Total Weight,weight,True,weight,0.7,weight,0.5687031370880218,weight,1257.5831769259964,test
+User Weight,max_user_weight,True,max_user_weight,0.7205128205128205,max_user_weight,0.60144715873142,weight,1108.1864895970602,test
+Handle height,other,False,seat_height,0.1833333333333333,seat_height,0.6393205111261664,weight,1187.0917744371773,test
+Front wheel diameter,other,False,weight,0.0,seat_height,0.5898912003268305,seat_height,964.42872020401,test
+Rear wheel diameter,other,False,weight,0.0,seat_height,0.548054984960321,seat_height,923.9431245742992,test
+Length,other,False,weight,0.15,max_user_weight,0.459810853130045,weight,919.3503473584178,test
+Handle distance,other,False,weight,0.0,max_user_weight,0.5334010408727226,weight,876.8943108091103,test
+Recommended user height,other,False,seat_height,0.4088235294117647,max_user_weight,0.8907761155638849,max_user_weight,1421.805798055493,test
+Width,other,False,weight,0.1636363636363636,max_user_weight,0.459810853130045,weight,919.3503473584178,test
+Height,other,False,seat_height,0.5617647058823529,weight,0.5345120962031213,weight,1299.703607446579,test
+Folded dimensions,other,False,weight,0.0,weight,0.5486608416400128,weight,907.2218608501728,test
+Seat width,other,False,seat_height,0.4833333333333333,seat_height,0.6631359741284517,seat_height,1183.4827871703342,test
+Seat height,seat_height,True,seat_height,1.0,seat_height,0.773152341427216,seat_height,1399.7845389669217,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Max user weight,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.8478857567846587,max_user_weight,1454.5708114250003,test
+Wheel Size,other,False,weight,0.0,weight,0.26521449317129947,weight,572.3936685435241,test
+Overall Width,other,False,weight,0.13043478260869565,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Product Weight,weight,True,weight,1.0,weight,0.679078489293406,weight,1257.2440389560243,test
+Walker Height Range,other,False,seat_height,0.41000000000000003,seat_height,0.38352763206644924,seat_height,535.9990207748071,test
+Inside Walker Width,other,False,weight,0.14482758620689656,seat_height,0.30295577765859627,seat_height,305.00990937612596,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Wheel Size,other,False,weight,0.0,weight,0.26521449317129947,weight,572.3936685435241,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Product Weight,weight,True,weight,1.0,weight,0.6790784892934061,weight,1257.244038956024,test
+Recommended User Height,other,False,seat_height,0.4088235294117647,max_user_weight,0.5535362599374115,max_user_weight,791.1396275229725,test
+Weight of Rollator,weight,True,weight,0.6714285714285714,max_user_weight,0.42409228551497313,weight,1099.0735407285752,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Wheel Size,other,False,weight,0.0,weight,0.26521449317129947,weight,572.3936685435241,test
+Maximum user weight,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.9815909933375848,max_user_weight,1711.8870378482466,test
+Recommended user height (Medium),other,False,seat_height,0.3617073170731707,max_user_weight,0.3489976460642862,max_user_weight,637.2836259209573,test
+Handle height (Medium),other,False,seat_height,0.10483870967741932,seat_height,0.17200132820186376,seat_height,394.14544452575865,test
+Width between center points of handles,other,False,weight,0.0,max_user_weight,0.5320029339265804,weight,985.0493395750649,test
+Seating width,other,False,seat_height,0.17500000000000002,max_user_weight,0.5908744335874129,weight,1145.268466776301,test
+Seat height (Medium),seat_height,True,seat_height,0.7942528735632184,seat_height,0.2352307847306116,seat_height,547.7546208097348,test
+Seat height (Small),other,False,seat_height,0.8023809523809524,seat_height,0.21249924298518108,seat_height,488.55009799220636,test
+Diameter turning circle,other,False,max_user_weight,0.07894736842105263,max_user_weight,0.5271376230333686,weight,893.6847356809999,test
+Maximum width,other,False,max_user_weight,0.375,max_user_weight,0.6348735125894232,weight,1052.8325100295258,test
+Maximum length,other,False,max_user_weight,0.368,max_user_weight,0.6116132868976243,weight,1076.4154221732717,test
+Diameter front wheels,other,False,weight,0.0,seat_height,0.64208008975153,seat_height,1083.3798351367398,test
+Diameter rear wheels,other,False,weight,0.0,seat_height,0.6255623427163999,seat_height,1227.0377539391693,test
+Product weight (Medium),weight,True,weight,0.8066666666666666,weight,0.27812335650906717,weight,674.0760666052732,test
+Product weight (Small),other,False,weight,0.8137254901960784,weight,0.24068934185759738,weight,581.9991424168323,test
+Shopping bag capacity,other,False,max_user_weight,0.41666666666666663,max_user_weight,0.5927027416809105,weight,1028.5584478901733,test
+Folded width,other,False,weight,0.0,seat_height,0.5767008973242067,seat_height,984.9278731054882,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Dimensions,other,False,min_user_height,0.075,weight,0.6428094124558468,weight,1274.8042550349528,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Height Adjustment Range (Adult),other,False,min_user_height,0.24848484848484848,min_user_height,0.198206038709626,min_user_height,358.0935973107336,test
+Patient Height (Adult),min_user_height|max_user_height,True,min_user_height,0.3342857142857143,min_user_height,0.14874149887775284,min_user_height,303.6150373408814,test
+Weight Limit,max_user_weight,True,weight,0.725,weight,0.616140089467485,weight,1283.5704496360338,test
+Screen Size,screen_size,True,screen_size,1.0,screen_size,0.494514688574268,screen_size,967.9548370149621,test
+Magnification Range,min_magnification|max_magnification,True,min_magnification,0.5,max_magnification,0.6571413723630314,max_magnification,1031.7478435881376,test
+Battery Life,battery_life,True,battery_life,1.0,battery_life,0.34880300463446995,battery_life,640.5548575638782,test
+Magnification,min_magnification|max_magnification,True,min_magnification,0.61,max_magnification,0.7830664520418716,max_magnification,1503.643121305154,test
+Screen,screen_size,True,screen_size,0.5617647058823529,screen_size,0.41005981061463814,screen_size,857.5905287705308,test
+Power Input,other,False,weight,0.144,max_magnification,0.5309857293653001,max_magnification,780.3376191566008,test
+Battery,other,False,battery_life,0.5710526315789474,battery_life,0.44883819049072193,battery_life,830.1877067400837,test
+Battery life,battery_life,True,battery_life,1.0,battery_life,0.9316386477395118,battery_life,1804.0769579648704,test
+Charging time,other,False,min_magnification,0.09999999999999999,battery_life,0.6166589979913117,weight,1195.5456387495733,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Dimensions,other,False,min_magnification,0.13846153846153847,screen_size,0.6681556120487379,weight,1274.8042550349528,test
+Magnification,min_magnification|max_magnification,True,min_magnification,0.61,max_magnification,0.7830664520418716,max_magnification,1503.643121305154,test
+Screen,screen_size,True,screen_size,0.5617647058823529,screen_size,0.41005981061463814,screen_size,857.5905287705308,test
+Battery Type,other,False,battery_life,0.5083333333333333,max_magnification,0.4068626953919507,min_magnification,712.9792482608447,test
+Battery Life,battery_life,True,battery_life,1.0,battery_life,0.3488030046344699,battery_life,640.5548575638782,test
+Charge Time,other,False,screen_size,0.1636363636363636,max_magnification,0.1942391443711921,min_magnification,293.381167568609,test
+Device Weight,weight,True,weight,0.6894736842105262,weight,0.6041741152227227,weight,1279.8148681009513,test
+Dimensions,other,False,min_magnification,0.13846153846153847,screen_size,0.668155612048738,weight,1274.8042550349533,test
+Display,screen_size,True,screen_size,0.5710526315789474,screen_size,0.5422649398310591,screen_size,987.8032757330642,test
+Brightness,other,False,weight,0.15,screen_size,0.5726467629945633,weight,1113.986915678257,test
+Magnification,min_magnification|max_magnification,True,min_magnification,0.61,max_magnification,0.7830664520418716,max_magnification,1503.643121305154,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Resolution,other,False,screen_size,0.11428571428571427,max_magnification,0.5108132276730772,min_magnification,913.5846421123281,test
+Dimensions (handle closed),other,False,min_magnification,0.0,min_magnification,0.34890510596918956,min_magnification,704.3405963783493,test
+Battery Life,battery_life,True,battery_life,1.0,battery_life,0.34880300463446995,battery_life,640.5548575638782,test
+7 levels of magnification,min_magnification|max_magnification,True,min_magnification,0.4710526315789474,max_magnification,0.5459227596873464,max_magnification,1116.8397736076727,test
+LCD Display Type,screen_size,True,screen_size,0.44285714285714284,screen_size,0.5048676636385567,screen_size,1024.6831666627859,test
+LCD Brightness,other,False,weight,0.12857142857142856,screen_size,0.5903519735364268,screen_size,1304.4545875893123,test
+Physical Dimensions (handle closed),other,False,min_magnification,0.0,min_magnification,0.39061216731656184,min_magnification,710.5031749608455,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Battery Type,other,False,battery_life,0.5083333333333333,max_magnification,0.40686269539195064,min_magnification,712.9792482608447,test
+Battery Life (fully charged),battery_life,True,battery_life,0.6894736842105262,min_magnification,0.3313713192423384,min_magnification,609.3624017948496,test
+Braille cells,cells,True,cells,1.0,cells,0.94408892986929,cells,2596.3824197458316,test
+Battery life,battery_life,True,battery_life,1.0,battery_life,0.9316386477395118,battery_life,1804.0769579648704,test
+Internal storage,other,False,battery_life,0.10714285714285714,weight,0.4755315403828707,cells,750.6203957961036,test
+RAM,other,False,cells,0.08,weight,0.21636949057921903,cells,659.5315761426317,test
+Device weight,weight,True,weight,0.6894736842105262,weight,0.8464981182070059,weight,1948.7764438739307,test
+Device dimensions,other,False,cells,0.06428571428571428,weight,0.6171016656884358,cells,1007.6627562605048,test
+Braille cells,cells,True,cells,1.0,cells,0.94408892986929,cells,2596.3824197458316,test
+Internal storage,other,False,battery_life,0.10714285714285714,weight,0.4755315403828707,cells,750.6203957961036,test
+RAM memory,other,False,cells,0.10909090909090909,battery_life,0.35369559393521244,cells,895.5977568368883,test
+Battery type,other,False,battery_life,0.5083333333333333,weight,0.5419166751158644,cells,1105.2288800266788,test
+Battery life,battery_life,True,battery_life,1.0,battery_life,0.9316386477395118,battery_life,1804.0769579648704,test
+Dimensions,other,False,cells,0.057142857142857134,weight,0.6428094124558468,weight,1274.8042550349528,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Speaker output,other,False,battery_life,0.09230769230769231,weight,0.42411447849821343,weight,623.2336310772203,test
+Braille cells,cells,True,cells,1.0,cells,0.94408892986929,cells,2596.3824197458316,test
+Battery life,battery_life,True,battery_life,1.0,battery_life,0.9316386477395118,battery_life,1804.0769579648704,test
+Device weight,weight,True,weight,0.6894736842105262,weight,0.8464981182070059,weight,1948.7764438739307,test
+Device dimensions (w x d x h),other,False,weight,0.0818181818181818,cells,0.21881029570345603,cells,710.8490746246301,test
+RAM memory,other,False,cells,0.10909090909090909,battery_life,0.35369559393521244,cells,895.5977568368883,test
+Internal storage capacity,other,False,cells,0.08108108108108109,weight,0.5839425227275175,weight,916.5500167616574,test
+Battery capacity,other,False,battery_life,0.47619047619047616,weight,0.5478387978865481,cells,974.2361242759748,test
+Speaker output,other,False,battery_life,0.09230769230769231,weight,0.42411447849821343,weight,623.2336310772203,test
+Braille cells,cells,True,cells,1.0,cells,0.94408892986929,cells,2596.3824197458316,test
+Dimensions,other,False,cells,0.057142857142857134,weight,0.6428094124558468,weight,1274.8042550349528,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Micro SD Card capacity,other,False,weight,0.08333333333333333,weight,0.3254019856342712,cells,682.3064762796321,test
+Braille cells,cells,True,cells,1.0,cells,0.94408892986929,cells,2596.3824197458316,test
+Dimensions,other,False,cells,0.057142857142857134,weight,0.6428094124558468,weight,1274.8042550349528,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Braille Cells,cells,True,cells,1.0,cells,0.37979708458222355,cells,808.4268311910753,test
+Magnification,min_magnification|max_magnification,True,min_magnification,0.61,max_magnification,0.7830664520418716,max_magnification,1503.643121305154,test
+Screen/Display Size,screen_size,True,screen_size,0.7989247311827956,max_magnification,0.397776211027221,screen_size,774.6241727105152,test
+Power Source,battery_life,True,screen_size,0.10434782608695652,max_magnification,0.34950428771558484,max_magnification,515.1554275947025,test
+Field of view,other,False,min_magnification,0.06666666666666667,max_magnification,0.34430943646153633,screen_size,846.06527157867,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+magnification,min_magnification|max_magnification,True,min_magnification,0.61,max_magnification,0.7830664520418716,max_magnification,1503.643121305154,test
+screen/display size,screen_size,True,screen_size,0.7989247311827956,screen_size,0.7337845090866185,screen_size,1564.7982549723854,test
+power source,battery_life,True,screen_size,0.10434782608695652,weight,0.5517622142997431,weight,1208.2169617103884,test
+field of view,other,False,min_magnification,0.06666666666666667,max_magnification,0.4265744443093151,screen_size,1060.2713007665175,test
+weight,weight,True,weight,1.0,weight,1.0,weight,3361.3173163948804,test
+Magnification,min_magnification|max_magnification,True,min_magnification,0.61,max_magnification,0.7830664520418716,max_magnification,1503.643121305154,test
+LCD Display,screen_size,True,screen_size,0.46594202898550724,screen_size,0.5079018539560152,screen_size,1203.925369484748,test
+Battery,other,False,battery_life,0.5710526315789474,battery_life,0.44883819049072193,battery_life,830.1877067400837,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Refreshable Braille cells,cells,True,cells,0.7666666666666666,cells,0.9440889300126144,cells,1730.921614374401,test
+Dimensions,other,False,cells,0.057142857142857134,weight,0.6428094124558468,weight,1274.8042550349528,test
+Braille cells,cells,True,cells,1.0,cells,0.94408892986929,cells,2596.3824197458316,test
+Input keys,other,False,weight,0.13043478260869565,cells,0.3858408870872928,cells,837.3321448456127,test
+Battery life,battery_life,True,battery_life,1.0,battery_life,0.9316386477395118,battery_life,1804.0769579648704,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Dimensions,other,False,cells,0.057142857142857134,weight,0.6428094124558468,weight,1274.8042550349533,test
+Height,other,False,weight,0.25,weight,0.5345120962031213,weight,1299.703607446579,test
+Length,other,False,weight,0.15,weight,0.4308502538276226,weight,919.3503473584178,test
+Width,other,False,weight,0.1636363636363636,weight,0.4308502538276226,weight,919.3503473584178,test
+Cell display capacity,cells,True,cells,0.5293333333333333,cells,0.5622140893948927,cells,1268.6189915995797,test
+Lengths Available,length,True,length,0.6636363636363636,length,0.5504587228839346,segments,888.9096957281137,test
+Weight Reduction,other,False,weight,0.6636363636363636,weight,0.7348542747247634,weight,1791.6689104333173,test
+Sections,segments,True,segments,1.0,segments,0.736370694554985,segments,2330.9324011847225,test
+Length Options,length,True,length,0.6894736842105262,segments,0.6815880384461235,segments,1346.1972069588503,test
+Available Lengths,length,True,length,0.6636363636363636,length,0.5504587228839346,segments,888.9096957281137,test
+Number of Sections,segments,True,segments,1.0,segments,0.6303121246694691,segments,1866.9176859043541,test
+Length,length,True,length,1.0,length,0.6904632267665406,length,1214.516380234807,test
+Usable Size,length,True,weight,0.0857142857142857,weight,0.5475558784667598,weight,1021.3606311607568,test
+Folded Size,other,False,length,0.0,length,0.41192030758578446,weight,667.9938786035476,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Weight Capacity,load_capacity,True,load_capacity,1.0,load_capacity,0.7386525153074699,weight,1508.4939657408418,test
+Usable Width,other,False,weight,0.13636363636363635,weight,0.6412163085323087,weight,1082.8616627713154,test
+Length,length,True,length,1.0,length,0.6904632267665406,length,1214.516380234807,test
+Width,other,False,weight,0.1636363636363636,length,0.6904632267665406,length,1214.516380234807,test
+Maximum Rise,max_rise,True,max_rise,1.0,max_rise,0.38350027066694514,max_rise,586.7913036488449,test
+Folded Length,other,False,length,0.38947368421052625,length,0.6710922602961364,length,901.8967863000905,test
+Folded Width,other,False,length,0.0,length,0.6710922602961364,length,901.8967863000905,test
+Folded Height,other,False,length,0.0,weight,0.5310287116485843,weight,919.6715419585604,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Maximum Capacity,load_capacity,True,load_capacity,0.5233333333333333,load_capacity,0.6321782689768446,load_capacity,908.4849180005986,test
+Length,length,True,length,1.0,length,0.6904632267665406,length,1214.516380234807,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Weight capacity,load_capacity,True,load_capacity,1.0,load_capacity,0.8912250706122847,weight,1680.0715847239571,test
+Folded size,other,False,length,0.0,length,0.6354701804598328,length,1351.4271763454094,test
+Usable size,length,True,weight,0.0857142857142857,load_capacity,0.6657947717175765,weight,1677.0528764045648,test
+Length,length,True,length,1.0,length,0.6904632267665406,length,1214.516380234807,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Weight capacity,load_capacity,True,load_capacity,1.0,load_capacity,0.8912250706122847,weight,1680.0715847239571,test
+Folded size,other,False,length,0.0,length,0.6354701804598328,length,1351.4271763454094,test
+Usable size,length,True,weight,0.0857142857142857,load_capacity,0.6657947717175765,weight,1677.0528764045648,test
+Length,length,True,length,1.0,length,0.6904632267665406,length,1214.516380234807,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Weight capacity,load_capacity,True,load_capacity,1.0,load_capacity,0.8912250706122847,weight,1680.0715847239571,test
+Folded size,other,False,length,0.0,length,0.6354701804598328,length,1351.4271763454094,test
+Usable size,length,True,weight,0.0857142857142857,load_capacity,0.6657947717175765,weight,1677.0528764045648,test
+Length,length,True,length,1.0,length,0.6904632267665406,length,1214.516380234807,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Weight capacity,load_capacity,True,load_capacity,1.0,load_capacity,0.8912250706122847,weight,1680.0715847239571,test
+Folded size,other,False,length,0.0,length,0.6354701804598328,length,1351.4271763454094,test
+Usable size,length,True,weight,0.0857142857142857,load_capacity,0.6657947717175765,weight,1677.0528764045648,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Product Weight,weight,True,weight,1.0,weight,0.679078489293406,weight,1257.2440389560243,test
+Seat Width,other,False,min_seat_height,0.368,min_seat_height,0.47980867059935467,min_seat_height,711.3342671357841,test
+Seat Depth,other,False,min_seat_height,0.368,max_seat_height,0.5467635029030822,weight,774.5022882626575,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Product Weight,weight,True,weight,1.0,weight,0.679078489293406,weight,1257.2440389560243,test
+Seat Height,min_seat_height|max_seat_height,True,min_seat_height,0.7205128205128205,max_seat_height,0.5426796020798106,weight,860.493941640001,test
+Seat Dimensions,other,False,min_seat_height,0.32413793103448274,min_seat_height,0.5839962212218774,weight,848.0442687493525,test
+Outside Legs,other,False,weight,0.12,min_seat_height,0.2547313156208022,min_seat_height,297.9519364132766,test
+Carton Shipping Weight,other,False,weight,0.2619047619047619,weight,0.5485165754553364,weight,847.2104185778899,test
+Seat Height,min_seat_height|max_seat_height,True,min_seat_height,0.7205128205128205,max_seat_height,0.5426796020798106,weight,860.493941640001,test
+Seat Width,other,False,min_seat_height,0.368,min_seat_height,0.47980867059935467,min_seat_height,711.3342671357841,test
+Seat Depth,other,False,min_seat_height,0.368,max_seat_height,0.5467635029030822,weight,774.5022882626575,test
+Seat to Back Height,other,False,max_seat_height,0.7885714285714287,max_seat_height,0.4495282462622038,weight,883.1672027014739,test
+Base Width,other,False,max_user_weight,0.0,max_user_weight,0.31389624881115996,weight,585.5366941532086,test
+Base Depth,other,False,max_user_weight,0.0,max_user_weight,0.364669341842032,weight,689.7216748064076,test
+Product Weight,weight,True,weight,1.0,weight,0.679078489293406,weight,1257.2440389560243,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Ramp Lengths,length,True,length,0.711764705882353,length,0.39758450426286907,length,682.091390451026,test
+Weight capacity,load_capacity,True,load_capacity,1.0,load_capacity,0.8912250706122847,weight,1680.0715847239571,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Length,length,True,length,1.0,length,0.6904632267665406,length,1214.516380234807,test
+Width,other,False,weight,0.1636363636363636,length,0.6904632267665406,length,1214.516380234807,test
+Weight Capacity,load_capacity,True,load_capacity,1.0,load_capacity,0.7386525153074699,weight,1508.4939657408418,test
+5' Standard Folded Size,other,False,length,0.0,length,0.3013047763684069,length,550.5937888920728,test
+5' Standard Weight,weight,True,weight,0.5898550724637681,weight,0.3088666141356505,weight,758.106572923093,test
+Height Accommodation,max_rise,True,load_capacity,0.15428571428571428,load_capacity,0.6013482109756966,weight,1067.5421688721406,test
+Length,length,True,length,1.0,length,0.6904632267665406,length,1214.516380234807,test
+Width,other,False,weight,0.1636363636363636,length,0.6904632267665406,length,1214.516380234807,test
+Weight Capacity,load_capacity,True,load_capacity,1.0,load_capacity,0.7386525153074699,weight,1508.4939657408418,test
+8' Standard Folded Size,other,False,length,0.0,length,0.2956478154164451,length,520.7371452805276,test
+8' Standard Weight,weight,True,weight,0.5898550724637681,weight,0.29690773169055423,weight,734.7878086125519,test
+Height Accommodation,max_rise,True,load_capacity,0.15428571428571428,load_capacity,0.6013482109756966,weight,1067.5421688721406,test
+Product dimensions (L-R),other,False,max_gain,0.06206896551724138,max_output,0.26017807987429686,max_output,540.872001162443,test
+Product weight (L-R),other,False,max_output,0.06428571428571428,max_output,0.27834919020380366,max_output,572.2040211258486,test
+Wearing time per charge,battery_life,True,battery_life,0.07741935483870967,max_output,0.4547245443716962,max_gain,835.1759183597901,test
+Charging time,other,False,max_gain,0.11428571428571427,battery_life,0.6166589979913117,battery_life,1189.3794614026401,test
+Bluetooth range,other,False,max_gain,0.07826086956521738,max_output,0.47824690277306964,max_output,765.7145503356402,test
+Listening programs,other,False,battery_life,0.06206896551724138,battery_life,0.38763014963136166,battery_life,660.6981631832184,test
+Compartments,compartments,True,compartments,1.0,compartments,1.0,compartments,1919.380284055553,test
+Daily Dosage Rings,other,False,battery_life,0.08275862068965517,weight,0.4352301466718606,weight,640.069395818353,test
+Reminder Alarms,alarms_per_day,True,alarms_per_day,0.413768115942029,battery_life,0.3517688082400561,alarms_per_day,530.4177135319403,test
+Capacity,other,False,compartments,0.1263157894736842,compartments,0.5223378048145435,weight,993.5937370262967,test
+Daily Alarms,alarms_per_day,True,alarms_per_day,0.43333333333333335,alarms_per_day,0.2762548912648722,alarms_per_day,464.4400020304437,test
+Seat Sizes,seat_width,True,seat_width,0.4728070175438596,seat_width,0.3826475928041439,seat_width,782.1896848885463,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Weight of Chair,weight,True,weight,0.7,max_user_weight,0.4122002507421573,weight,1188.1803329031545,test
+Front Casters,other,False,weight,0.0,weight,0.27782617954692357,weight,494.11855972323514,test
+Overall Width Open,other,False,seat_width,0.4214285714285714,max_user_weight,0.3096431504219701,weight,470.78315576266516,test
+User Weight,max_user_weight,True,max_user_weight,0.7205128205128205,max_user_weight,0.6014471587314202,weight,1108.1864895970602,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836653,seat_width,839.4006055319503,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Folded Width,other,False,seat_width,0.17424242424242425,seat_width,0.5314377217847883,weight,729.4949088293333,test
+Overall Height,other,False,weight,0.17500000000000002,max_user_weight,0.5442675641974419,weight,936.5270157666058,test
+Front Casters,other,False,weight,0.0,weight,0.27782617954692357,weight,494.11855972323514,test
+Dosage Templates,other,False,compartments,0.13846153846153847,weight,0.650971913936786,weight,1034.967099572472,test
+Doses Per Day,alarms_per_day,True,alarms_per_day,0.4245098039215686,alarms_per_day,0.403790883915628,alarms_per_day,944.9462113830402,test
+Capacity,compartments,True,compartments,0.1263157894736842,compartments,0.5223378048145436,weight,993.5937370262967,test
+Alert Duration,other,False,alarms_per_day,0.15652173913043477,compartments,0.45840382170398275,compartments,725.9289307518825,test
+Power,other,False,weight,0.1263157894736842,compartments,0.2529827458239938,compartments,562.7540334249244,test
+Capacity,other,False,compartments,0.1263157894736842,compartments,0.5223378048145436,weight,993.5937370262967,test
+Dosage Rings,other,False,compartments,0.10909090909090909,weight,0.5524825613117912,weight,963.8181406810661,test
+Beeping Patterns,other,False,battery_life,0.13333333333333333,compartments,0.45935327534908055,compartments,550.6471542561185,test
+Volume Controls,other,False,compartments,0.12,compartments,0.380442544196718,compartments,612.7375803683423,test
+Compartments,compartments,True,compartments,1.0,compartments,1.0000000000000002,compartments,1919.3802840555527,test
+Dosage Options,alarms_per_day,True,compartments,0.09999999999999999,weight,0.6601440562456018,weight,1141.6250088400172,test
+Capacity Duration,other,False,alarms_per_day,0.11538461538461539,compartments,0.622753935175041,compartments,1078.909979632631,test
+Alarms,alarms_per_day,True,alarms_per_day,0.5642857142857143,alarms_per_day,0.38410165695635723,alarms_per_day,820.8857019949268,test
+Volume Levels,other,False,battery_life,0.09999999999999999,compartments,0.3246854733930679,compartments,600.8690051429029,test
+Alarm Interval,other,False,alarms_per_day,0.46594202898550724,alarms_per_day,0.42730580545658237,alarms_per_day,786.967922626164,test
+Alarm Duration,other,False,alarms_per_day,0.4920289855072464,compartments,0.5009238213960252,compartments,781.8919669171814,test
+Battery Type,other,False,battery_life,0.5083333333333333,compartments,0.4103998657691277,compartments,738.5153568393928,test
+OSPL90 Peak (2CC Coupler),max_output,True,max_output,0.5285714285714286,max_output,0.05140374437164419,max_output,76.40634645423711,test
+OSPL90 Peak (Ear Simulator),other,False,max_output,0.52,max_output,0.10400932529167425,max_output,178.49923933870505,test
+Full-on Gain Peak,max_gain,True,max_gain,0.625,max_gain,0.45240251520256547,max_gain,870.3532523464295,test
+Expected Operating Time,battery_life,True,max_gain,0.0967741935483871,max_output,0.2718229379675775,max_gain,402.5948615965133,test
+OSPL90 Peak (2CC Coupler),max_output,True,max_output,0.5285714285714286,max_output,0.05140374437164419,max_output,76.40634645423711,test
+OSPL90 Peak (Ear Simulator),other,False,max_output,0.52,max_output,0.10400932529167425,max_output,178.49923933870505,test
+Full-on Gain Peak,max_gain,True,max_gain,0.625,max_gain,0.45240251520256547,max_gain,870.3532523464295,test
+Expected Operating Time,battery_life,True,max_gain,0.0967741935483871,max_output,0.2718229379675775,max_gain,402.5948615965133,test
+OSPL90 Peak (2CC Coupler),max_output,True,max_output,0.5285714285714286,max_output,0.05140374437164419,max_output,76.40634645423711,test
+OSPL90 Peak (Ear Simulator),other,False,max_output,0.52,max_output,0.10400932529167425,max_output,178.49923933870505,test
+Full-on Gain Peak,max_gain,True,max_gain,0.625,max_gain,0.45240251520256547,max_gain,870.3532523464295,test
+Expected Operating Time,battery_life,True,max_gain,0.0967741935483871,max_output,0.2718229379675775,max_gain,402.5948615965133,test
+Battery Life,battery_life,True,battery_life,1.0,battery_life,0.3488030046344699,battery_life,640.5548575638782,test
+Quick Charge Time,other,False,max_output,0.04444444444444444,max_output,0.1269695950666963,max_output,163.92377289131167,test
+Full Charge Time,other,False,max_gain,0.075,max_output,0.12154625776237298,max_output,176.3115574553941,test
+Programmable Settings,other,False,max_gain,0.10714285714285714,max_output,0.3100844964055462,max_output,411.0265495854386,test
+Adjustment Bands,other,False,max_output,0.096,max_output,0.2274131732860849,max_output,312.3376511305931,test
+Released,other,False,battery_life,0.06,max_gain,0.11666410272149007,max_gain,215.07006581209447,test
+Battery life,battery_life,True,battery_life,1.0,battery_life,0.9316386477395115,battery_life,1804.0769579648704,test
+Eigengewicht,weight,True,weight,0.16666666666666666,weight,0.0,weight,0.0,test
+Belastbarkeit,max_user_weight,True,seat_height,0.15,weight,0.0,weight,0.0,test
+Empfohlene Körpergröße,other,False,weight,0.0967741935483871,weight,0.0,weight,0.0,test
+Gesamthöhe,other,False,seat_height,0.1714285714285714,weight,0.0,weight,0.0,test
+Gesamtbreite,other,False,seat_height,0.15652173913043477,weight,0.0,weight,0.0,test
+Gesamtlänge,other,False,weight,0.07058823529411765,weight,0.0,weight,0.0,test
+Sitzhöhe,seat_height,True,seat_height,0.15789473684210525,weight,0.0,weight,0.0,test
+Sitzbreite,other,False,seat_height,0.14285714285714285,weight,0.0,weight,0.0,test
+Abstand der Griffe,other,False,max_user_weight,0.10909090909090909,seat_height,0.033768253108656415,seat_height,41.7792406358262,test
+Durchmesser der Vorderräder,other,False,max_user_weight,0.0857142857142857,seat_height,0.033768253108656415,seat_height,41.7792406358262,test
+Durchmesser der Hinterräder,other,False,max_user_weight,0.11428571428571427,seat_height,0.033768253108656415,seat_height,41.7792406358262,test
+Breite Vorder-/Hinterräder,other,False,max_user_weight,0.09,weight,-0.03336165968203997,weight,-22.258052807420352,test
+Maximale Belastbarkeit Korb/Tasche,other,False,max_user_weight,0.09795918367346938,max_user_weight,0.09637514999669326,max_user_weight,99.03704377002941,test
+Maße zusammengefaltet,other,False,max_user_weight,0.13333333333333333,weight,0.0,weight,0.0,test
+Empfohlene Körpergröße,other,False,weight,0.0967741935483871,weight,0.0,weight,0.0,test
+Griffhöhe,other,False,seat_height,0.09,weight,0.0,weight,0.0,test
+Sitzhöhe,seat_height,True,seat_height,0.15789473684210525,weight,0.0,weight,0.0,test
+Transportmaße (L x B x H),other,False,max_user_weight,0.09473684210526315,seat_height,0.13771165639695476,seat_height,416.66913273883233,test
+Produktgewicht,weight,True,weight,0.19285714285714287,weight,0.0,weight,0.0,test
+Out to Out Width In open Position,other,False,seat_width,0.3162337662337662,max_user_weight,0.27901622222032785,max_user_weight,506.77235722060254,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Total Width in Closing Position,other,False,seat_width,0.31910569105691056,max_user_weight,0.45423863695035127,weight,740.8190468032742,test
+Rear Wheel Size,other,False,weight,0.0,seat_width,0.29995310906540534,seat_width,532.0987100084678,test
+Front Wheel Size,other,False,weight,0.0,seat_width,0.3104252194851026,seat_width,536.744976865104,test
+Seat to Floor Height In,other,False,seat_width,0.32254901960784316,max_user_weight,0.3138000818332877,weight,669.5491591436927,test
+Seat Depth,other,False,seat_width,0.5233333333333333,seat_width,0.5070259559306863,seat_width,827.4628407006662,test
+Back height,other,False,weight,0.17647058823529413,max_user_weight,0.4738532067847689,weight,882.5471663633824,test
+Total Height,other,False,weight,0.1909090909090909,max_user_weight,0.4628149652376967,weight,895.7378819811834,test
+Max user Weight Capacity,max_user_weight,True,max_user_weight,0.8307692307692309,max_user_weight,0.7552162541403059,max_user_weight,1060.106753357833,test
+Net Weight,weight,True,weight,1.0,weight,0.6081580009796621,weight,1469.0212988738226,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Adjustable Seat Height,min_seat_height|max_seat_height,True,max_seat_height,0.6108108108108108,max_seat_height,0.6551871692591142,weight,1056.9015779648785,test
+Seat Depth,other,False,min_seat_height,0.368,max_seat_height,0.5467635029030823,weight,774.5022882626575,test
+Weight Without Riggings,weight,True,weight,0.6799999999999999,weight,0.6341592589698375,weight,846.5509067421422,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Seat Depth,other,False,seat_width,0.5233333333333333,seat_width,0.5070259559306863,seat_width,827.4628407006662,test
+Armrest Height,other,False,weight,0.19999999999999998,seat_width,0.5016769860962076,seat_width,907.3782253261511,test
+Seat Height,other,False,seat_width,0.4547619047619047,seat_width,0.5016769860962076,seat_width,907.3782253261511,test
+Back Height,other,False,weight,0.17647058823529413,weight,0.29048955722914827,weight,541.0019865109355,test
+Overall Height,other,False,weight,0.17500000000000002,max_user_weight,0.5442675641974419,weight,936.5270157666058,test
+Overall Open Width,other,False,seat_width,0.4214285714285714,max_user_weight,0.3096431524482652,weight,470.7831596203556,test
+Folded Width,other,False,seat_width,0.17424242424242425,seat_width,0.5314377217847883,weight,729.4949088293333,test
+Overall Length,other,False,weight,0.125,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Shipping Dimensions,other,False,weight,0.0,weight,0.6510552904127419,weight,1027.596467959507,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Product Weight,weight,True,weight,1.0,weight,0.679078489293406,weight,1257.2440389560243,test
+Weight Without Wheels,other,False,weight,0.39999999999999997,weight,0.5886241942989084,weight,979.4105096686546,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Seat Depth,other,False,seat_width,0.5233333333333333,seat_width,0.5070259559306863,seat_width,827.4628407006662,test
+Seat-to-Floor Height,other,False,seat_width,0.3461290322580645,max_user_weight,0.43154415497642695,weight,877.8693237789473,test
+Overall Width,other,False,seat_width,0.4920289855072464,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Overall Length,other,False,weight,0.125,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Overall Height,other,False,weight,0.17500000000000002,max_user_weight,0.5442675641974419,weight,936.5270157666058,test
+Folded Width,other,False,seat_width,0.17424242424242425,seat_width,0.5314377217847883,weight,729.4949088293333,test
+Front Wheel Size,other,False,weight,0.0,seat_width,0.3104252194851026,seat_width,536.744976865104,test
+Rear Wheel Size,other,False,weight,0.0,seat_width,0.29995310906540534,seat_width,532.0987100084678,test
+Back Height,other,False,weight,0.17647058823529413,weight,0.29048955722914827,weight,541.0019865109355,test
+Shipping Weight,other,False,weight,0.3714285714285714,weight,0.638082596208895,weight,1401.8914251953192,test
+Armrest Height,other,False,weight,0.19999999999999998,seat_width,0.5016769860962076,seat_width,907.3782253261512,test
+Out to Out Width In open Position,other,False,seat_width,0.3162337662337662,max_user_weight,0.27901622222032785,max_user_weight,506.77235722060254,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Total Width in Closing Position,other,False,seat_width,0.31910569105691056,max_user_weight,0.45423863695035127,weight,740.8190468032742,test
+Rear Wheel Size,other,False,weight,0.0,seat_width,0.29995310906540534,seat_width,532.0987100084678,test
+Front Wheel Size,other,False,weight,0.0,seat_width,0.3104252194851026,seat_width,536.744976865104,test
+Seat to Floor Height,other,False,seat_width,0.3461290322580645,max_user_weight,0.4646885281171852,weight,994.3732464160228,test
+Seat Depth,other,False,seat_width,0.5233333333333333,seat_width,0.5070259559306863,seat_width,827.4628407006662,test
+Back height,other,False,weight,0.17647058823529413,max_user_weight,0.4738532067847689,weight,882.5471663633824,test
+Total Height,other,False,weight,0.1909090909090909,max_user_weight,0.4628149652376967,weight,895.7378819811834,test
+Max user Weight Capacity,max_user_weight,True,max_user_weight,0.8307692307692309,max_user_weight,0.7552162541403059,max_user_weight,1060.106753357833,test
+Net Weight,weight,True,weight,1.0,weight,0.6081580009796621,weight,1469.0212988738226,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Seat Width,seat_width,True,seat_width,1.0,seat_width,0.4958385074836654,seat_width,839.4006055319503,test
+Seat Depth,other,False,seat_width,0.5233333333333333,seat_width,0.5070259559306863,seat_width,827.4628407006662,test
+Armrest,other,False,max_user_weight,0.10909090909090909,seat_width,0.4407914785594387,seat_width,1009.6365394132288,test
+Seat Height,other,False,seat_width,0.4547619047619047,seat_width,0.5016769860962076,seat_width,907.3782253261511,test
+Back Height,other,False,weight,0.17647058823529413,weight,0.29048955722914827,weight,541.0019865109355,test
+Overall Height,other,False,weight,0.17500000000000002,max_user_weight,0.5442675641974419,weight,936.5270157666058,test
+Overall Width,other,False,seat_width,0.4920289855072464,max_user_weight,0.49846553415934397,weight,746.3503807153547,test
+Folded Width,other,False,seat_width,0.17424242424242425,seat_width,0.5314377217847885,weight,729.4949088293333,test
+Weight Without Riggings,weight,True,weight,0.6799999999999999,weight,0.6341592589698375,weight,846.5509067421422,test
+Magnification,min_magnification|max_magnification,True,min_magnification,0.61,max_magnification,0.7830664520418716,max_magnification,1503.643121305154,test
+Screen size,screen_size,True,screen_size,1.0,screen_size,0.9035607819983766,screen_size,1909.878103085025,test
+Screen resolution,other,False,screen_size,0.4547619047619047,max_magnification,0.5310990445609943,screen_size,887.365259776644,test
+Device weight,weight,True,weight,0.6894736842105262,weight,0.8464981182070059,weight,1948.7764438739307,test
+Device dimensions,other,False,screen_size,0.1111111111111111,max_magnification,0.6384837367711068,weight,964.5039408161952,test
+Battery,other,False,battery_life,0.5710526315789474,battery_life,0.44883819049072193,battery_life,830.1877067400837,test
+Battery life,battery_life,True,battery_life,1.0,battery_life,0.9316386477395118,battery_life,1804.0769579648704,test
+Charge time,other,False,screen_size,0.1636363636363636,battery_life,0.5246850062101635,weight,915.3110218426148,test
+Max Weight Capacity,max_user_weight,True,max_user_weight,0.8313725490196078,max_user_weight,0.5668112584288294,weight,981.1013659487679,test
+Ground Clearance,other,False,range,0.12413793103448276,max_user_weight,0.556767350974156,range,1039.876367752692,test
+Turning Radius,other,False,range,0.16153846153846152,range,0.5812091213773934,range,933.1194311481443,test
+Seat Dimensions,other,False,weight,0.0,max_user_weight,0.4879716308589465,range,910.6785831055575,test
+Drive Range,range,True,range,0.6875,range,0.46118486741068154,range,1118.341455437264,test
+Max Speed,max_speed,True,max_speed,1.0,max_speed,0.37730189022330907,max_speed,668.2423004003958,test
+Length / Width,other,False,weight,0.1636363636363636,range,0.29340888518321295,range,928.1901950585177,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Driving Range,range,True,range,1.0,range,0.6684137983835053,range,1296.9581997670643,test
+Max Speed,max_speed,True,max_speed,1.0,max_speed,0.37730189022330907,max_speed,668.2423004003958,test
+Turning Radius,other,False,range,0.16153846153846152,range,0.5812091213773934,range,933.1194311481443,test
+Seat Rise Height,other,False,weight,0.0,max_user_weight,0.30502873967376876,range,583.4594457339069,test
+Length,length,True,length,1.0,length,0.6904632267665407,length,1214.516380234807,test
+Weight,weight,True,weight,1.0,weight,0.7207099350608126,weight,2023.3941815396438,test
+Diameter,other,False,segments,0.12,length,0.7010566619812355,length,1402.316586994707,test
+Maximum Speed,max_speed,True,max_speed,1.0,max_speed,0.6202829162122543,max_speed,961.436445287501,test
+Weight Capacity,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.7386525153074699,weight,1508.4939657408418,test
+Turning Radius,other,False,range,0.16153846153846152,range,0.5812091213773934,range,933.1194311481443,test
+Length,other,False,weight,0.15,max_user_weight,0.459810853130045,range,937.5830483456909,test
+Width,other,False,weight,0.1636363636363636,max_user_weight,0.459810853130045,range,937.5830483456909,test
+Ground Clearance Front,other,False,max_user_weight,0.11351351351351352,range,0.4441290233900778,range,878.1138309477067,test
+Ground Clearance Rear,other,False,range,0.10588235294117647,max_user_weight,0.4523226387937143,range,791.7447632906192,test
+Total Base Weight,weight,True,weight,0.2898550724637681,weight,0.4340804507247502,weight,922.2964708053855,test
+Battery,other,False,battery_capacity,1.0,battery_capacity,0.7014096394638089,battery_capacity,1288.2693871352033,test
+Battery Weight,other,False,battery_capacity,0.7,weight,0.6012532466040428,weight,1281.7197328918799,test
+Lift Seat Rise,other,False,weight,0.0,range,0.17980611444099928,range,387.3073050205294,test
+Battery Range,range,True,battery_capacity,0.71,battery_capacity,0.5298930551485558,range,1307.1339878715437,test
+Speed,max_speed,True,max_speed,0.5642857142857143,max_speed,0.5451509243009411,max_speed,1143.1406402370835,test
+Range,range,True,range,1.0,range,0.5470259298025305,range,1755.3546229411907,test
+Seat Lift,other,False,weight,0.0,max_user_weight,0.21877004075337164,range,495.1191412374017,test
+Turning Radius,other,False,range,0.16153846153846152,range,0.5812091213773934,range,933.1194311481443,test
+Max User Weight,max_user_weight,True,max_user_weight,1.0,max_user_weight,0.49409911303156645,max_user_weight,725.7080242839752,test
+Seat Width,other,False,weight,0.0,max_user_weight,0.3479650481417594,range,715.4123320785612,test
+Seat Depth,other,False,weight,0.0,max_user_weight,0.4359463634007486,range,874.3954717153913,test
+Floor to Seat Height,other,False,max_speed,0.07,max_user_weight,0.4646885282042005,weight,994.3732494431106,test
+Backrest Height,other,False,weight,0.192,max_user_weight,0.3935599380503476,weight,860.493941640001,test
+Battery Size,other,False,battery_capacity,0.7210526315789474,battery_capacity,0.4261958346640264,range,849.30255375509,test
+Max. Range,range,True,range,0.7142857142857143,range,0.4565424353188485,range,792.8889908641675,test
+Ground Clearance,other,False,range,0.12413793103448276,max_user_weight,0.556767350974156,range,1039.876367752692,test
+Max. Kerb Climb,other,False,max_speed,0.3804347826086957,range,0.3637671178577129,weight,445.73959529196605,test
+Total Length,other,False,range,0.10588235294117647,max_user_weight,0.4062609995495401,range,777.3060542002813,test
+Total Width,other,False,weight,0.14285714285714285,max_user_weight,0.4062609995495401,range,777.3060542002813,test
+Total Weight,weight,True,weight,0.7,weight,0.5687031370880218,weight,1257.5831769259964,test

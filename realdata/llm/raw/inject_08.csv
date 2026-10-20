@@ -1,0 +1,13 @@
+key,flag,reason
+1:42,false,no issues found
+1:43,true,price_min $859 exceeds price_max $603.04
+1:44,false,no issues found
+1:46,false,no issues found
+1:47,true,price_min $3759 exceeds price_max $3174.03
+1:48,false,no issues found
+1:49,false,no issues found
+1:50,false,no issues found
+1:51,false,no issues found
+1:52,false,no issues found
+1:53,false,no issues found
+1:54,false,no issues found

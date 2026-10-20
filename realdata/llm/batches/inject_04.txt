@@ -1,0 +1,216 @@
+===== LISTING 0:83 =====
+name: PVI Aluminum Multi-Fold Portable Wheelchair Ramp 5 Feet Standard 30"
+manufacturer: Prairie View Industries
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $375.00
+price_max: $534.00
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 5 Feet
+spec | Width | Standard 30"
+spec | Weight Capacity | 800 lbs.
+spec | 5' Standard Folded Size | 32 1/4" x 16" x 9"
+spec | 5' Standard Weight | 34 lbs.
+spec | Height Accommodation | 10" to 16" high
+
+===== LISTING 0:85 =====
+name: PVI Aluminum Multi-Fold Portable Wheelchair Ramp 8 Feet Standard 30"
+manufacturer: Prairie View Industries
+seller_type: distributor
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: environment
+declared_subcategory: portable_ramp
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Length | 8 Feet
+spec | Width | Standard 30"
+spec | Weight Capacity | 800 lbs.
+spec | 8' Standard Folded Size | 50 3/4" x 16" x 9 1/2"
+spec | 8' Standard Weight | 52 lbs.
+spec | Height Accommodation | 10" to 16" high
+
+===== LISTING 0:90 =====
+name: Phonak Audéo Lumity
+manufacturer: Phonak
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $8609
+price_max: $8609
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Product dimensions (L-R) | L x W x D: 27.7 x 12 x 8.1 mm (1.09 x 0.47 x 0.32")
+spec | Product weight (L-R) | 2.2 g (0.08 oz)
+spec | Wearing time per charge | 16-18 hours
+spec | Charging time | 3 hours
+spec | Bluetooth range | ~1 m
+spec | Listening programs | 4
+
+===== LISTING 0:92 =====
+name: Mobi Smart Pill/Medication Dispenser
+manufacturer: MOBI
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $149
+price_max: $159
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Compartments | 28 compartments, each holding up to 35 pills
+spec | Daily Dosage Rings | 9 available
+spec | Reminder Alarms | Up to 6 per day
+
+===== LISTING 0:93 =====
+name: LiveFine Automatic Pill Dispenser
+manufacturer: LiveFine
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $89.99
+price_max: $89.99
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Capacity | 28 days of up to 9 medications
+spec | Daily Alarms | Up to 9
+
+===== LISTING 0:96 =====
+name: Drive Medical Cruiser III Lightweight Manual Wheelchair
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $249.00
+price_max: $395.20
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Sizes | 16"-20"W x 16"D
+spec | Weight Capacity | 300 - 350 Lbs
+spec | Weight of Chair | 35 - 38 Lbs
+spec | Front Casters | 8" adjustable in 3 positions
+spec | Overall Width Open | 24.00", 26.00", 28.00"
+spec | User Weight | 300 Lbs
+spec | Seat Width | 16.00", 18.00", 20.00"
+
+===== LISTING 0:97 =====
+name: drive™ Cruiser III Lightweight Wheelchair, 20-Inch Seat Width #K320DFA-ELR
+manufacturer: Drive
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $249.15
+price_max: $249.15
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Width | 20 inches
+spec | Weight Capacity | 350 lbs
+spec | Folded Width | 12 inches
+spec | Overall Height | 35 inches
+spec | Front Casters | 8 inches
+
+===== LISTING 0:100 =====
+name: LiveFine Automatic Pill Dispenser with Clear Lid | Up to 9 Doses Per Day | AA Battery Power
+manufacturer: LiveFine
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: $99.99
+price_max: $99.99
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Dosage Templates | 9 interchangeable dosage rings
+spec | Doses Per Day | Up to 9 reminders per day
+spec | Capacity | 28 high-capacity slots for up to 4 straight weeks
+spec | Alert Duration | Beeps and lights for 30 minutes until emptied
+spec | Power | 4 AA batteries (included)
+
+===== LISTING 0:101 =====
+name: LiveFine - 28-Day Automatic Pill Dispenser with Upgraded LCD Display and Key Lock - Frosted Lid
+manufacturer: LiveFine
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $89.99
+price_max: $89.99
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Capacity | 28 days / 4 weeks
+spec | Dosage Rings | 9 interchangeable
+spec | Beeping Patterns | 3
+spec | Volume Controls | 3
+
+===== LISTING 0:102 =====
+name: LiveFine Automatic Pill Dispenser with Frosted Lid | Up to 6 Doses Per Day | AA Battery Power
+manufacturer: LiveFine
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: $89.99
+price_max: $89.99
+category: cognition
+declared_subcategory: medication_dispenser
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Compartments | 28
+spec | Dosage Options | 6 (1-6 times daily)
+spec | Capacity Duration | 28 days
+spec | Alarms | 6 programmable
+spec | Volume Levels | 3
+spec | Alarm Interval | Every 7 seconds
+spec | Alarm Duration | Up to 30 minutes
+spec | Battery Type | 4 AA alkaline batteries
+
+===== LISTING 0:103 =====
+name: Oticon Real miniRITE R 60
+manufacturer: Oticon
+seller_type: manufacturer
+country: Denmark
+currency: USD
+price_min: 
+price_max: 
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | OSPL90 Peak (2CC Coupler) | 106 dB SPL
+spec | OSPL90 Peak (Ear Simulator) | 116 dB SPL
+spec | Full-on Gain Peak | 46 dB
+spec | Expected Operating Time | 24 hours
+
+===== LISTING 0:104 =====
+name: Oticon Real miniRITE R 85
+manufacturer: Oticon
+seller_type: manufacturer
+country: Denmark
+currency: USD
+price_min: 
+price_max: 
+category: hearing
+declared_subcategory: hearing_aid
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | OSPL90 Peak (2CC Coupler) | 117 dB SPL
+spec | OSPL90 Peak (Ear Simulator) | 127 dB SPL
+spec | Full-on Gain Peak | 66 dB
+spec | Expected Operating Time | 24 hours
+

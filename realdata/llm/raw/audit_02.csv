@@ -1,0 +1,13 @@
+key,flag,reason
+38,false,"specs internally consistent"
+41,true,"manufacturer field is blank"
+42,false,"specs consistent, price optional"
+43,false,"specs and conversions consistent"
+44,false,"specs and conversions consistent"
+45,false,"specs plausible for device"
+46,false,"specs internally consistent"
+47,false,"specs and conversions consistent"
+48,false,"price range and specs fine"
+49,false,"specs match known device"
+50,false,"dimension conversions consistent"
+51,false,"price and specs consistent"

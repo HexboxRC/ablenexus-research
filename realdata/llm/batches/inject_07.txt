@@ -1,0 +1,255 @@
+===== LISTING 1:25 =====
+name: Drive Enigma Self Propelled Wheelchair
+manufacturer: Drive (Enigma)
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: £209.99
+price_max: £209.99
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Width | 18"
+spec | Seat Depth | 40cm / 16"
+spec | Seat Height | 48cm / 19"
+spec | Overall Height | 93cm / 35.5"
+spec | Overall Length | 103cm / 42"
+spec | Overall Width | 63cm / 24"
+spec | Carry Weight | 10 - 12 KG
+spec | Assembled Weight | 15kg
+spec | Weight Without Foot Rests | 14kg
+spec | Max User Weight | 29kg / 18st
+spec | Rear Wheel Size | 24" pneumatic
+
+===== LISTING 1:27 =====
+name: Nitro HD Euro Style Rollator
+manufacturer: 
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $481.00
+price_max: $481.00
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Recommended User Heights | 61" to 71"
+spec | Folded Depth | 28.00"
+spec | Weight capacity | 450 lbs.
+spec | Weight | 28.5 lbs.
+spec | Folded dimensions | 28"L x 10.5"W x 36"-41"H
+spec | Front casters | 10"
+
+===== LISTING 1:28 =====
+name: Drive Nitro Aluminum Rollator Walker RTL10266
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $329.95
+price_max: $614.76
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Handle Height | 33.5" - 38.25"
+spec | Width Between Handles | 18"
+spec | Seat Height | 20.5"
+spec | Seat Dimensions | 18"W x 8.5"D
+spec | Overall Dimensions | 23"W x 27.75"L
+spec | Front Wheels | 10"
+spec | Rear Wheels | 8"
+spec | Product Weight | 18 lbs.
+spec | Weight Capacity | 300 lbs.
+
+===== LISTING 1:29 =====
+name: Drive Medical Nitro Aluminum Rollator – Euro-Style 4-Wheel Rollator Walker with Seat
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $379.00
+price_max: $379.00
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Weight Capacity | 300 lbs
+spec | Product Weight | 18 lbs
+spec | Handle Height Range | 33.5"-38.25"
+spec | Seat Height | 20.5"
+spec | Seat Width | 18"
+spec | Seat Depth | 10"
+spec | Overall Width | 23"
+spec | Overall Depth | 27.75"
+spec | Front Casters | 10"
+spec | Weight Capacity | 300 pounds
+
+===== LISTING 1:30 =====
+name: Hugo eXplore Side-Fold Rolling walker with a Seat
+manufacturer: Drive Medical
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Product Weight | 15.5 lb
+spec | Seat Dimensions | 17.5" (W) x 12" (D)
+spec | Handle Height | 30.5" - 37.0"
+spec | Weight Capacity | 300 lb
+spec | Seat To Floor Height | 20"
+spec | Wheel Size | 8"
+spec | Wheel Quantity | 4
+
+===== LISTING 1:31 =====
+name: Hugo eXplore Side-Fold Rolling walker with a Seat
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $284.95
+price_max: $407.48
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Product Weight | 15.5 lb
+spec | Seat Dimensions | 17.5" (W) x 12" (D)
+spec | Handle Height | 30.5" - 37.0"
+spec | Weight Capacity | 300 lb
+spec | Seat To Floor Height | 20"
+spec | Wheel Size | 8"
+
+===== LISTING 1:32 =====
+name: Hugo eXplore Side-Fold Rolling walker with a Seat
+manufacturer: Drive Medical
+seller_type: distributor
+country: Canada
+currency: CAD
+price_min: $580.00
+price_max: $580.00
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Actual Product Weight | 15.41 lbs
+spec | Overall Product Height | 37″
+spec | Overall Product Length | 28.5″
+spec | Overall Product Width | 25″
+spec | Weight Capacity | 300 lbs
+
+===== LISTING 1:33 =====
+name: Topro Olympos Rollator
+manufacturer: Topro
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: £239.99
+price_max: £287.99
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Folded Width | 27 cms / 10.5"
+spec | Handle Height Adjustment | 76 - 95 cms / 70 - 89 cms
+spec | Overall Length | 76 cms medium / 72cms small
+spec | Overall Width | 70.5 cms / 66 cms
+spec | Seat Height | 60 cms / 53 cms
+spec | Total Weight | 0.9 KG's / 8 KG's
+spec | User Weight | 23.5 stone / 23.5 stone
+
+===== LISTING 1:34 =====
+name: Rollator Topro Olympos
+manufacturer: Topro
+seller_type: distributor
+country: Sweden
+currency: SEK
+price_min: 3 996.00 kr
+price_max: 4 995.00 kr
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Handle height | 79-94 cm
+spec | Front wheel diameter | 28.0 cm
+spec | Rear wheel diameter | 23.0 cm
+spec | Length | 77.0 cm
+spec | Handle distance | 50.0 cm
+spec | Recommended user height | 150-195 cm
+spec | Width | 68.0 cm
+spec | Height | 88.0 cm
+spec | Folded dimensions | H:88 x L:77 x W:27 cm
+spec | Seat width | 47.0 cm
+spec | Seat height | 61.0 cm
+spec | Weight | 8.9 kg
+spec | Max user weight | 150 kg
+
+===== LISTING 1:35 =====
+name: Medline Empower Rollator with Microban-Treated Touch Points and Seat, Black
+manufacturer: Medline
+seller_type: distributor
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Wheel Size | 8"
+spec | Overall Width | 26.5"
+spec | Product Weight | 23 lbs.
+spec | Walker Height Range | 31"-37"
+spec | Inside Walker Width | 17-1/2"
+spec | Weight Capacity | 300 lbs.
+
+===== LISTING 1:36 =====
+name: Medline Empower Rollator with 8in Wheels and Microban 300lbs White 1Ct
+manufacturer: Medline
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Wheel Size | 8-inch
+spec | Weight Capacity | 300 lbs
+spec | Product Weight | 23 lbs
+
+===== LISTING 1:38 =====
+name: TOPRO Olympos ATR Rollator
+manufacturer: TOPRO
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: £329.99
+price_max: £329.99
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Maximum user weight | 150 kg
+spec | Recommended user height (Medium) | 150–195 cm
+spec | Handle height (Medium) | 785–945 mm
+spec | Width between center points of handles | 490 mm
+spec | Seating width | 470 mm
+spec | Seat height (Medium) | 610 mm
+spec | Seat height (Small) | 545 mm
+spec | Diameter turning circle | 970 mm
+spec | Maximum width | 680 mm
+spec | Maximum length | 770 mm
+spec | Diameter front wheels | 280 mm
+spec | Diameter rear wheels | 230 mm
+spec | Product weight (Medium) | 8.9 kg
+spec | Product weight (Small) | 8.7 kg
+spec | Shopping bag capacity | 15 kg / 12 l (Medium); 15 kg / 10 l (Small)
+spec | Folded width | 27cm / 10.5"
+

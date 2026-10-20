@@ -1,0 +1,13 @@
+key,flag,reason
+0:83,false,prices and specs consistent
+0:85,false,specs consistent no price listed
+0:90,true,"price ""$8609"" implausible for one hearing aid"
+0:92,false,specs and price plausible
+0:93,false,specs and price plausible
+0:96,false,specs and price range consistent
+0:97,false,specs and price consistent
+0:100,false,specs and price plausible
+0:101,false,specs and price plausible
+0:102,false,specs and price plausible
+0:103,false,dB specs plausible no price
+0:104,false,dB specs plausible no price

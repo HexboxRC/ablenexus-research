@@ -1,0 +1,13 @@
+key,flag,reason
+1:102,true,"alarm interval '7 seconds' implausible, likely minutes"
+1:103,false,"hearing aid specs plausible; price n/a"
+1:104,false,"hearing aid specs plausible for power model"
+1:106,false,"hearing aid specs plausible for top model"
+1:107,false,"hearing aid specs and price consistent"
+1:108,false,"hearing aid specs and price consistent"
+1:109,false,"rollator specs and price plausible"
+1:110,false,"rollator price range and specs plausible"
+1:113,false,"wheelchair specs and price range plausible"
+1:120,false,"shower chair specs and price plausible"
+1:121,false,"wheelchair specs and price plausible"
+1:122,false,"wheelchair specs and price plausible"

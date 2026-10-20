@@ -1,0 +1,13 @@
+key,flag,reason
+0,false,"specs and price consistent"
+1,false,"specs consistent, price not collected"
+2,false,"specs and price consistent"
+5,true,"overall length 28in shorter than width"
+6,true,"overall length 28in shorter than width"
+12,false,"unit conversions and specs consistent"
+13,false,"specs and price consistent"
+14,false,"weight components sum correctly"
+20,false,"specs and price consistent"
+22,false,"specs and price consistent"
+23,false,"specs and price consistent"
+25,false,"weights ordered consistently"

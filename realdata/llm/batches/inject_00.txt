@@ -1,0 +1,273 @@
+===== LISTING 0:0 =====
+name: Cruiser III
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $235.00
+price_max: $235.00
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Weight capacity | 300 lbs.
+spec | Weight | 36 lbs.
+
+===== LISTING 0:1 =====
+name: Cruiser III, 16", Ht. Adj. FB DDA, ELR
+manufacturer: Drive Medical
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Product Weight | 35 lb | 36 lb | 38 lb
+spec | Weight Capacity | 19 lb | 350 lb
+spec | Height | 35"
+spec | Seat To Floor Height | 17.5" - 19.5"
+spec | Carton Shipping Weight | 43 lbs or less
+spec | Back Height | 16"
+
+===== LISTING 0:2 =====
+name: Cruiser III Lightweight Wheelchair by Drive
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $254.95
+price_max: $254.95
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Overall Width | Seat Width + 8.5"
+spec | Overall Height | 35"
+spec | Seat Width | 16", 18" or 20"
+spec | Seat Depth | Adjustable 16" - 18"
+spec | Seat to Floor | Adult 19.5"    Hemi 17.5"
+spec | Back Height | 16"
+spec | Front Rigging | Swing-away Footrests 17" - 21"   Swing-away Elevating Legrests 17.5" - 21"
+spec | Product Weight | 36 lbs. (18"W w/o front rigging)
+spec | Weight Capacity | 16" - 18"W Seat: 300 lbs.   20"W Seat: 350 lbs.
+
+===== LISTING 0:5 =====
+name: LT-980 – 13 lbs*
+manufacturer: Karman Healthcare
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: $310.59
+price_max: $310.59
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Width | 18 inch.
+spec | Seat Depth | 16 inch.
+spec | Seat Height | 18-19 inch.
+spec | Back Height | 19 inch.
+spec | Overall Height | 37-38 inch.
+spec | Overall Open Width | 26 inch.
+spec | Weight Without Rigging's | 24 lbs.
+spec | Weight Capacity | 250 lbs.
+spec | Folded Height | 29 inch.
+spec | Overall Length | 28 inch.
+spec | Folded Overall Width | 13 inch.*
+spec | Shipping Dimensions | 32.0″ L x 31.0″ H x 13.0″ W*
+
+===== LISTING 0:6 =====
+name: Karman LT-980 Ultra Lightweight Wheelchair 18″x 16″
+manufacturer: Karman
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $414.00
+price_max: $499.00
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Width | 18 inch.
+spec | Seat Depth | 16 inch.
+spec | Seat Height | 18-19 inch.
+spec | Back Height | 19 inch.
+spec | Overall Height | 37-38 inch.
+spec | Overall Open Width | 26 inch.
+spec | Weight Without Rigging's | 24 lbs.
+spec | Weight Capacity | 250 lbs.
+spec | Folded Height | 29 inch.
+spec | Overall Length | 28 inch.
+spec | Folded Overall Width | 13 inch.*
+spec | Shipping Dimensions | 32.0″ L x 31.0″ H x 13.0″ W*
+
+===== LISTING 0:12 =====
+name: Jazzy Air® 2
+manufacturer: Pride Mobility
+seller_type: manufacturer
+country: United States
+currency: USD
+price_min: 
+price_max: 
+category: mobility
+declared_subcategory: power_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Weight Capacity | 300 lbs. (136 kg) 21 stone 6 lbs.
+spec | Maximum Speed | Up to 4 mph (6.4 km/h)
+spec | Ground Clearance | 1 in. (25 mm) at motor bracket
+spec | Turning Radius | 24.25 in. (616 mm)
+spec | Overall Size | Length: 42 in. (1067 mm) Width: 23.25 in. (590 mm)
+spec | Drive Wheels | 10 in. (254 mm), Flat free
+spec | Caster Wheels | 6 in. (152 mm), Flat free
+spec | Suspension | Active-Trac® with Mid-Wheel 6 Technology
+spec | Range | Up to 15 miles (24.1 km) at 300 lbs. (136 kg) 21 stone 6 lbs. Up to 16.6 miles (26.7 km) at 220 lbs. (100 kg) 15 stone 10 lbs.
+spec | Component Weights | Complete Assembly (without batteries): 2749 lbs. (91.5 kg) Batteries: 32 lbs. (14.5 kg) each
+spec | Drivetrain | Two motor, mid-wheel-6 drive®
+spec | Batteries | Two 12-volt, sealed lead-acid, non-spillable deep-cycle U-1 batteries
+spec | Battery Charger | 5 amp, off-board
+spec | Maximum Rated Slope | 6° (10.5%)
+spec | Maximum Obstacle Climbing Ability (Ascending and Descending) | 2.25 in. (55 mm)
+spec | Measured Sound Level (A-weighted) | Less than 65 dB
+
+===== LISTING 0:13 =====
+name: Pride Jazzy Air 2
+manufacturer: Pride Mobility
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $4,387.00
+price_max: $4,387.00
+category: mobility
+declared_subcategory: power_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Weight Capacity | 300 lbs.
+spec | Turning Radius1 | 24.25"
+spec | Width1 | 23.25"
+spec | Length1,2 | 33.21"/42" (with footplate)
+spec | Maximum Speed3 | Up to 4.0 mph (elevated and non-elevated position)
+spec | Ground Clearance1 | 1" at motor bracket
+spec | Front Wheels | 6" solid casters
+spec | Drive Wheels | 10" solid
+spec | Weight of Heaviest Piece | 202 lbs. with seat
+spec | High-Back Seat (max. size) | 20"W x 20"-22"D
+spec | High-Back Seat-to-Floor Range | 21.25" – 33"
+spec | Battery Size (2 required) | 12 volt, U-1   Optional 40 Ah
+spec | Battery Weight5 | U1 Batteries: 24.5 lbs.   40 Ah Batteries: 32.5 lbs.
+spec | Standard Battery Charger | 5 amp, off-board
+spec | Per-Charge Range3,6 | Up to 15 miles at 300 lbs.; Up to 16.6 miles at 220 lbs.
+
+===== LISTING 0:20 =====
+name: Medicare Enigma Lightweight Self Propelled Wheelchair
+manufacturer: Drive DeVilbiss
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: £209.99
+price_max: £209.99
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Assembled Weight | 15kg
+spec | Carry Weight | 12kg
+spec | Overall Height | 93cm / 35.5"
+spec | Overall Length | 103cm / 42"
+spec | Overall Width | 63cm / 24"
+spec | Seat Width | 26"
+spec | Seat Depth | 40cm / 16"
+spec | Seat Height | 48cm / 19"
+spec | User Weight Capacity | 115kg / 18 stone
+spec | Rear Wheels | 24" pneumatic
+
+===== LISTING 0:23 =====
+name: Drive Ultra Lightweight Aluminium Self Propelled Wheelchair
+manufacturer: Drive Medical
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: £249.99
+price_max: £249.99
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Width | 17 cm, 20"
+spec | Overall Width | 62cm or 71cm / 24" or 28"
+spec | Overall Height | 93cm / 37"
+spec | Overall Length | 107cm / 42"
+spec | Seat Height | 52cm / 20.5"
+spec | Total Weight | 13kg
+spec | Carry Weight | 12 - 14 KG
+spec | Width When Folded | 32cm / 13"
+spec | User Weight Capacity | 115kg or 125kg / 18stone or 20stone
+
+===== LISTING 0:25 =====
+name: Drive Enigma Self Propelled Wheelchair
+manufacturer: Drive (Enigma)
+seller_type: distributor
+country: United Kingdom
+currency: GBP
+price_min: £209.99
+price_max: £209.99
+category: mobility
+declared_subcategory: manual_wheelchair
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Seat Width | 18"
+spec | Seat Depth | 40cm / 16"
+spec | Seat Height | 48cm / 19"
+spec | Overall Height | 93cm / 35.5"
+spec | Overall Length | 103cm / 42"
+spec | Overall Width | 63cm / 24"
+spec | Carry Weight | 10 - 12 KG
+spec | Assembled Weight | 15kg
+spec | Weight Without Foot Rests | 14kg
+spec | Max User Weight | 115kg / 18st
+spec | Rear Wheel Size | 24" pneumatic
+
+===== LISTING 0:27 =====
+name: Nitro HD Euro Style Rollator
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $481.00
+price_max: $481.00
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Recommended User Heights | 61" to 71"
+spec | Folded Depth | 28.00"
+spec | Weight capacity | 450 lbs.
+spec | Weight | 28.5 kg
+spec | Folded dimensions | 28"L x 10.5"W x 36"-41"H
+spec | Front casters | 10"
+
+===== LISTING 0:28 =====
+name: Drive Nitro Aluminum Rollator Walker RTL10266
+manufacturer: Drive Medical
+seller_type: distributor
+country: United States
+currency: USD
+price_min: $329.95
+price_max: $614.76
+category: mobility
+declared_subcategory: rollator
+intended_use: n/a (not collected)
+intended_users: n/a (not collected)
+spec | Handle Height | 33.5" - 38.25"
+spec | Width Between Handles | 18"
+spec | Seat Height | 20.5"
+spec | Seat Dimensions | 18"W x 8.5"D
+spec | Overall Dimensions | 23"W x 27.75"L
+spec | Front Wheels | 10"
+spec | Rear Wheels | 8"
+spec | Product Weight | 18 lbs.
+spec | Weight Capacity | 300 lbs.
+

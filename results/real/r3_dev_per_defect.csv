@@ -1,0 +1,51 @@
+method,defect,recall,n
+AbleNexus-V,decimal_shift,0.8736842105263158,95
+AbleNexus-V,unit_mislabel,0.7,70
+AbleNexus-V,cross_listing_conflict,0.7111111111111111,45
+AbleNexus-V,implausible_value,0.8189655172413793,116
+AbleNexus-V,price_misrepresentation,0.7352941176470589,68
+AbleNexus-V,category_mismatch,0.8073394495412844,109
+AbleNexus-V w/o S6,decimal_shift,0.8,95
+AbleNexus-V w/o S6,unit_mislabel,0.3,70
+AbleNexus-V w/o S6,cross_listing_conflict,0.022222222222222223,45
+AbleNexus-V w/o S6,implausible_value,0.8103448275862069,116
+AbleNexus-V w/o S6,price_misrepresentation,0.23529411764705882,68
+AbleNexus-V w/o S6,category_mismatch,0.8073394495412844,109
+B0 Placeholder (current),decimal_shift,0.0,95
+B0 Placeholder (current),unit_mislabel,0.0,70
+B0 Placeholder (current),cross_listing_conflict,0.0,45
+B0 Placeholder (current),implausible_value,0.0,116
+B0 Placeholder (current),price_misrepresentation,0.0,68
+B0 Placeholder (current),category_mismatch,0.0,109
+B1 Static validation,decimal_shift,0.5578947368421052,95
+B1 Static validation,unit_mislabel,0.2714285714285714,70
+B1 Static validation,cross_listing_conflict,0.0,45
+B1 Static validation,implausible_value,0.5775862068965517,116
+B1 Static validation,price_misrepresentation,0.23529411764705882,68
+B1 Static validation,category_mismatch,0.3119266055045872,109
+B2 Isolation Forest,decimal_shift,0.8,95
+B2 Isolation Forest,unit_mislabel,0.3,70
+B2 Isolation Forest,cross_listing_conflict,0.022222222222222223,45
+B2 Isolation Forest,implausible_value,0.8103448275862069,116
+B2 Isolation Forest,price_misrepresentation,0.23529411764705882,68
+B2 Isolation Forest,category_mismatch,0.5137614678899083,109
+AbleNexus-V,exaggerated_claim,0.5161290322580645,93
+AbleNexus-V,missing_required,1.0,107
+AbleNexus-V w/o S6,exaggerated_claim,0.0,93
+AbleNexus-V w/o S6,missing_required,1.0,107
+B0 Placeholder (current),exaggerated_claim,0.0,93
+B0 Placeholder (current),missing_required,1.0,107
+B1 Static validation,exaggerated_claim,0.0,93
+B1 Static validation,missing_required,1.0,107
+B2 Isolation Forest,exaggerated_claim,0.0,93
+B2 Isolation Forest,missing_required,1.0,107
+AbleNexus-V,price_inversion,0.9629629629629629,54
+AbleNexus-V,internal_inconsistency,0.9302325581395349,43
+AbleNexus-V w/o S6,price_inversion,0.9629629629629629,54
+AbleNexus-V w/o S6,internal_inconsistency,0.8604651162790697,43
+B0 Placeholder (current),price_inversion,0.0,54
+B0 Placeholder (current),internal_inconsistency,0.0,43
+B1 Static validation,price_inversion,0.9629629629629629,54
+B1 Static validation,internal_inconsistency,0.16279069767441862,43
+B2 Isolation Forest,price_inversion,0.9629629629629629,54
+B2 Isolation Forest,internal_inconsistency,0.6976744186046512,43

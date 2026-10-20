@@ -1,0 +1,990 @@
+listing_id,raw_key,raw_value,raw_unit,declared_subcategory,gold_attr,gold_values
+0,Weight capacity,300 lbs.,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+0,Weight,36 lbs.,,manual_wheelchair,weight,"{""weight"": [16.329325320000002]}"
+1,Product Weight,35 lb | 36 lb | 38 lb,,manual_wheelchair,weight,"{""weight"": [15.875732950000002, 16.329325320000002, 17.23651006]}"
+1,Weight Capacity,300 lb | 350 lb,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711, 158.7573295]}"
+1,Height,"35""",,manual_wheelchair,other,{}
+1,Seat To Floor Height,"17.5"" - 19.5""",,manual_wheelchair,other,{}
+1,Carton Shipping Weight,43 lbs or less,,manual_wheelchair,other,{}
+1,Back Height,"16""",,manual_wheelchair,other,{}
+2,Overall Width,"Seat Width + 8.5""",,manual_wheelchair,other,{}
+2,Overall Height,"35""",,manual_wheelchair,other,{}
+2,Seat Width,"16"", 18"" or 20""",,manual_wheelchair,seat_width,"{""seat_width"": [40.64, 45.72, 50.8]}"
+2,Seat Depth,"Adjustable 16"" - 18""",,manual_wheelchair,other,{}
+2,Seat to Floor,"Adult 19.5""    Hemi 17.5""",,manual_wheelchair,other,{}
+2,Back Height,"16""",,manual_wheelchair,other,{}
+2,Front Rigging,"Swing-away Footrests 17"" - 21""   Swing-away Elevating Legrests 17.5"" - 21""",,manual_wheelchair,other,{}
+2,Product Weight,"36 lbs. (18""W w/o front rigging)",,manual_wheelchair,weight,"{""weight"": [16.329325320000002]}"
+2,Weight Capacity,"16"" - 18""W Seat: 300 lbs.   20""W Seat: 350 lbs.",,manual_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711, 158.7573295]}"
+3,Weight capacity,250 lbs.,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [113.3980925]}"
+3,Weight,36 lbs.,,manual_wheelchair,weight,"{""weight"": [16.329325320000002]}"
+4,Weight Capacity,250 lbs.,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [113.3980925]}"
+4,Product Weight,36 lbs.,,manual_wheelchair,weight,"{""weight"": [16.329325320000002]}"
+4,Seat Width,"16"" - 20""",,manual_wheelchair,seat_width,"{""seat_width"": [40.64, 50.8]}"
+4,Seat Depth,"16""",,manual_wheelchair,other,{}
+4,Seat-to-Floor Height,"17.5"", 19.5""",,manual_wheelchair,other,{}
+4,Overall Width,"24.5"" - 28.5""",,manual_wheelchair,other,{}
+4,Overall Length,"32""",,manual_wheelchair,other,{}
+4,Overall Height,"35.88""",,manual_wheelchair,other,{}
+4,Folded Width,"11.5"" - 13""",,manual_wheelchair,other,{}
+4,Front Wheel Size,"8""",,manual_wheelchair,other,{}
+4,Rear Wheel Size,"24""",,manual_wheelchair,other,{}
+4,Back Height,"16""",,manual_wheelchair,other,{}
+4,Shipping Weight,37 lbs.,,manual_wheelchair,other,{}
+4,Box Length,"32.13""",,manual_wheelchair,other,{}
+4,Box Width,12.63,,manual_wheelchair,other,{}
+4,Box Height,"37""",,manual_wheelchair,other,{}
+5,Seat Width,18 inch.,,manual_wheelchair,seat_width,"{""seat_width"": [45.72]}"
+5,Seat Depth,16 inch.,,manual_wheelchair,other,{}
+5,Seat Height,18-19 inch.,,manual_wheelchair,other,{}
+5,Back Height,19 inch.,,manual_wheelchair,other,{}
+5,Overall Height,37-38 inch.,,manual_wheelchair,other,{}
+5,Overall Open Width,26 inch.,,manual_wheelchair,other,{}
+5,Weight Without Rigging's,24 lbs.,,manual_wheelchair,weight,"{""weight"": [10.886216880000001]}"
+5,Weight Capacity,250 lbs.,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [113.3980925]}"
+5,Folded Height,29 inch.,,manual_wheelchair,other,{}
+5,Overall Length,28 inch.,,manual_wheelchair,other,{}
+5,Folded Overall Width,13 inch.*,,manual_wheelchair,other,{}
+5,Shipping Dimensions,32.0″ L x 31.0″ H x 13.0″ W*,,manual_wheelchair,other,{}
+6,Seat Width,18 inch.,,manual_wheelchair,seat_width,"{""seat_width"": [45.72]}"
+6,Seat Depth,16 inch.,,manual_wheelchair,other,{}
+6,Seat Height,18-19 inch.,,manual_wheelchair,other,{}
+6,Back Height,19 inch.,,manual_wheelchair,other,{}
+6,Overall Height,37-38 inch.,,manual_wheelchair,other,{}
+6,Overall Open Width,26 inch.,,manual_wheelchair,other,{}
+6,Weight Without Rigging's,24 lbs.,,manual_wheelchair,weight,"{""weight"": [10.886216880000001]}"
+6,Weight Capacity,250 lbs.,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [113.3980925]}"
+6,Folded Height,29 inch.,,manual_wheelchair,other,{}
+6,Overall Length,28 inch.,,manual_wheelchair,other,{}
+6,Folded Overall Width,13 inch.*,,manual_wheelchair,other,{}
+6,Shipping Dimensions,32.0″ L x 31.0″ H x 13.0″ W*,,manual_wheelchair,other,{}
+7,Weight Capacity,300 lbs. (136 kg) 21 stone 6 lbs.,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711, 136.0, 136.07771100000002]}"
+7,Maximum Speed,Up to 4.3 mph (6.9 km/h),,power_wheelchair,max_speed,"{""max_speed"": [6.9201792, 6.9]}"
+7,Ground Clearance,1.75 in. (45 mm) at motor bracket,,power_wheelchair,other,{}
+7,Turning Radius,23.75 in. (604 mm),,power_wheelchair,other,{}
+7,Overall Size - Length,43.25 in. (1099 mm),,power_wheelchair,other,{}
+7,Overall Size - Width,23.25 in. (591 mm),,power_wheelchair,other,{}
+7,Drive Wheels,"10 in. (254 mm), Flat free",,power_wheelchair,other,{}
+7,Caster Wheels,"6 in. (152 mm), Flat free",,power_wheelchair,other,{}
+7,Suspension,Active-Trac® with Mid-Wheel 6 Technology,,power_wheelchair,other,{}
+7,Range,Up to 19.2 miles (31 km),,power_wheelchair,range,"{""range"": [30.8994048, 31.0]}"
+7,Complete Assembly (without batteries),169.5 lbs. (76.75 kg),,power_wheelchair,weight,"{""weight"": [76.88390671500001, 76.75]}"
+7,Batteries,25.5 lbs. (11.5 kg) each,,power_wheelchair,other,{}
+7,Drivetrain,"Two motor, mid-wheel-6 drive®",,power_wheelchair,other,{}
+7,Batteries,"Two 12-volt, sealed lead-acid, non-spillable deep-cycle U-1 batteries",,power_wheelchair,other,{}
+7,Battery Charger,"3.5 amp, off-board",,power_wheelchair,other,{}
+7,Freewheel Operational Force,Less than 60 N,,power_wheelchair,other,{}
+7,Drive Control Operational Force,Less than 5 N,,power_wheelchair,other,{}
+7,Maximum Rated Slope,6° (10.5%),,power_wheelchair,other,{}
+7,Maximum Obstacle Climbing Ability,2 in. (50 mm),,power_wheelchair,other,{}
+7,Measured Sound Level (A-weighted),Less than 65 dB,,power_wheelchair,other,{}
+8,Weight capacity,300 lbs.,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+8,Maximum speed,Up to 4.25 mph,,power_wheelchair,max_speed,"{""max_speed"": [6.8397120000000005]}"
+8,Ground clearance,"2""",,power_wheelchair,other,{}
+8,Turning radius,"20.5""",,power_wheelchair,other,{}
+8,Overall length,"36.5"" (without front riggings)",,power_wheelchair,other,{}
+8,Overall width,"23.5""",,power_wheelchair,other,{}
+8,Product Weight,191.5 lb,,power_wheelchair,weight,"{""weight"": [86.86293885500001]}"
+8,Heaviest Piece,100 lb,,power_wheelchair,other,{}
+8,Maximum Battery Range,15 mi,,power_wheelchair,range,"{""range"": [24.14016]}"
+8,Drive Train,"2 motor, mid-wheel drive",,power_wheelchair,other,{}
+9,Seat Width,45,,power_wheelchair,other,{}
+9,Seat Depth,45,,power_wheelchair,other,{}
+9,Floor to Seat Height,50 approx,,power_wheelchair,other,{}
+9,Backrest Height,40 approx,,power_wheelchair,other,{}
+9,Armrest Height,20 approx,,power_wheelchair,other,{}
+9,Speed,6.4 km/h (4 mph),,power_wheelchair,max_speed,"{""max_speed"": [6.4, 6.437376]}"
+9,Battery Size,30Ah,,power_wheelchair,other,{}
+9,Max. Range,24 km,,power_wheelchair,range,"{""range"": [24.0]}"
+9,Turning Radius,56,,power_wheelchair,other,{}
+9,Max. Safe Slope,6°,,power_wheelchair,other,{}
+9,Max. Kurb Climb,5,,power_wheelchair,other,{}
+9,Electronics,PG GC 2,,power_wheelchair,other,{}
+9,Maximum User Weight,136 kg,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.0]}"
+9,Total Length,105,,power_wheelchair,other,{}
+9,Total Width,60,,power_wheelchair,other,{}
+9,Total Weight,72 kg,,power_wheelchair,weight,"{""weight"": [72.0]}"
+10,Top Speed,4.30 Mph,,power_wheelchair,max_speed,"{""max_speed"": [6.9201792]}"
+10,Turning Radius,"23.50""",,power_wheelchair,other,{}
+10,Ground Clearance,"1.75""",,power_wheelchair,other,{}
+10,User Weight,300 Lbs.,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+10,Seat Width,"16"", 18"", 20""",,power_wheelchair,other,{}
+10,Seat-to-Floor Height,"21.25"" - 23.25""",,power_wheelchair,other,{}
+10,Maximum Range Per Charge,19.00 Miles,,power_wheelchair,range,"{""range"": [30.577536000000002]}"
+11,Weight Capacity,136 kg (300 lbs.),,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.0, 136.077711]}"
+11,Maximum Speed,Up to 6.8 km/h (4.2 mph),,power_wheelchair,max_speed,"{""max_speed"": [6.8, 6.759244800000001]}"
+11,Ground Clearance,"4.45 cm (1.75"") at motors and at center frame",,power_wheelchair,other,{}
+11,Turning Radius,"54.6 cm (21.5"")",,power_wheelchair,other,{}
+11,Overall Length,"90.2 cm (35.5"")",,power_wheelchair,other,{}
+11,Overall Width,"59.7 cm (23.5"")",,power_wheelchair,other,{}
+11,Drive Wheels,"25.4 cm (10"")",,power_wheelchair,other,{}
+11,Front Wheels,"15.24 cm (6"") solid casters",,power_wheelchair,other,{}
+11,Rear Wheels,"15.24 cm (6"") solid casters",,power_wheelchair,other,{}
+11,Standard Electronics,"40 amp, PG GC 3 controller",,power_wheelchair,other,{}
+11,Battery Charger,"Off-board, 3 amp",,power_wheelchair,other,{}
+11,Per-Charge Range,Up to 20.8 km (12.92 miles),,power_wheelchair,range,"{""range"": [20.8, 20.79272448]}"
+11,Battery Requirements,"(2) 12 volt, deep cycle, U-1",,power_wheelchair,other,{}
+11,Battery Weight,11 kg (24.5 lbs.) each,,power_wheelchair,other,{}
+11,Base Weight,45.4 kg (100 lbs.),,power_wheelchair,other,{}
+11,Standard Seat Weight,"19.5 kg (43 lbs.) (comfort, high-back)",,power_wheelchair,other,{}
+11,Standard Seat,"46 x 46-20 cm (18"" x 18-20"")",,power_wheelchair,other,{}
+11,Max. Seat Dimensions,"51 x 51 cm (20"" x 20"")",,power_wheelchair,other,{}
+12,Weight Capacity,300 lbs. (136 kg) 21 stone 6 lbs.,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711, 136.0, 136.07771100000002]}"
+12,Maximum Speed,Up to 4 mph (6.4 km/h),,power_wheelchair,max_speed,"{""max_speed"": [6.437376, 6.4]}"
+12,Ground Clearance,1 in. (25 mm) at motor bracket,,power_wheelchair,other,{}
+12,Turning Radius,24.25 in. (616 mm),,power_wheelchair,other,{}
+12,Overall Size,Length: 42 in. (1067 mm) Width: 23.25 in. (590 mm),,power_wheelchair,other,{}
+12,Drive Wheels,"10 in. (254 mm), Flat free",,power_wheelchair,other,{}
+12,Caster Wheels,"6 in. (152 mm), Flat free",,power_wheelchair,other,{}
+12,Suspension,Active-Trac® with Mid-Wheel 6 Technology,,power_wheelchair,other,{}
+12,Range,Up to 15 miles (24.1 km) at 300 lbs. (136 kg) 21 stone 6 lbs. Up to 16.6 miles (26.7 km) at 220 lbs. (100 kg) 15 stone 10 lbs.,,power_wheelchair,range,"{""range"": [24.14016, 24.1, 26.715110400000004, 26.7]}"
+12,Component Weights,Complete Assembly (without batteries): 202 lbs. (91.5 kg) Batteries: 32 lbs. (14.5 kg) each,,power_wheelchair,weight,"{""weight"": [91.63, 91.5]}"
+12,Drivetrain,"Two motor, mid-wheel-6 drive®",,power_wheelchair,other,{}
+12,Batteries,"Two 12-volt, sealed lead-acid, non-spillable deep-cycle U-1 batteries",,power_wheelchair,other,{}
+12,Battery Charger,"5 amp, off-board",,power_wheelchair,other,{}
+12,Maximum Rated Slope,6° (10.5%),,power_wheelchair,other,{}
+12,Maximum Obstacle Climbing Ability (Ascending and Descending),2.25 in. (55 mm),,power_wheelchair,other,{}
+12,Measured Sound Level (A-weighted),Less than 65 dB,,power_wheelchair,other,{}
+13,Weight Capacity,300 lbs.,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+13,Turning Radius1,"24.25""",,power_wheelchair,other,{}
+13,Width1,"23.25""",,power_wheelchair,other,{}
+13,"Length1,2","33.21""/42"" (with footplate)",,power_wheelchair,other,{}
+13,Maximum Speed3,Up to 4.0 mph (elevated and non-elevated position),,power_wheelchair,max_speed,"{""max_speed"": [6.437376]}"
+13,Ground Clearance1,"1"" at motor bracket",,power_wheelchair,other,{}
+13,Front Wheels,"6"" solid casters",,power_wheelchair,other,{}
+13,Drive Wheels,"10"" solid",,power_wheelchair,other,{}
+13,Weight of Heaviest Piece,202 lbs. with seat,,power_wheelchair,other,{}
+13,High-Back Seat (max. size),"20""W x 20""-22""D",,power_wheelchair,other,{}
+13,High-Back Seat-to-Floor Range,"21.25"" – 33""",,power_wheelchair,other,{}
+13,Battery Size (2 required),"12 volt, U-1   Optional 40 Ah",,power_wheelchair,other,{}
+13,Battery Weight5,U1 Batteries: 24.5 lbs.   40 Ah Batteries: 32.5 lbs.,,power_wheelchair,other,{}
+13,Standard Battery Charger,"5 amp, off-board",,power_wheelchair,other,{}
+13,"Per-Charge Range3,6",Up to 15 miles at 300 lbs.; Up to 16.6 miles at 220 lbs.,,power_wheelchair,range,"{""range"": [24.14016, 26.715110400000004]}"
+14,Weight Capacity,300 lbs.,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+14,Turning Radius,"20.75""",,power_wheelchair,other,{}
+14,Ground Clearance,"1.00""",,power_wheelchair,other,{}
+14,Top Speed,4.00 mph,,power_wheelchair,max_speed,"{""max_speed"": [6.437376]}"
+14,Heaviest Piece,205.5 lbs.,,power_wheelchair,other,{}
+14,Maximum Incline Rating,6 º,,power_wheelchair,other,{}
+14,Battery Charge Distance,16.80 miles,,power_wheelchair,range,"{""range"": [27.036979200000005]}"
+14,Seat Widths,"16""    18""    20""",,power_wheelchair,other,{}
+14,Seat Height,"21.25"" to 33""",,power_wheelchair,other,{}
+14,Overall Width,"23.19""",,power_wheelchair,other,{}
+14,Overall Length,"41.93""",,power_wheelchair,other,{}
+14,Batteries,"Two 12 volt, U1 batteries",,power_wheelchair,other,{}
+14,Drive Wheel Size,"10""",,power_wheelchair,other,{}
+14,Caster Size,"6""",,power_wheelchair,other,{}
+14,Base Weight,140.00 lbs.,,power_wheelchair,other,{}
+14,Standard Seat Weight,41.00 lbs.,,power_wheelchair,other,{}
+14,Battery Pack Weight,50.00 lbs.,,power_wheelchair,other,{}
+14,Weight Without Batteries,181.00 lbs.,,power_wheelchair,weight,"{""weight"": [82.10021897]}"
+15,User Weight Capacity,300 lbs,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+15,Maximum Speed,4 mph,,power_wheelchair,max_speed,"{""max_speed"": [6.437376]}"
+15,Operating Range,24 miles,,power_wheelchair,range,"{""range"": [38.624256]}"
+15,Ground Clearance,3.25″,,power_wheelchair,other,{}
+15,Turning Radius,24″,,power_wheelchair,other,{}
+15,Type Batteries,2-U1/ up to 50AH,,power_wheelchair,other,{}
+15,Controller,40 Amp,,power_wheelchair,other,{}
+15,Length,39.5″,,power_wheelchair,other,{}
+15,Width,24″,,power_wheelchair,other,{}
+15,Ground to Top of Seat,19″ – 21″,,power_wheelchair,other,{}
+15,Weight of Unit (assembled),179 lbs,,power_wheelchair,weight,"{""weight"": [81.19303423000001]}"
+15,Base Weight,97 lbs,,power_wheelchair,other,{}
+15,Seat with Arms Weight,40 lbs,,power_wheelchair,other,{}
+15,Casters,6″,,power_wheelchair,other,{}
+15,Back Height (no headrest),23″,,power_wheelchair,other,{}
+15,Seat Width x Depth,18″ x 18″/20″,,power_wheelchair,other,{}
+16,Weight Capacity,300 lbs.,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+16,Product Weight,179 lbs.,,power_wheelchair,weight,"{""weight"": [81.19303423000001]}"
+16,Heaviest piece,97 lbs.,,power_wheelchair,other,{}
+16,Seat Width,"16"" - 24""",,power_wheelchair,other,{}
+16,Seat Depth,"16"" - 20""",,power_wheelchair,other,{}
+16,Seat-to-Floor Height,"21"" - 23""",,power_wheelchair,other,{}
+16,Overall Width,"24""",,power_wheelchair,other,{}
+16,Overall Length,"39.5""",,power_wheelchair,other,{}
+16,Ground Clearance,"3.25""",,power_wheelchair,other,{}
+16,Turning Radius,"24""",,power_wheelchair,other,{}
+16,Max Climbing Angle,6 degrees,,power_wheelchair,other,{}
+16,Max Speed,4.5 mph,,power_wheelchair,max_speed,"{""max_speed"": [7.2420480000000005]}"
+16,Driving Range,24 Miles,,power_wheelchair,range,"{""range"": [38.624256]}"
+16,Number of Batteries Included,2 Lead Acid,,power_wheelchair,other,{}
+16,Battery Weight,22 lbs.,,power_wheelchair,other,{}
+17,Weight Capacity,300 lbs,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+17,Maximum Speed,4 mph,,power_wheelchair,max_speed,"{""max_speed"": [6.437376]}"
+17,Operating Range,Up to 24 miles with standard battery    Up to 34 miles with optional 50AH battery,,power_wheelchair,range,"{""range"": [38.624256, 54.717696000000004]}"
+17,Ground Clearance,3.25″,,power_wheelchair,other,{}
+17,Turning Radius,24″,,power_wheelchair,other,{}
+17,Batteries,Standard 2-U1 or optional 50AH,,power_wheelchair,other,{}
+17,Length,39.5″,,power_wheelchair,other,{}
+17,Width,24″,,power_wheelchair,other,{}
+17,Ground to Top of Seat,19″ – 21″,,power_wheelchair,other,{}
+17,Total Weight of Unit (assembled),179 lbs,,power_wheelchair,weight,"{""weight"": [81.19303423000001]}"
+17,Weight of Base,97 lbs,,power_wheelchair,other,{}
+17,Weight of Batteries,"22 lbs ea. (standard), 30 lbs ea. (optional 50AH)",,power_wheelchair,other,{}
+18,Overall Width,"24""",,power_wheelchair,other,{}
+18,Overall Length,"39.5""",,power_wheelchair,other,{}
+18,Ground to Top of Seat,"19"" - 21""",,power_wheelchair,other,{}
+18,Ground Clearance,"3.25""",,power_wheelchair,other,{}
+18,Maximum Incline,6°,,power_wheelchair,other,{}
+18,Turning Radius,"24""",,power_wheelchair,other,{}
+18,Total Weight,179 lbs.,,power_wheelchair,weight,"{""weight"": [81.19303423000001]}"
+18,Base Weight,97 lbs.,,power_wheelchair,other,{}
+18,Batteries Weight,22 lbs. each,,power_wheelchair,other,{}
+18,Maximum Speed,4 MPH,,power_wheelchair,max_speed,"{""max_speed"": [6.437376]}"
+18,Operating Range,U1 Batteries: 24 miles   50 AH Batteries: 34 miles,,power_wheelchair,range,"{""range"": [38.62, 54.72]}"
+18,Type Batteries,U1 (2 each) or 50 AH,,power_wheelchair,other,{}
+18,Weight Capacity,300 lbs.,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+19,Seat Width,"16"" / 41cm or 18"" / 45cm",,manual_wheelchair,seat_width,"{""seat_width"": [40.64, 41.0, 45.72, 45.0]}"
+19,Overall Width,"25"" / 66cm or 23"" / 63cm",,manual_wheelchair,other,{}
+19,Overall Height,"37"" / 94cm",,manual_wheelchair,other,{}
+19,Height From Floor To Seat,"19"" / 49cm",,manual_wheelchair,other,{}
+19,Height From Seat To Top Arm Rest,"8"" / 21cm",,manual_wheelchair,other,{}
+19,Seat Depth,"16"" / 41cm",,manual_wheelchair,other,{}
+19,Length Inc. Footrests,"43"" / 109cm",,manual_wheelchair,other,{}
+19,Width When Folded,"13"" / 33cm",,manual_wheelchair,other,{}
+19,Total Weight,12.7kg,,manual_wheelchair,weight,"{""weight"": [12.7]}"
+19,Carry Weight (KGs),11.4kg (footrests removed),,manual_wheelchair,other,{}
+19,Weight Without Foot Rests,11.4kg,,manual_wheelchair,weight,"{""weight"": [11.4]}"
+19,Rear Tyre Type,"24"" Solid PU",,manual_wheelchair,other,{}
+19,User Weight,115kg / 250lbs / 18 stone,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [115.0, 113.3980925, 114.30527724000001]}"
+20,Assembled Weight,15kg,,manual_wheelchair,weight,"{""weight"": [15.0]}"
+20,Carry Weight,12kg,,manual_wheelchair,other,{}
+20,Overall Height,"93cm / 35.5""",,manual_wheelchair,other,{}
+20,Overall Length,"103cm / 42""",,manual_wheelchair,other,{}
+20,Overall Width,"63cm / 24""",,manual_wheelchair,other,{}
+20,Seat Width,"18""",,manual_wheelchair,seat_width,"{""seat_width"": [45.72]}"
+20,Seat Depth,"40cm / 16""",,manual_wheelchair,other,{}
+20,Seat Height,"48cm / 19""",,manual_wheelchair,other,{}
+20,User Weight Capacity,115kg / 18 stone,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [115.0, 114.30527724000001]}"
+20,Rear Wheels,"24"" pneumatic",,manual_wheelchair,other,{}
+21,Carry Weight,11.2kg,,manual_wheelchair,other,{}
+21,Weight Inc Footrests,12.5kg (27.5 Ib),,manual_wheelchair,weight,"{""weight"": [12.5, 12.473790175000001]}"
+21,Weight of Chair Without Foot Rests,11.2kg (24.7 Ib),,manual_wheelchair,weight,"{""weight"": [11.2, 11.203731539]}"
+21,Seat Width(s),"16"" (41cm) or 18"" (46cm)",,manual_wheelchair,seat_width,"{""seat_width"": [40.64, 41.0, 45.72, 46.0]}"
+21,Seat Depth,"42cm / 16.5""",,manual_wheelchair,other,{}
+21,Seat Height (Front),"20"" (50cm)",,manual_wheelchair,other,{}
+21,Seat Height (Rear),"19"" (48.5cm)",,manual_wheelchair,other,{}
+21,Overall Width,"24"" (62cm) or 26"" (67cm)",,manual_wheelchair,other,{}
+21,Overall Depth Inc. footrest,"44.5"" (113cm)",,manual_wheelchair,other,{}
+21,Overall Depth without footrest,"32¾"" (83cm)",,manual_wheelchair,other,{}
+21,Footrest Length,"17¼-21¼"" (44-54cm)",,manual_wheelchair,other,{}
+21,Backrest Height Above Seat,"15¾"" (40 cm)",,manual_wheelchair,other,{}
+21,Armrest Height Above Seat,"9"" (23cm)",,manual_wheelchair,other,{}
+21,Front Castor Wheel,"8"" x 1"" PU",,manual_wheelchair,other,{}
+21,Maximum User Weight support,115kg / 18 stone,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [115.0, 114.30527724000001]}"
+22,Seat width,"46cm / 18""",,manual_wheelchair,seat_width,"{""seat_width"": [46.0, 45.72]}"
+22,Caster x Rear wheel size,"7"" x 22""",,manual_wheelchair,other,{}
+22,Maximum user weight,100kg,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [100.0]}"
+22,Overall length with legrest,105cm,,manual_wheelchair,other,{}
+22,Overall width,66cm,,manual_wheelchair,other,{}
+22,Overall height,94cm,,manual_wheelchair,other,{}
+22,Folded length,79cm,,manual_wheelchair,other,{}
+22,Folded width,30cm,,manual_wheelchair,other,{}
+22,Folded height,76cm,,manual_wheelchair,other,{}
+22,Total weight,12.4kg,,manual_wheelchair,weight,"{""weight"": [12.4]}"
+22,Handrim diameter,49cm,,manual_wheelchair,other,{}
+22,Seat depth,43cm,,manual_wheelchair,other,{}
+22,Seat height,48cm,,manual_wheelchair,other,{}
+22,Backrest height,43cm,,manual_wheelchair,other,{}
+22,Footrest to seat distance,43cm ~ 47cm,,manual_wheelchair,other,{}
+22,Armrest to seat distance,22cm,,manual_wheelchair,other,{}
+23,Seat Width,"17"", 20""",,manual_wheelchair,seat_width,"{""seat_width"": [43.18, 50.8]}"
+23,Overall Width,"62cm or 71cm / 24"" or 28""",,manual_wheelchair,other,{}
+23,Overall Height,"93cm / 37""",,manual_wheelchair,other,{}
+23,Overall Length,"107cm / 42""",,manual_wheelchair,other,{}
+23,Seat Height,"52cm / 20.5""",,manual_wheelchair,other,{}
+23,Total Weight,13kg,,manual_wheelchair,weight,"{""weight"": [13.0]}"
+23,Carry Weight,12 - 14 KG,,manual_wheelchair,other,{}
+23,Width When Folded,"32cm / 13""",,manual_wheelchair,other,{}
+23,User Weight Capacity,115kg or 125kg / 18stone or 20stone,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [115.0, 125.0, 114.30527724000001, 127.00586360000001]}"
+24,Seat Width,"16"" or 18""",,manual_wheelchair,seat_width,"{""seat_width"": [40.64, 45.72]}"
+24,Overall Width,"23"" or 25""",,manual_wheelchair,other,{}
+24,Seat Depth,"17"" / 43CM",,manual_wheelchair,other,{}
+24,Height From Floor To Seat,"18"" / 46CM",,manual_wheelchair,other,{}
+24,Height From Floor To Top Of Arm Rest,"27.5"" / 69.5CM",,manual_wheelchair,other,{}
+24,Overall Height,"37"" / 94CM",,manual_wheelchair,other,{}
+24,Height Folded,"29"" / 74CM",,manual_wheelchair,other,{}
+24,Length When Folded,"29"" / 74CM",,manual_wheelchair,other,{}
+24,Width When Folded,"13"" / 33CM",,manual_wheelchair,other,{}
+24,Total Weight,13.9kgs,,manual_wheelchair,weight,"{""weight"": [13.9]}"
+24,Weight Without Foot Rests,12.6kgs,,manual_wheelchair,weight,"{""weight"": [12.6]}"
+24,Carry Weight,Under 10 KG,,manual_wheelchair,other,{}
+24,User Weight Capacity,113.6kg / 18 Stone,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [113.6, 114.30527724000001]}"
+25,Seat Width,"18""",,manual_wheelchair,seat_width,"{""seat_width"": [45.72]}"
+25,Seat Depth,"40cm / 16""",,manual_wheelchair,other,{}
+25,Seat Height,"48cm / 19""",,manual_wheelchair,other,{}
+25,Overall Height,"93cm / 35.5""",,manual_wheelchair,other,{}
+25,Overall Length,"103cm / 42""",,manual_wheelchair,other,{}
+25,Overall Width,"63cm / 24""",,manual_wheelchair,other,{}
+25,Carry Weight,10 - 12 KG,,manual_wheelchair,other,{}
+25,Assembled Weight,15kg,,manual_wheelchair,weight,"{""weight"": [15.0]}"
+25,Weight Without Foot Rests,14kg,,manual_wheelchair,weight,"{""weight"": [14.0]}"
+25,Max User Weight,115kg / 18st,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [115.0, 114.30527724000001]}"
+25,Rear Wheel Size,"24"" pneumatic",,manual_wheelchair,other,{}
+26,Seat Width,40–45 cm,,manual_wheelchair,seat_width,"{""seat_width"": [40.0, 45.0]}"
+26,Seat Depth,43 cm,,manual_wheelchair,other,{}
+26,Seat Height,48 cm,,manual_wheelchair,other,{}
+26,Backrest Height,42 cm,,manual_wheelchair,other,{}
+26,Rear Wheels,20″ or 22″ quick-release,,manual_wheelchair,other,{}
+26,Weight,Approx. 10 kg,,manual_wheelchair,weight,"{""weight"": [10.0]}"
+26,Max User Weight,100 kg,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [100.0]}"
+27,Recommended User Heights,"61"" to 71""",,rollator,other,{}
+27,Folded Depth,"28.00""",,rollator,other,{}
+27,Weight capacity,450 lbs.,,rollator,max_user_weight,"{""max_user_weight"": [204.1165665]}"
+27,Weight,28.5 lbs.,,rollator,weight,"{""weight"": [12.927382545]}"
+27,Folded dimensions,"28""L x 10.5""W x 36""-41""H",,rollator,other,{}
+27,Front casters,"10""",,rollator,other,{}
+28,Handle Height,"33.5"" - 38.25""",,rollator,other,{}
+28,Width Between Handles,"18""",,rollator,other,{}
+28,Seat Height,"20.5""",,rollator,seat_height,"{""seat_height"": [52.07]}"
+28,Seat Dimensions,"18""W x 8.5""D",,rollator,other,{}
+28,Overall Dimensions,"23""W x 27.75""L",,rollator,other,{}
+28,Front Wheels,"10""",,rollator,other,{}
+28,Rear Wheels,"8""",,rollator,other,{}
+28,Product Weight,18 lbs.,,rollator,weight,"{""weight"": [8.164662660000001]}"
+28,Weight Capacity,300 lbs.,,rollator,max_user_weight,"{""max_user_weight"": [136.077711]}"
+29,Weight Capacity,300 lbs,,rollator,max_user_weight,"{""max_user_weight"": [136.077711]}"
+29,Product Weight,18 lbs,,rollator,weight,"{""weight"": [8.164662660000001]}"
+29,Handle Height Range,"33.5""-38.25""",,rollator,other,{}
+29,Seat Height,"20.5""",,rollator,seat_height,"{""seat_height"": [52.07]}"
+29,Seat Width,"18""",,rollator,other,{}
+29,Seat Depth,"10""",,rollator,other,{}
+29,Overall Width,"23""",,rollator,other,{}
+29,Overall Depth,"27.75""",,rollator,other,{}
+29,Front Casters,"10""",,rollator,other,{}
+29,Weight Capacity,300 pounds,,rollator,max_user_weight,"{""max_user_weight"": [136.077711]}"
+30,Product Weight,15.5 lb,,rollator,weight,"{""weight"": [7.030681735]}"
+30,Seat Dimensions,"17.5"" (W) x 12"" (D)",,rollator,other,{}
+30,Handle Height,"30.5"" - 37.0""",,rollator,other,{}
+30,Weight Capacity,300 lb,,rollator,max_user_weight,"{""max_user_weight"": [136.077711]}"
+30,Seat To Floor Height,"20""",,rollator,seat_height,"{""seat_height"": [50.8]}"
+30,Wheel Size,"8""",,rollator,other,{}
+30,Wheel Quantity,4,,rollator,other,{}
+31,Product Weight,15.5 lb,,rollator,weight,"{""weight"": [7.030681735]}"
+31,Seat Dimensions,"17.5"" (W) x 12"" (D)",,rollator,other,{}
+31,Handle Height,"30.5"" - 37.0""",,rollator,other,{}
+31,Weight Capacity,300 lb,,rollator,max_user_weight,"{""max_user_weight"": [136.077711]}"
+31,Seat To Floor Height,"20""",,rollator,seat_height,"{""seat_height"": [50.8]}"
+31,Wheel Size,"8""",,rollator,other,{}
+32,Actual Product Weight,15.41 lbs,,rollator,weight,"{""weight"": [6.9898584217]}"
+32,Overall Product Height,37″,,rollator,other,{}
+32,Overall Product Length,28.5″,,rollator,other,{}
+32,Overall Product Width,25″,,rollator,other,{}
+32,Weight Capacity,300 lbs,,rollator,max_user_weight,"{""max_user_weight"": [136.077711]}"
+33,Folded Width,"27 cms / 10.5""",,rollator,other,{}
+33,Handle Height Adjustment,76 - 95 cms / 70 - 89 cms,,rollator,other,{}
+33,Overall Length,76 cms medium / 72cms small,,rollator,other,{}
+33,Overall Width,70.5 cms / 66 cms,,rollator,other,{}
+33,Seat Height,60 cms / 53 cms,,rollator,seat_height,"{""seat_height"": [60.0, 53.0]}"
+33,Total Weight,8.6 KG's / 8 KG's,,rollator,weight,"{""weight"": [8.6, 8.0]}"
+33,User Weight,23.5 stone / 23.5 stone,,rollator,max_user_weight,"{""max_user_weight"": [149.23188973, 149.23188973]}"
+34,Handle height,79-94 cm,,rollator,other,{}
+34,Front wheel diameter,28.0 cm,,rollator,other,{}
+34,Rear wheel diameter,23.0 cm,,rollator,other,{}
+34,Length,77.0 cm,,rollator,other,{}
+34,Handle distance,50.0 cm,,rollator,other,{}
+34,Recommended user height,150-195 cm,,rollator,other,{}
+34,Width,68.0 cm,,rollator,other,{}
+34,Height,88.0 cm,,rollator,other,{}
+34,Folded dimensions,H:88 x L:77 x W:27 cm,,rollator,other,{}
+34,Seat width,47.0 cm,,rollator,other,{}
+34,Seat height,61.0 cm,,rollator,seat_height,"{""seat_height"": [61.0]}"
+34,Weight,8.9 kg,,rollator,weight,"{""weight"": [8.9]}"
+34,Max user weight,150 kg,,rollator,max_user_weight,"{""max_user_weight"": [150.0]}"
+35,Wheel Size,"8""",,rollator,other,{}
+35,Overall Width,"26.5""",,rollator,other,{}
+35,Product Weight,23 lbs.,,rollator,weight,"{""weight"": [10.43262451]}"
+35,Walker Height Range,"31""-37""",,rollator,other,{}
+35,Inside Walker Width,"17-1/2""",,rollator,other,{}
+35,Weight Capacity,300 lbs.,,rollator,max_user_weight,"{""max_user_weight"": [136.077711]}"
+36,Wheel Size,8-inch,,rollator,other,{}
+36,Weight Capacity,300 lbs,,rollator,max_user_weight,"{""max_user_weight"": [136.077711]}"
+36,Product Weight,23 lbs,,rollator,weight,"{""weight"": [10.43262451]}"
+37,Recommended User Height,"5'4"" to 6'0""",,rollator,other,{}
+37,Weight of Rollator,17 Lbs.,,rollator,weight,"{""weight"": [7.71107029]}"
+37,Weight Capacity,300 Lbs.,,rollator,max_user_weight,"{""max_user_weight"": [136.077711]}"
+37,Wheel Size,"8"" Wheels",,rollator,other,{}
+38,Maximum user weight,150 kg,,rollator,max_user_weight,"{""max_user_weight"": [150.0]}"
+38,Recommended user height (Medium),150–195 cm,,rollator,other,{}
+38,Handle height (Medium),785–945 mm,,rollator,other,{}
+38,Width between center points of handles,490 mm,,rollator,other,{}
+38,Seating width,470 mm,,rollator,other,{}
+38,Seat height (Medium),610 mm,,rollator,seat_height,"{""seat_height"": [61.0]}"
+38,Seat height (Small),545 mm,,rollator,other,{}
+38,Diameter turning circle,970 mm,,rollator,other,{}
+38,Maximum width,680 mm,,rollator,other,{}
+38,Maximum length,770 mm,,rollator,other,{}
+38,Diameter front wheels,280 mm,,rollator,other,{}
+38,Diameter rear wheels,230 mm,,rollator,other,{}
+38,Product weight (Medium),8.9 kg,,rollator,weight,"{""weight"": [8.9]}"
+38,Product weight (Small),8.7 kg,,rollator,other,{}
+38,Shopping bag capacity,15 kg / 12 l (Medium); 15 kg / 10 l (Small),,rollator,other,{}
+38,Folded width,"27cm / 10.5""",,rollator,other,{}
+39,Patient Height Range,"5'10""-6'6""",,axillary_crutches,min_user_height|max_user_height,"{""min_user_height"": [177.8], ""max_user_height"": [198.12]}"
+39,Weight Capacity,300 lb,,axillary_crutches,max_user_weight,"{""max_user_weight"": [136.077711]}"
+40,Height Range,"5' 10"" - 6' 6""",,axillary_crutches,min_user_height|max_user_height,"{""min_user_height"": [177.8], ""max_user_height"": [198.12]}"
+40,Weight Capacity,350 lb,,axillary_crutches,max_user_weight,"{""max_user_weight"": [158.7573295]}"
+40,Adjustment Increment,"1"" increments",,axillary_crutches,other,{}
+41,Weight,6 lbs,,axillary_crutches,weight,"{""weight"": [2.7215542200000002]}"
+41,Dimensions,4 × 10 × 45 in,,axillary_crutches,other,{}
+41,Weight Capacity,300 lbs,,axillary_crutches,max_user_weight,"{""max_user_weight"": [136.077711]}"
+41,Height Adjustment Range (Adult),"45"" – 53″",,axillary_crutches,other,{}
+41,Patient Height (Adult),"5'2"" – 5'10""",,axillary_crutches,min_user_height|max_user_height,"{""min_user_height"": [157.48], ""max_user_height"": [177.8]}"
+41,Weight Limit,300 lbs,,axillary_crutches,max_user_weight,"{""max_user_weight"": [136.077711]}"
+42,Screen Size,5˝ LCD,,electronic_magnifier,screen_size,"{""screen_size"": [12.7]}"
+42,Magnification Range,2X-22X,,electronic_magnifier,min_magnification|max_magnification,"{""min_magnification"": [2.0], ""max_magnification"": [22.0]}"
+42,Battery Life,3 hours of continuous use,,electronic_magnifier,battery_life,"{""battery_life"": [3.0]}"
+43,Magnification,Auto-focus 2x to 22x,,electronic_magnifier,min_magnification|max_magnification,"{""min_magnification"": [2.0], ""max_magnification"": [22.0]}"
+43,Screen,5 in. WVGA (800 x 480) LCD,,electronic_magnifier,screen_size,"{""screen_size"": [12.7]}"
+43,Power Input,"Micro USB connector, 5V. Max current 1.5A",,electronic_magnifier,other,{}
+43,Battery,Non-removable Li-Polymer 2800 mAh battery,,electronic_magnifier,other,{}
+43,Battery life,3 hours,,electronic_magnifier,battery_life,"{""battery_life"": [3.0]}"
+43,Charging time,3.5 - 4.75 hours,,electronic_magnifier,other,{}
+43,Weight,228g (0.5 lbs),,electronic_magnifier,weight,"{""weight"": [0.228, 0.226796185]}"
+43,Dimensions,139.4mm x 89mm x21.3mm (5.5 in. x 3.5 in. x 0.8 in.),,electronic_magnifier,other,{}
+44,Magnification,2x–22x (autofocus),,electronic_magnifier,min_magnification|max_magnification,"{""min_magnification"": [2.0], ""max_magnification"": [22.0]}"
+44,Screen,5-inch (127 mm) WVGA LCD (800 x 480),,electronic_magnifier,screen_size,"{""screen_size"": [12.7]}"
+44,Battery Type,Non-removable Li-Polymer 2800 mAh,,electronic_magnifier,other,{}
+44,Battery Life,Approximately 3–3.5 hours,,electronic_magnifier,battery_life,"{""battery_life"": [3.0, 3.5]}"
+44,Charge Time,3.0–4.5 hours,,electronic_magnifier,other,{}
+44,Device Weight,228 g (0.5 lb),,electronic_magnifier,weight,"{""weight"": [0.228, 0.226796185]}"
+44,Dimensions,5.5 x 3.5 x 0.8 in (139.4 x 89 x 21.3 mm),,electronic_magnifier,other,{}
+45,Display,"4.3″ diagonal TFT display, 16-bit LCD",,electronic_magnifier,screen_size,"{""screen_size"": [10.921999999999999]}"
+45,Brightness,500cd/m2 (at full brightness),,electronic_magnifier,other,{}
+45,Magnification,1.25x to 13.5x,,electronic_magnifier,min_magnification|max_magnification,"{""min_magnification"": [1.25], ""max_magnification"": [13.5]}"
+45,Weight,7.1 oz.,,electronic_magnifier,weight,"{""weight"": [0.2012816133]}"
+45,Resolution,480 x 272 (RGB),,electronic_magnifier,other,{}
+45,Dimensions (handle closed),5.5″L x 3.1″W x 1.25″ H,,electronic_magnifier,other,{}
+45,Battery Life,up to 3 hours of continuous use,,electronic_magnifier,battery_life,"{""battery_life"": [3.0]}"
+46,7 levels of magnification,"4.5x, 5.5x, 7.8x, 9.4x, 13.4x, 16.2x, 20x",,electronic_magnifier,min_magnification|max_magnification,"{""min_magnification"": [4.5], ""max_magnification"": [20.0]}"
+46,LCD Display Type,"4.3"" diagonal TFT display, 16-bit",,electronic_magnifier,screen_size,"{""screen_size"": [10.921999999999999]}"
+46,LCD Brightness,500cd/m2 (at full brightness),,electronic_magnifier,other,{}
+46,Physical Dimensions (handle closed),"~5.5""L x 3.1""W x 1.25"" H",,electronic_magnifier,other,{}
+46,Weight,~7.1 oz.,,electronic_magnifier,weight,"{""weight"": [0.2012816133]}"
+46,Battery Type,"1x 3.7V Li-Ion rechargeable battery, 3100mAh",,electronic_magnifier,other,{}
+46,Battery Life (fully charged),~2.5 to 3 hour (depending on LCD brightness),,electronic_magnifier,battery_life,"{""battery_life"": [2.5, 3.0]}"
+47,Braille cells,40-cell display with cursor routing keys,,braille_display,cells,"{""cells"": [40.0]}"
+47,Battery life,20-hour battery life with USB-C charging,,braille_display,battery_life,"{""battery_life"": [20.0]}"
+47,Internal storage,32GB,,braille_display,other,{}
+47,RAM,256MB,,braille_display,other,{}
+47,Device weight,690 g (1.5 lbs),,braille_display,weight,"{""weight"": [0.6900000000000001, 0.6803885550000001]}"
+47,Device dimensions,304 x 89 x 20 mm / 12'' x 3.5'' x 0.8'',,braille_display,other,{}
+48,Braille cells,40-cell,,braille_display,cells,"{""cells"": [40.0]}"
+48,Internal storage,32 GB,,braille_display,other,{}
+48,RAM memory,256 MB,,braille_display,other,{}
+48,Battery type,"Rechargeable, non-removable Li-Ion battery (2500 mAh)",,braille_display,other,{}
+48,Battery life,20 hours,,braille_display,battery_life,"{""battery_life"": [20.0]}"
+48,Dimensions,304 × 89 × 20mm,,braille_display,other,{}
+48,Weight,690g,,braille_display,weight,"{""weight"": [0.6900000000000001]}"
+48,Speaker output,1W stereo,,braille_display,other,{}
+49,Braille cells,40,,braille_display,cells,"{""cells"": [40.0]}"
+49,Battery life,20 hours,,braille_display,battery_life,"{""battery_life"": [20.0]}"
+49,Device weight,690 g (1.5 lbs),,braille_display,weight,"{""weight"": [0.6900000000000001, 0.6803885550000001]}"
+49,Device dimensions (w x d x h),304 x 89 x 20 mm / 12'' x 3.5'' x 0.8'',,braille_display,other,{}
+49,RAM memory,256 MB,,braille_display,other,{}
+49,Internal storage capacity,32 GB,,braille_display,other,{}
+49,Battery capacity,2500 mAh Li-Ion,,braille_display,other,{}
+49,Speaker output,1W stereo,,braille_display,other,{}
+50,Braille cells,40,,braille_display,cells,"{""cells"": [40.0]}"
+50,Dimensions,368 x 78 x 19 mm (14.5 x 3 x 0.75 in.),,braille_display,other,{}
+50,Weight,Approximately 565 grams (1.24 lbs.),,braille_display,weight,"{""weight"": [0.5650000000000001, 0.5624545388000001]}"
+50,Micro SD Card capacity,up to 32 GB,,braille_display,other,{}
+51,Braille cells,40,,braille_display,cells,"{""cells"": [40.0]}"
+51,Dimensions,14.5 x 3 x 0.75 in / 368 x 78 x 19 mm,,braille_display,other,{}
+51,Weight,1.24 lbs / 565 grams,,braille_display,weight,"{""weight"": [0.5624545388000001, 0.5650000000000001]}"
+52,Braille Cells,40,,braille_display,cells,"{""cells"": [40.0]}"
+53,Magnification,2x to 22x in steps or continuous zoom,,electronic_magnifier,min_magnification|max_magnification,"{""min_magnification"": [2.0], ""max_magnification"": [22.0]}"
+53,Screen/Display Size,7'' LCD display (1024x600) with anti-glare coating,,electronic_magnifier,screen_size,"{""screen_size"": [17.78]}"
+53,Power Source,"Lithium-ion battery - 3.5 hrs. of operation, recharge 2-3.5 hrs.",,electronic_magnifier,battery_life,"{""battery_life"": [3.5]}"
+53,Field of view,71mm x 40mm,,electronic_magnifier,other,{}
+53,Weight,16 oz.,,electronic_magnifier,weight,"{""weight"": [0.453592368]}"
+54,magnification,2x to 22x in steps or continuous zoom,,electronic_magnifier,min_magnification|max_magnification,"{""min_magnification"": [2.0], ""max_magnification"": [22.0]}"
+54,screen/display size,7'' LCD display (1024x600) with anti-glare coating,,electronic_magnifier,screen_size,"{""screen_size"": [17.78]}"
+54,power source,"Lithium-ion battery - 3.5 hrs. of operation, recharge 2-3.5 hrs.",,electronic_magnifier,battery_life,"{""battery_life"": [3.5]}"
+54,field of view,71mm x 40mm,,electronic_magnifier,other,{}
+54,weight,16 oz.,,electronic_magnifier,weight,"{""weight"": [0.453592368]}"
+55,Magnification,2x – 22x,,electronic_magnifier,min_magnification|max_magnification,"{""min_magnification"": [2.0], ""max_magnification"": [22.0]}"
+55,LCD Display,"7"" (1024 x 600 pixels) with anti-glare coating",,electronic_magnifier,screen_size,"{""screen_size"": [17.78]}"
+55,Battery,Rechargable li-ion battery with 3.5 hours of continuous use,,electronic_magnifier,other,{}
+55,Weight,16 oz,,electronic_magnifier,weight,"{""weight"": [0.453592368]}"
+56,Refreshable Braille cells,20 eight-dot,,braille_display,cells,"{""cells"": [20.0]}"
+56,Dimensions,about 6 inches by 4 inches,,braille_display,other,{}
+57,Braille cells,20 eight-dot refreshable,,braille_display,cells,"{""cells"": [20.0]}"
+57,Input keys,8 braille keys,,braille_display,other,{}
+57,Battery life,Approximately 3 days,,braille_display,battery_life,"{""battery_life"": [72.0]}"
+57,Weight,Less than 1 pound,,braille_display,weight,"{""weight"": []}"
+57,Dimensions,"6.6"" x 4.3"" x 1.25""",,braille_display,other,{}
+58,Height,3.2cm,,braille_display,other,{}
+58,Length,11cm,,braille_display,other,{}
+58,Width,17cm,,braille_display,other,{}
+58,Cell display capacity,20,,braille_display,cells,"{""cells"": [20.0]}"
+59,Weight,1.7 lbs,,braille_display,weight,"{""weight"": [0.771107029]}"
+59,Dimensions,6.69 × 11.4 × 0.78 in,,braille_display,other,{}
+59,Braille Cells,40-cell refreshable braille display,,braille_display,cells,"{""cells"": [40.0]}"
+59,Battery Life,15 hours,,braille_display,battery_life,"{""battery_life"": [15.0]}"
+59,Internal Storage,16 GB,,braille_display,other,{}
+60,Braille cells,40-cell,,braille_display,cells,"{""cells"": [40.0]}"
+60,Battery life,15 hours,,braille_display,battery_life,"{""battery_life"": [15.0]}"
+60,Internal storage,16GB,,braille_display,other,{}
+60,Dimensions,29 × 17 × 2cm,,braille_display,other,{}
+60,Weight,786g,,braille_display,weight,"{""weight"": [0.786]}"
+60,Battery type,"Rechargeable replaceable Li-Ion 2,000 mAH",,braille_display,other,{}
+61,Weight,772 grams,,braille_display,weight,"{""weight"": [0.772]}"
+61,Braille cells,40,,braille_display,cells,"{""cells"": [40.0]}"
+61,Internal storage,16Gb,,braille_display,other,{}
+61,Maximum storage,64 GB,,braille_display,other,{}
+61,Battery autonomy,15 hrs,,braille_display,battery_life,"{""battery_life"": [15.0]}"
+61,Length,17 cm,,braille_display,other,{}
+61,Width,19 cm,,braille_display,other,{}
+61,Height,2 cm,,braille_display,other,{}
+61,Package weight,0.8 kg,,braille_display,other,{}
+62,Weight,0.77 kg (1.7 lbs),,braille_display,weight,"{""weight"": [0.77, 0.771107029]}"
+62,Dimensions,"17 x 29 x 2 cm (6.69"" x 11.4"" x 0.78"")",,braille_display,other,{}
+62,Braille cells,40,,braille_display,cells,"{""cells"": [40.0]}"
+62,Internal storage,16Gb,,braille_display,other,{}
+62,SD card,max. 64Gb,,braille_display,other,{}
+62,Battery autonomy,15 hrs,,braille_display,battery_life,"{""battery_life"": [15.0]}"
+63,Lengths Available,"42"", 44"", 46"", 48"", 50"", 52"", 56"", 58"", 60""",,white_cane,length,"{""length"": [106.68, 111.76, 116.84, 121.92, 127.0, 132.08, 142.24, 147.32, 152.4]}"
+63,Weight Reduction,20% lighter than aluminum,,white_cane,other,{}
+64,Sections,4 or 5,,white_cane,segments,"{""segments"": [4.0, 5.0]}"
+64,Length Options,"34"" to 60""",,white_cane,length,"{""length"": [86.36, 152.4]}"
+65,Available Lengths,"40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64 inches",,white_cane,length,"{""length"": [101.6, 106.68, 111.76, 116.84, 121.92, 127.0, 132.08, 137.16, 142.24, 147.32, 152.4, 157.48, 162.56]}"
+65,Number of Sections,4 sections (40-56 inches); 5 sections (58-64 inches),,white_cane,segments,"{""segments"": [4.0, 5.0]}"
+66,Display Size,13.3 inches,,speech_generating_device,screen_size,"{""screen_size"": [33.782000000000004]}"
+66,Resolution,1920 × 1080 pixels,,speech_generating_device,other,{}
+66,Dimensions (W × H × D),32.6 cm × 21.7 cm × 4.6 cm,,speech_generating_device,other,{}
+66,Weight,2.4 kg,,speech_generating_device,weight,"{""weight"": [2.4]}"
+66,RAM,8 GB,,speech_generating_device,other,{}
+66,Storage,256 GB SSD,,speech_generating_device,other,{}
+66,Battery Life,Up to 9 hours,,speech_generating_device,battery_life,"{""battery_life"": [9.0]}"
+67,Screen,"13.3″, 16:9 aspect ratio",,speech_generating_device,screen_size,"{""screen_size"": [33.782000000000004]}"
+67,Screen Resolution,1920×1080,,speech_generating_device,other,{}
+67,Dimensions,"13.3"" x 9.5"" x 3.2"" (33.8 x 24.1 x 8.1cm)",,speech_generating_device,other,{}
+67,Weight,5 lbs (2.3 kg),,speech_generating_device,weight,"{""weight"": [2.2679618500000003, 2.3]}"
+67,Speakers,2 x 10 W Closed Box Speakers,,speech_generating_device,other,{}
+67,RAM,8 GB LPDDR4,,speech_generating_device,other,{}
+67,Battery Run Time,Average runtime of 6.5 hrs,,speech_generating_device,battery_life,"{""battery_life"": [6.5]}"
+67,Battery Charge Time,Maximum 5 hr (0-100%),,speech_generating_device,other,{}
+68,Screen,"15.4″, 16:9 aspect ratio",,speech_generating_device,screen_size,"{""screen_size"": [39.116]}"
+68,Screen Resolution,1920×1080,,speech_generating_device,other,{}
+68,Dimensions,"15.4"" x 10.6"" x 3.3"" (39.1 x 26.9 x 8.4cm)",,speech_generating_device,other,{}
+68,Weight,6.3 lbs (2.8 kg),,speech_generating_device,weight,"{""weight"": [2.8576319310000002, 2.8]}"
+68,Speakers,2 x 10 W Closed Box Speakers,,speech_generating_device,other,{}
+68,RAM,8 GB LPDDR4,,speech_generating_device,other,{}
+68,Battery Run Time,Average runtime of 6.5 hrs,,speech_generating_device,battery_life,"{""battery_life"": [6.5]}"
+68,Battery Charge Time,Maximum 5 hr (0-100%),,speech_generating_device,other,{}
+69,Length,2-FT,,portable_ramp,length,"{""length"": [60.96]}"
+69,Usable Size,"2' x 29.5""",,portable_ramp,length,"{""length"": [60.96]}"
+69,Folded Size,"24"" x 15"" x 4.5""",,portable_ramp,other,{}
+69,Weight,6 lbs. each (2 sections),,portable_ramp,weight,"{""weight"": [5.44]}"
+69,Weight Capacity,800 lbs.,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+69,Usable Width,"29.5""",,portable_ramp,other,{}
+70,Length,3-FT,,portable_ramp,length,"{""length"": [91.44]}"
+70,Usable Size,"3' x 29.5""",,portable_ramp,length,"{""length"": [91.44]}"
+70,Folded Size,"36"" x 15"" x 4.5""",,portable_ramp,other,{}
+70,Weight,8 lbs. each (2 sections),,portable_ramp,weight,"{""weight"": [7.26]}"
+70,Weight Capacity,800 lbs.,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+70,Usable Width,"29.5""",,portable_ramp,other,{}
+71,Length,4-FT,,portable_ramp,length,"{""length"": [121.92]}"
+71,Usable Size,"4' x 29.5""",,portable_ramp,length,"{""length"": [121.92]}"
+71,Folded Size,"48"" x 15"" x 4.5""",,portable_ramp,other,{}
+71,Weight,10 lbs. each (2 sections),,portable_ramp,weight,"{""weight"": [9.07]}"
+71,Weight Capacity,800 lbs.,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+71,Usable Width,"29.5""",,portable_ramp,other,{}
+72,Length,6-FT,,portable_ramp,length,"{""length"": [182.88]}"
+72,Usable Size,"6' x 29.5""",,portable_ramp,length,"{""length"": [182.88]}"
+72,Folded Size,"72"" x 15"" x 4.5""",,portable_ramp,other,{}
+72,Weight,15 lbs. each (2 sections),,portable_ramp,weight,"{""weight"": [13.61]}"
+72,Weight Capacity,800 lbs.,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+72,Usable Width,"29.5""",,portable_ramp,other,{}
+73,Length,8',,portable_ramp,length,"{""length"": [243.84]}"
+73,Width,"30""",,portable_ramp,other,{}
+73,Maximum Rise,"16""",,portable_ramp,max_rise,"{""max_rise"": [40.64]}"
+73,Folded Length,"96""",,portable_ramp,other,{}
+73,Folded Width,"15""",,portable_ramp,other,{}
+73,Folded Height,"4""",,portable_ramp,other,{}
+73,Weight,47 lbs.,,portable_ramp,weight,"{""weight"": [21.31884139]}"
+73,Maximum Capacity,800 lbs.,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+74,Ramp Lengths,"2 feet, 3 feet, 4 feet, 5 feet, 6 feet, 7 feet, 8 feet",,portable_ramp,length,"{""length"": [60.96, 91.44, 121.92, 152.4, 182.88, 213.36, 243.84]}"
+74,Weight capacity,800 lbs,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+74,Weight,47 lbs,,portable_ramp,weight,"{""weight"": [21.31884139]}"
+74,Weight ranges,11 lbs to 47 lbs,,portable_ramp,other,{}
+75,Length,2 ft,,portable_ramp,length,"{""length"": [60.96]}"
+75,Weight,11 lbs,,portable_ramp,weight,"{""weight"": [4.9895160700000005]}"
+75,Weight capacity,800 lbs,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+75,Folded size,24″x15″x4″,,portable_ramp,other,{}
+75,Usable size,24″x30″,,portable_ramp,length,"{""length"": [60.96]}"
+76,Length,3 ft,,portable_ramp,length,"{""length"": [91.44]}"
+76,Weight,17 lbs,,portable_ramp,weight,"{""weight"": [7.71107029]}"
+76,Weight capacity,800 lbs,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+76,Folded size,36″x15″x4″,,portable_ramp,other,{}
+76,Usable size,36″x30″,,portable_ramp,length,"{""length"": [91.44]}"
+77,Length,5 ft,,portable_ramp,length,"{""length"": [152.4]}"
+77,Weight,29 lbs,,portable_ramp,weight,"{""weight"": [13.15417873]}"
+77,Weight capacity,800 lbs,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+77,Folded size,60″x15″x4″,,portable_ramp,other,{}
+77,Usable size,60″x30″,,portable_ramp,length,"{""length"": [152.4]}"
+78,Length,8 ft,,portable_ramp,length,"{""length"": [243.84]}"
+78,Weight,47 lbs,,portable_ramp,weight,"{""weight"": [21.31884139]}"
+78,Weight capacity,800 lbs,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+78,Folded size,96″x15″x4″,,portable_ramp,other,{}
+78,Usable size,96″x30″,,portable_ramp,length,"{""length"": [243.84]}"
+79,Weight Capacity,350 lbs.,,shower_chair,max_user_weight,"{""max_user_weight"": [158.7573295]}"
+79,Product Weight,11.5 lbs.,,shower_chair,weight,"{""weight"": [5.216312255]}"
+79,Seat Width,"21.75""",,shower_chair,other,{}
+79,Seat Depth,"16.5""",,shower_chair,other,{}
+80,Weight Capacity,350 lbs,,shower_chair,max_user_weight,"{""max_user_weight"": [158.7573295]}"
+80,Product Weight,10 lbs,,shower_chair,weight,"{""weight"": [4.535923700000001]}"
+80,Seat Height,"16"" (L) x 20.5"" (H)",,shower_chair,min_seat_height|max_seat_height,"{""min_seat_height"": [40.64], ""max_seat_height"": [52.07]}"
+80,Seat Dimensions,"21.75"" (W) x 16.5"" (D)",,shower_chair,other,{}
+80,Outside Legs,"17"" (W) x 15.5"" (D)",,shower_chair,other,{}
+80,Carton Shipping Weight,48 lbs,,shower_chair,other,{}
+81,Seat Height,"15.5"" - 19.5""",,shower_chair,min_seat_height|max_seat_height,"{""min_seat_height"": [39.37], ""max_seat_height"": [49.53]}"
+81,Seat Width,"19.25""",,shower_chair,other,{}
+81,Seat Depth,"11.5""",,shower_chair,other,{}
+81,Seat to Back Height,"16""",,shower_chair,other,{}
+81,Base Width,"17"" - 17.75""",,shower_chair,other,{}
+81,Base Depth,"17"" - 19.75""",,shower_chair,other,{}
+81,Product Weight,7 lbs.,,shower_chair,weight,"{""weight"": [3.17514659]}"
+81,Weight Capacity,300 lbs.,,shower_chair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+82,Ramp Lengths,"6 feet, 7 feet, 8 feet",,portable_ramp,length,"{""length"": [182.88, 213.36, 243.84]}"
+82,Weight capacity,800 lbs.,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+82,Weight,36 lbs.,,portable_ramp,weight,"{""weight"": [16.329325320000002]}"
+83,Length,5 Feet,,portable_ramp,length,"{""length"": [152.4]}"
+83,Width,"Standard 30""",,portable_ramp,other,{}
+83,Weight Capacity,800 lbs.,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+83,5' Standard Folded Size,"32 1/4"" x 16"" x 9""",,portable_ramp,other,{}
+83,5' Standard Weight,34 lbs.,,portable_ramp,weight,"{""weight"": [15.42214058]}"
+83,Height Accommodation,"10"" to 16"" high",,portable_ramp,max_rise,"{""max_rise"": [40.64]}"
+84,Length,6 Feet,,portable_ramp,length,"{""length"": [182.88]}"
+84,Width,"Standard 30""",,portable_ramp,other,{}
+84,Weight Capacity,800 lbs.,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+84,6' Standard Folded Size,"38 1/4"" x 16"" x 9""",,portable_ramp,other,{}
+84,6' Standard Weight,40 lbs.,,portable_ramp,weight,"{""weight"": [18.143694800000002]}"
+84,Height Accommodation,"10"" to 16"" high",,portable_ramp,max_rise,"{""max_rise"": [40.64]}"
+85,Length,8 Feet,,portable_ramp,length,"{""length"": [243.84]}"
+85,Width,"Standard 30""",,portable_ramp,other,{}
+85,Weight Capacity,800 lbs.,,portable_ramp,load_capacity,"{""load_capacity"": [362.873896]}"
+85,8' Standard Folded Size,"50 3/4"" x 16"" x 9 1/2""",,portable_ramp,other,{}
+85,8' Standard Weight,52 lbs.,,portable_ramp,weight,"{""weight"": [23.586803240000002]}"
+85,Height Accommodation,"10"" to 16"" high",,portable_ramp,max_rise,"{""max_rise"": [40.64]}"
+86,Output sound pressure level (HFA),111 dBSPL,,hearing_aid,other,{}
+86,Output sound pressure level (Maximum),114 dBSPL,,hearing_aid,max_output,"{""max_output"": [114.0]}"
+86,Acoustic gain (HFA),47 dB,,hearing_aid,other,{}
+86,Acoustic gain (Maximum),51 dB,,hearing_aid,max_gain,"{""max_gain"": [51.0]}"
+86,Expected operating time,121 h,,hearing_aid,battery_life,"{""battery_life"": [121.0]}"
+86,Battery current,1.4 mA,,hearing_aid,other,{}
+87,Output sound pressure level (HFA),106 dBSPL,,hearing_aid,other,{}
+87,Output sound pressure level (Maximum),111 dBSPL,,hearing_aid,max_output,"{""max_output"": [111.0]}"
+87,Acoustic gain (HFA),40 dB,,hearing_aid,other,{}
+87,Acoustic gain (Maximum),46 dB,,hearing_aid,max_gain,"{""max_gain"": [46.0]}"
+87,Expected operating time,121 h,,hearing_aid,battery_life,"{""battery_life"": [121.0]}"
+87,Battery current,1.4 mA,,hearing_aid,other,{}
+88,Output sound pressure level (HFA),122 dBSPL,,hearing_aid,other,{}
+88,Output sound pressure level (Maximum),132 dBSPL,,hearing_aid,max_output,"{""max_output"": [132.0]}"
+88,Acoustic gain (HFA),59 dB,,hearing_aid,other,{}
+88,Acoustic gain (Maximum),71 dB,,hearing_aid,max_gain,"{""max_gain"": [71.0]}"
+88,Expected operating time,113 h,,hearing_aid,battery_life,"{""battery_life"": [113.0]}"
+88,Battery current,1.5 mA,,hearing_aid,other,{}
+89,Output sound pressure level (HFA),120 dBSPL,,hearing_aid,other,{}
+89,Output sound pressure level (Maximum),124 dBSPL,,hearing_aid,max_output,"{""max_output"": [124.0]}"
+89,Acoustic gain (HFA),56 dB,,hearing_aid,other,{}
+89,Acoustic gain (Maximum),65 dB,,hearing_aid,max_gain,"{""max_gain"": [65.0]}"
+89,Expected operating time,121 h,,hearing_aid,battery_life,"{""battery_life"": [121.0]}"
+89,Battery current,1.4 mA,,hearing_aid,other,{}
+90,Product dimensions (L-R),"L x W x D: 27.7 x 12 x 8.1 mm (1.09 x 0.47 x 0.32"")",,hearing_aid,other,{}
+90,Product weight (L-R),2.2 g (0.08 oz),,hearing_aid,other,{}
+90,Wearing time per charge,16-18 hours,,hearing_aid,battery_life,"{""battery_life"": [16.0, 18.0]}"
+90,Charging time,3 hours,,hearing_aid,other,{}
+90,Bluetooth range,~1 m,,hearing_aid,other,{}
+90,Listening programs,4,,hearing_aid,other,{}
+91,Capacity,Holds 20 Aspirin sized tablets per Dose,,medication_dispenser,other,{}
+91,Maximum Doses per Day,6 medication events per day,,medication_dispenser,alarms_per_day,"{""alarms_per_day"": [6.0]}"
+91,Size,8 1/2 inch (round) x 2 1/2 inch,,medication_dispenser,other,{}
+91,Weight,28 oz,,medication_dispenser,weight,"{""weight"": [0.7937866440000001]}"
+91,Power,AC adapter included with battery backup (4 x Alkaline AA),,medication_dispenser,other,{}
+91,Tray Refill Schedule - 1 dose/day,Every 28 days (4 weeks),,medication_dispenser,other,{}
+91,Alarm Duration - on battery power,90 minutes,,medication_dispenser,other,{}
+92,Compartments,"28 compartments, each holding up to 35 pills",,medication_dispenser,compartments,"{""compartments"": [28.0]}"
+92,Daily Dosage Rings,9 available,,medication_dispenser,other,{}
+92,Reminder Alarms,Up to 6 per day,,medication_dispenser,alarms_per_day,"{""alarms_per_day"": [6.0]}"
+93,Capacity,28 days of up to 9 medications,,medication_dispenser,other,{}
+93,Daily Alarms,Up to 9,,medication_dispenser,alarms_per_day,"{""alarms_per_day"": [9.0]}"
+94,Capacity,90 days of up to 16 medications,,medication_dispenser,other,{}
+94,Daily Scheduling Times,20 customizable,,medication_dispenser,alarms_per_day,"{""alarms_per_day"": [20.0]}"
+95,Memory,8GB,,speech_generating_device,other,{}
+95,Weight,3.3 lbs. (with battery),,speech_generating_device,weight,"{""weight"": [1.496854821]}"
+95,Dimensions,"10.3"" L x 7.0"" W x 1.3"" D",,speech_generating_device,other,{}
+95,Storage,128GB,,speech_generating_device,other,{}
+95,Display Size,"10.1"" IPS LCD",,speech_generating_device,screen_size,"{""screen_size"": [25.654]}"
+95,Screen Resolution,1920 x 1200,,speech_generating_device,other,{}
+95,Battery Life,8-9hrs under typical usage,,speech_generating_device,battery_life,"{""battery_life"": [8.0, 9.0]}"
+96,Seat Sizes,"16""-20""W x 16""D",,manual_wheelchair,seat_width,"{""seat_width"": [40.64, 50.8, 40.64]}"
+96,Weight Capacity,300 - 350 Lbs,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711, 158.7573295]}"
+96,Weight of Chair,35 - 38 Lbs,,manual_wheelchair,weight,"{""weight"": [15.875732950000002, 17.23651006]}"
+96,Front Casters,"8"" adjustable in 3 positions",,manual_wheelchair,other,{}
+96,Overall Width Open,"24.00"", 26.00"", 28.00""",,manual_wheelchair,other,{}
+96,User Weight,300 Lbs,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+96,Seat Width,"16.00"", 18.00"", 20.00""",,manual_wheelchair,seat_width,"{""seat_width"": [40.64, 45.72, 50.8]}"
+97,Seat Width,20 inches,,manual_wheelchair,seat_width,"{""seat_width"": [50.8]}"
+97,Weight Capacity,350 lbs,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [158.7573295]}"
+97,Folded Width,12 inches,,manual_wheelchair,other,{}
+97,Overall Height,35 inches,,manual_wheelchair,other,{}
+97,Front Casters,8 inches,,manual_wheelchair,other,{}
+98,Seat Width,"18"", 20""",,manual_wheelchair,seat_width,"{""seat_width"": [45.72, 50.8]}"
+98,Seat Depth,"16""",,manual_wheelchair,other,{}
+98,Product Weight,37 lbs,,manual_wheelchair,weight,"{""weight"": [16.78291769]}"
+98,Product Height,"Overall: 34""",,manual_wheelchair,other,{}
+98,Back Height,"16""",,manual_wheelchair,other,{}
+98,Folded Width,"11"", 13""",,manual_wheelchair,other,{}
+98,Weight Capacity,250 lbs,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [113.3980925]}"
+99,Seat Width,"18"" or 20""",,manual_wheelchair,seat_width,"{""seat_width"": [45.72, 50.8]}"
+99,Seat Depth,"16""",,manual_wheelchair,other,{}
+99,Overall Width,"Seat Width +7.5""",,manual_wheelchair,other,{}
+99,Seat to Floor,"Adult 19.5"", Hemi 17.5""",,manual_wheelchair,other,{}
+99,Back Height,"16""",,manual_wheelchair,other,{}
+99,Product Weight,36 lbs. (w/o front rigging),,manual_wheelchair,weight,"{""weight"": [16.329325320000002]}"
+99,Weight Capacity,250 lbs.,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [113.3980925]}"
+100,Dosage Templates,9 interchangeable dosage rings,,medication_dispenser,other,{}
+100,Doses Per Day,Up to 9 reminders per day,,medication_dispenser,alarms_per_day,"{""alarms_per_day"": [9.0]}"
+100,Capacity,28 high-capacity slots for up to 4 straight weeks,,medication_dispenser,compartments,"{""compartments"": [28.0]}"
+100,Alert Duration,Beeps and lights for 30 minutes until emptied,,medication_dispenser,other,{}
+100,Power,4 AA batteries (included),,medication_dispenser,other,{}
+101,Capacity,28 days / 4 weeks,,medication_dispenser,other,{}
+101,Dosage Rings,9 interchangeable,,medication_dispenser,other,{}
+101,Beeping Patterns,3,,medication_dispenser,other,{}
+101,Volume Controls,3,,medication_dispenser,other,{}
+102,Compartments,28,,medication_dispenser,compartments,"{""compartments"": [28.0]}"
+102,Dosage Options,6 (1-6 times daily),,medication_dispenser,alarms_per_day,"{""alarms_per_day"": [6.0]}"
+102,Capacity Duration,28 days,,medication_dispenser,other,{}
+102,Alarms,6 programmable,,medication_dispenser,alarms_per_day,"{""alarms_per_day"": [6.0]}"
+102,Volume Levels,3,,medication_dispenser,other,{}
+102,Alarm Interval,Every 7 seconds,,medication_dispenser,other,{}
+102,Alarm Duration,Up to 30 minutes,,medication_dispenser,other,{}
+102,Battery Type,4 AA alkaline batteries,,medication_dispenser,other,{}
+103,OSPL90 Peak (2CC Coupler),106 dB SPL,,hearing_aid,max_output,"{""max_output"": [106.0]}"
+103,OSPL90 Peak (Ear Simulator),116 dB SPL,,hearing_aid,other,{}
+103,Full-on Gain Peak,46 dB,,hearing_aid,max_gain,"{""max_gain"": [46.0]}"
+103,Expected Operating Time,24 hours,,hearing_aid,battery_life,"{""battery_life"": [24.0]}"
+104,OSPL90 Peak (2CC Coupler),117 dB SPL,,hearing_aid,max_output,"{""max_output"": [117.0]}"
+104,OSPL90 Peak (Ear Simulator),127 dB SPL,,hearing_aid,other,{}
+104,Full-on Gain Peak,66 dB,,hearing_aid,max_gain,"{""max_gain"": [66.0]}"
+104,Expected Operating Time,24 hours,,hearing_aid,battery_life,"{""battery_life"": [24.0]}"
+105,OSPL90 Peak (2CC Coupler),124 dB SPL,,hearing_aid,max_output,"{""max_output"": [124.0]}"
+105,OSPL90 Peak (Ear Simulator),132 dB SPL,,hearing_aid,other,{}
+105,Full-on Gain Peak,66 dB,,hearing_aid,max_gain,"{""max_gain"": [66.0]}"
+105,Expected Operating Time,24 hours,,hearing_aid,battery_life,"{""battery_life"": [24.0]}"
+106,OSPL90 Peak (2CC Coupler),127 dB SPL,,hearing_aid,max_output,"{""max_output"": [127.0]}"
+106,OSPL90 Peak (Ear Simulator),135 dB SPL,,hearing_aid,other,{}
+106,Full-on Gain Peak,72 dB,,hearing_aid,max_gain,"{""max_gain"": [72.0]}"
+106,Expected Operating Time,24 hours,,hearing_aid,battery_life,"{""battery_life"": [24.0]}"
+107,Battery Life,24 hours per charge,,hearing_aid,battery_life,"{""battery_life"": [24.0]}"
+107,Quick Charge Time,10 minutes for 1.5 hours use,,hearing_aid,other,{}
+107,Full Charge Time,3 hours,,hearing_aid,other,{}
+107,Programmable Settings,4,,hearing_aid,other,{}
+107,Adjustment Bands,14,,hearing_aid,other,{}
+108,Released,2023,,hearing_aid,other,{}
+108,Battery life,Up to 24 hours,,hearing_aid,battery_life,"{""battery_life"": [24.0]}"
+109,Eigengewicht,"M: 8,9 kg",,rollator,weight,"{""weight"": [8.9]}"
+109,Belastbarkeit,150 kg,,rollator,max_user_weight,"{""max_user_weight"": [150.0]}"
+109,Empfohlene Körpergröße,M: 150 - 195 cm,,rollator,other,{}
+109,Gesamthöhe,"M: 78,5 - 94,5 cm",,rollator,other,{}
+109,Gesamtbreite,68 cm,,rollator,other,{}
+109,Gesamtlänge,77 cm,,rollator,other,{}
+109,Sitzhöhe,M: 61 cm,,rollator,seat_height,"{""seat_height"": [61.0]}"
+109,Sitzbreite,47 cm,,rollator,other,{}
+109,Abstand der Griffe,M: 49 cm,,rollator,other,{}
+109,Durchmesser der Vorderräder,28 cm,,rollator,other,{}
+109,Durchmesser der Hinterräder,23 cm,,rollator,other,{}
+109,Breite Vorder-/Hinterräder,"4,2 cm",,rollator,other,{}
+109,Maximale Belastbarkeit Korb/Tasche,15 kg,,rollator,other,{}
+109,Maße zusammengefaltet,"M: 77 cm x 27 cm x 87,5 cm",,rollator,other,{}
+110,Empfohlene Körpergröße,150 bis 195 cm,,rollator,other,{}
+110,Griffhöhe,"76 bis 95,5 cm",,rollator,other,{}
+110,Sitzhöhe,60 cm,,rollator,seat_height,"{""seat_height"": [60.0]}"
+110,Transportmaße (L x B x H),"77 x 27 x 87,5 cm",,rollator,other,{}
+110,Produktgewicht,"8,9 kg",,rollator,weight,"{""weight"": [8.9]}"
+111,Sitzbreite,380 / 405 / 430 / 455 / 480 / 505 mm,,manual_wheelchair,seat_width,"{""seat_width"": [38.0, 40.5, 43.0, 45.5, 48.0, 50.5]}"
+111,Sitztiefe,425 mm,,manual_wheelchair,other,{}
+111,Sitzwinkel,3°,,manual_wheelchair,other,{}
+111,Sitzhöhe,460 / 485 / 510 mm,,manual_wheelchair,other,{}
+111,Rückenlehnenhöhe,430 mm,,manual_wheelchair,other,{}
+111,Armlehnenhöhe,200 - 280 mm,,manual_wheelchair,other,{}
+111,Gesamtbreite,SB + 200 mm,,manual_wheelchair,other,{}
+111,"Gesamtbreite, gefaltet",325 mm,,manual_wheelchair,other,{}
+111,Gesamtlänge inkl. Fußstützen,820 / 870 mm,,manual_wheelchair,other,{}
+111,Gesamthöhe,920 / 945 / 970 mm,,manual_wheelchair,other,{}
+111,Max. sichere Neigung,9°,,manual_wheelchair,other,{}
+111,Wendekreis,870 mm,,manual_wheelchair,other,{}
+111,Max. Benutzergewicht,125 kg,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [125.0]}"
+111,Gesamtgewicht,"16,2 kg",,manual_wheelchair,weight,"{""weight"": [16.2]}"
+111,Schwerstes Teil,"8,9 kg",,manual_wheelchair,other,{}
+111,Transportgewicht,"8,9 kg",,manual_wheelchair,other,{}
+112,Gewichtskapazität,bis 125 kg,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [125.0]}"
+113,Out to Out Width In open Position,25 Inches,,manual_wheelchair,other,{}
+113,Seat Width,18 Inches,,manual_wheelchair,seat_width,"{""seat_width"": [45.72]}"
+113,Total Width in Closing Position,13 Inches,,manual_wheelchair,other,{}
+113,Rear Wheel Size,24 Inches,,manual_wheelchair,other,{}
+113,Front Wheel Size,8 Inches,,manual_wheelchair,other,{}
+113,Seat to Floor Height In,19 Inches,,manual_wheelchair,other,{}
+113,Seat Depth,16.5 Inches,,manual_wheelchair,other,{}
+113,Back height,17 Inches,,manual_wheelchair,other,{}
+113,Total Height,39 Inches,,manual_wheelchair,other,{}
+113,Max user Weight Capacity,115 KG,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [115.0]}"
+113,Net Weight,13 KG,,manual_wheelchair,weight,"{""weight"": [13.0]}"
+114,Weight Capacity,350 lb,,axillary_crutches,max_user_weight,"{""max_user_weight"": [158.7573295]}"
+114,Height Adjustment,"Pushpin adjustment in 1"" increments",,axillary_crutches,other,{}
+115,User Height,"5'2""-5'10""",,axillary_crutches,min_user_height|max_user_height,"{""min_user_height"": [157.48], ""max_user_height"": [177.8]}"
+115,Height Adjustment,"45""-53""",,axillary_crutches,other,{}
+115,Weight Capacity,350lb,,axillary_crutches,max_user_weight,"{""max_user_weight"": [158.7573295]}"
+116,Approx. User Height,"4'6"" - 6'6""",,axillary_crutches,min_user_height|max_user_height,"{""min_user_height"": [137.16], ""max_user_height"": [198.12]}"
+116,Overall Height,"38.5"" - 62.5""",,axillary_crutches,other,{}
+116,Shipping Dimensions,"21.25"" x 4"" x 8.25""",,axillary_crutches,other,{}
+116,Product Weight,4.75 lbs per pair,,axillary_crutches,weight,"{""weight"": [2.1545637575]}"
+116,Weight Capacity,300 lbs.,,axillary_crutches,max_user_weight,"{""max_user_weight"": [136.077711]}"
+117,Weight Capacity,350 lbs.,,shower_chair,max_user_weight,"{""max_user_weight"": [158.7573295]}"
+117,Seat Height Range,16 inch to 21 inch,,shower_chair,min_seat_height|max_seat_height,"{""min_seat_height"": [40.64], ""max_seat_height"": [53.34]}"
+117,Seat Depth,13.5 inch,,shower_chair,other,{}
+118,Weight Capacity,350 lbs,,shower_chair,max_user_weight,"{""max_user_weight"": [158.7573295]}"
+118,Seat Width,16 inches,,shower_chair,other,{}
+118,Seat Depth,13.5 inches,,shower_chair,other,{}
+118,Seat Height Range,16 inches to 21 inches,,shower_chair,min_seat_height|max_seat_height,"{""min_seat_height"": [40.64], ""max_seat_height"": [53.34]}"
+119,Weight Capacity,550 lbs,,shower_chair,max_user_weight,"{""max_user_weight"": [249.4758035]}"
+119,Seat Depth,12 inches,,shower_chair,other,{}
+119,Height Adjustment Range,15-20 inches,,shower_chair,min_seat_height|max_seat_height,"{""min_seat_height"": [38.1], ""max_seat_height"": [50.8]}"
+120,Weight Capacity,400 lb,,shower_chair,max_user_weight,"{""max_user_weight"": [181.436948]}"
+120,Adjustable Seat Height,"13.75""-20.5""",,shower_chair,min_seat_height|max_seat_height,"{""min_seat_height"": [34.925], ""max_seat_height"": [52.07]}"
+120,Seat Depth,"12""",,shower_chair,other,{}
+121,Weight Without Riggings,29 lbs.,,manual_wheelchair,weight,"{""weight"": [13.15417873]}"
+121,Weight Capacity,250 lbs.,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [113.3980925]}"
+121,Seat Width,"16 inch., 18 inch.",,manual_wheelchair,seat_width,"{""seat_width"": [40.64, 45.72]}"
+121,Seat Depth,17 inch.,,manual_wheelchair,other,{}
+121,Armrest Height,9-11 inch.,,manual_wheelchair,other,{}
+121,Seat Height,"18, 19, 20 inch.",,manual_wheelchair,other,{}
+121,Back Height,17 inch.,,manual_wheelchair,other,{}
+121,Overall Height,38 inch.,,manual_wheelchair,other,{}
+121,Overall Open Width,26 inch.,,manual_wheelchair,other,{}
+121,Folded Width,12 inch.,,manual_wheelchair,other,{}
+121,Overall Length,43 inch.,,manual_wheelchair,other,{}
+121,Shipping Dimensions,34″ L x 31″ H x 12.5″ W,,manual_wheelchair,other,{}
+122,Weight Capacity,250 lbs.,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [113.3980925]}"
+122,Product Weight,29 lbs.,,manual_wheelchair,weight,"{""weight"": [13.15417873]}"
+122,Weight Without Wheels,22 lbs.,,manual_wheelchair,other,{}
+122,Seat Width,"16"", 18""",,manual_wheelchair,seat_width,"{""seat_width"": [40.64, 45.72]}"
+122,Seat Depth,"17""",,manual_wheelchair,other,{}
+122,Seat-to-Floor Height,"18"" - 20""",,manual_wheelchair,other,{}
+122,Overall Width,"24"", 26""",,manual_wheelchair,other,{}
+122,Overall Length,"43""",,manual_wheelchair,other,{}
+122,Overall Height,"38""",,manual_wheelchair,other,{}
+122,Folded Width,"12""",,manual_wheelchair,other,{}
+122,Front Wheel Size,"7""",,manual_wheelchair,other,{}
+122,Rear Wheel Size,"24""",,manual_wheelchair,other,{}
+122,Back Height,"17""",,manual_wheelchair,other,{}
+122,Shipping Weight,37 lbs.,,manual_wheelchair,other,{}
+122,Armrest Height,9″ - 11″,,manual_wheelchair,other,{}
+123,Out to Out Width In open Position,25 Inches,,manual_wheelchair,other,{}
+123,Seat Width,18 Inches,,manual_wheelchair,seat_width,"{""seat_width"": [45.72]}"
+123,Total Width in Closing Position,13 Inches,,manual_wheelchair,other,{}
+123,Rear Wheel Size,24 Inches,,manual_wheelchair,other,{}
+123,Front Wheel Size,8 Inches,,manual_wheelchair,other,{}
+123,Seat to Floor Height,19 Inches,,manual_wheelchair,other,{}
+123,Seat Depth,16.5 Inches,,manual_wheelchair,other,{}
+123,Back height,17 Inches,,manual_wheelchair,other,{}
+123,Total Height,39 Inches,,manual_wheelchair,other,{}
+123,Max user Weight Capacity,115 KG,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [115.0]}"
+123,Net Weight,13 KG,,manual_wheelchair,weight,"{""weight"": [13.0]}"
+124,Weight Capacity,250 lbs,,manual_wheelchair,max_user_weight,"{""max_user_weight"": [113.3980925]}"
+124,Seat Width,"16"", 18""",,manual_wheelchair,seat_width,"{""seat_width"": [40.64, 45.72]}"
+124,Seat Depth,"17""",,manual_wheelchair,other,{}
+124,Armrest,"9-11"" Adjustable",,manual_wheelchair,other,{}
+124,Seat Height,"18, 19, 20""",,manual_wheelchair,other,{}
+124,Back Height,"17""",,manual_wheelchair,other,{}
+124,Overall Height,"38""",,manual_wheelchair,other,{}
+124,Overall Width,"24"", 26""",,manual_wheelchair,other,{}
+124,Folded Width,"12""",,manual_wheelchair,other,{}
+124,Weight Without Riggings,29 lbs,,manual_wheelchair,weight,"{""weight"": [13.15417873]}"
+125,Magnification,2x - 22x,,electronic_magnifier,min_magnification|max_magnification,"{""min_magnification"": [2.0], ""max_magnification"": [22.0]}"
+125,Screen size,127mm (5 inch),,electronic_magnifier,screen_size,"{""screen_size"": [12.700000000000001, 12.7]}"
+125,Screen resolution,WVGA (800 x 480) LCD,,electronic_magnifier,other,{}
+125,Device weight,228g (0.5 lbs),,electronic_magnifier,weight,"{""weight"": [0.228, 0.226796185]}"
+125,Device dimensions,5.5 x 3.5 x 0.8 inch / 139.4 x 89 x 21.3mm,,electronic_magnifier,other,{}
+125,Battery,Non-Removable Li-Polymer 2800 mAh,,electronic_magnifier,other,{}
+125,Battery life,3 hours,,electronic_magnifier,battery_life,"{""battery_life"": [3.0]}"
+125,Charge time,3.0-4.5 hours,,electronic_magnifier,other,{}
+126,Max Weight Capacity,300 lbs,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+126,Ground Clearance,"1""",,power_wheelchair,other,{}
+126,Turning Radius,"23.25""",,power_wheelchair,other,{}
+126,Seat Dimensions,"18""x18""-20""",,power_wheelchair,other,{}
+126,Drive Range,Up to 16.6 miles,,power_wheelchair,range,"{""range"": [26.715110400000004]}"
+126,Max Speed,4 Mph,,power_wheelchair,max_speed,"{""max_speed"": [6.437376]}"
+126,Length / Width,"33.21"" / 23.25""",,power_wheelchair,other,{}
+126,Weight Capacity,300 lb,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+126,Driving Range,16.6 Mile,,power_wheelchair,range,"{""range"": [26.715110400000004]}"
+126,Max Speed,4 mph,,power_wheelchair,max_speed,"{""max_speed"": [6.437376]}"
+126,Turning Radius,"24.25""",,power_wheelchair,other,{}
+126,Seat Rise Height,12 inches in 11 seconds,,power_wheelchair,other,{}
+127,Max. Speed,Up to 4 MPH,,power_wheelchair,max_speed,"{""max_speed"": [6.437376]}"
+127,Travel Range,Up to 34 Miles,,power_wheelchair,range,"{""range"": [54.717696000000004]}"
+127,Weight Capacity,Up to 300 LBS,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.077711]}"
+127,Heaviest Piece,97 LBS,,power_wheelchair,other,{}
+127,Total Weight,179 LBS,,power_wheelchair,weight,"{""weight"": [81.19303423000001]}"
+127,Ground Clearance,"3.25""",,power_wheelchair,other,{}
+127,Turning Radius,"24""",,power_wheelchair,other,{}
+127,Overall Length,"39.5""",,power_wheelchair,other,{}
+127,Overall Width,"24""",,power_wheelchair,other,{}
+127,Seat to ground height Range,"19"" - 21""",,power_wheelchair,other,{}
+127,Battery Voltage,12 Volts,,power_wheelchair,other,{}
+127,Amp Hours,35 AH,,power_wheelchair,other,{}
+127,Number of Batteries,2,,power_wheelchair,other,{}
+127,Watt Hours,840,,power_wheelchair,battery_capacity,"{""battery_capacity"": [840.0]}"
+128,Length,120cm (48 inches),,white_cane,length,"{""length"": [120.0, 121.92]}"
+128,Weight,140g,,white_cane,weight,"{""weight"": [0.14]}"
+128,Diameter,9.5mm (0.37 inches),,white_cane,other,{}
+129,Length,105cm (54 inches) to 150cm (60 inches),,white_cane,length,"{""length"": [137.16, 150.0, 152.4]}"
+129,Weight,Approximate weight: 317g,,white_cane,weight,"{""weight"": [0.317]}"
+130,Length,135cm (54 inches) to 150cm (60 inches),,white_cane,length,"{""length"": [135.0, 137.16, 150.0, 152.4]}"
+130,Weight,Approximate 222g,,white_cane,weight,"{""weight"": [0.222]}"
+131,Battery life,9-10 hour,,speech_generating_device,battery_life,"{""battery_life"": [9.0, 10.0]}"
+131,RAM,8GB,,speech_generating_device,other,{}
+132,Memory,4GB,,speech_generating_device,other,{}
+132,Storage,128GB,,speech_generating_device,other,{}
+132,Display Size,"10.1"" IPS LCD",,speech_generating_device,screen_size,"{""screen_size"": [25.654]}"
+132,Screen Resolution,1920 x 1200,,speech_generating_device,other,{}
+132,Weight,1.5kgs,,speech_generating_device,weight,"{""weight"": [1.5]}"
+132,Dimensions,"10.3"" L x 7.0"" W x 1.3"" D",,speech_generating_device,other,{}
+132,Battery Life,9-10 hours under typical usage,,speech_generating_device,battery_life,"{""battery_life"": [9.0, 10.0]}"
+133,Display Size,15.6 inches,,speech_generating_device,screen_size,"{""screen_size"": [39.624]}"
+133,Resolution,1920 × 1080 pixels,,speech_generating_device,other,{}
+133,Dimensions (W × H × D),37.5 cm × 24.5 cm × 4.6 cm,,speech_generating_device,other,{}
+133,Weight,2.8 kg,,speech_generating_device,weight,"{""weight"": [2.8]}"
+133,RAM,8 GB,,speech_generating_device,other,{}
+133,Storage,256 GB SSD,,speech_generating_device,other,{}
+133,Battery Life,Up to 8 hours,,speech_generating_device,battery_life,"{""battery_life"": [8.0]}"
+134,Maximum Speed,4mph (6kmh),,power_wheelchair,max_speed,"{""max_speed"": [6.437376, 6.0]}"
+134,Weight Capacity,21 st 6 lbs (136 kg),,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.07771100000002, 136.0]}"
+134,Turning Radius,"616 mm (24.25"")",,power_wheelchair,other,{}
+134,Length,"1067 mm (42"")",,power_wheelchair,other,{}
+134,Width,"590 mm (23.2"")",,power_wheelchair,other,{}
+134,Ground Clearance Front,"152mm (6"")",,power_wheelchair,other,{}
+134,Ground Clearance Rear,"254mm (10"")",,power_wheelchair,other,{}
+134,Total Base Weight,91.5 kg,,power_wheelchair,weight,"{""weight"": [91.5]}"
+134,Battery,2 x 50 Ah Deep Cycle,,power_wheelchair,other,{}
+134,Battery Weight,14.5 kg,,power_wheelchair,other,{}
+134,Lift Seat Rise,12 inches in 11 seconds,,power_wheelchair,other,{}
+134,Battery Range,27 kilometres on a single charge,,power_wheelchair,range,"{""range"": [27.0]}"
+135,Speed,6.4 kmh (4 mph),,power_wheelchair,max_speed,"{""max_speed"": [6.4, 6.437376]}"
+135,Range,29 km,,power_wheelchair,range,"{""range"": [29.0]}"
+135,Seat Lift,25 cm,,power_wheelchair,other,{}
+135,Turning Radius,53 cm,,power_wheelchair,other,{}
+135,Max User Weight,136 kg,,power_wheelchair,max_user_weight,"{""max_user_weight"": [136.0]}"
+135,Seat Width,41 / 46 / 51,,power_wheelchair,other,{}
+135,Seat Depth,41 / 46 / 51,,power_wheelchair,other,{}
+135,Floor to Seat Height,50 approx,,power_wheelchair,other,{}
+135,Backrest Height,40 approx,,power_wheelchair,other,{}
+135,Battery Size,40Ah,,power_wheelchair,other,{}
+135,Max. Range,29km,,power_wheelchair,range,"{""range"": [29.0]}"
+135,Ground Clearance,2.5,,power_wheelchair,other,{}
+135,Max. Kerb Climb,5.5,,power_wheelchair,other,{}
+135,Total Length,107,,power_wheelchair,other,{}
+135,Total Width,59,,power_wheelchair,other,{}
+135,Total Weight,104.5 kg,,power_wheelchair,weight,"{""weight"": [104.5]}"

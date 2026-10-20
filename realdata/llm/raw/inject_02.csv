@@ -1,0 +1,13 @@
+key,flag,reason
+0:46,false,specs plausible and consistent
+0:47,false,specs plausible and consistent
+0:48,false,price range and specs consistent
+0:49,false,specs plausible and consistent
+0:50,true,manufacturer field is blank
+0:51,false,specs plausible and consistent
+0:52,false,specs plausible and consistent
+0:53,false,specs plausible and consistent
+0:54,false,specs plausible and consistent
+0:55,true,"LCD Display 70"" is implausible/decimal error"
+0:56,false,specs plausible and consistent
+0:57,false,specs plausible and consistent
